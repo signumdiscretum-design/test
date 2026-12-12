@@ -1,0 +1,275 @@
+{
+  "ok": true,
+  "cmd": {
+    "cmd": [
+      "/usr/bin/python3",
+      "-c",
+      "import json;from pathlib import Path;import avito_ad_gen_v3 as g;R=json.loads(Path('result_A2_v3.json').read_text(encoding='utf-8'));html=Path('A2_final_v3.html').read_text(encoding='utf-8');inp=json.loads(Path('input_A2_from_passport.json').read_text(encoding='utf-8'));archive=json.loads(Path('texts_archive.json').read_text(encoding='utf-8'));q=g.qa(inp,{**R['result'],'text_html':html},archive);Path('A2_machine_qa_v3.json').write_text(json.dumps(q,ensure_ascii=False,indent=2),encoding='utf-8');print(json.dumps(q,ensure_ascii=False))"
+    ],
+    "returncode": 0,
+    "stdout": "{\"passed\": true, \"checks\": [{\"code\": \"TITLE_NO_PRICE\", \"ok\": true, \"severity\": \"blocking\", \"msg\": \"\"}, {\"code\": \"TITLE_NO_EMOJI\", \"ok\": true, \"severity\": \"blocking\", \"msg\": \"\"}, {\"code\": \"TITLE_NO_HASHTAG\", \"ok\": true, \"severity\": \"blocking\", \"msg\": \"\"}, {\"code\": \"TITLE_NOT_KEYLIST\", \"ok\": true, \"severity\": \"blocking\", \"msg\": \"\"}, {\"code\": \"DESC_NO_HASHTAG\", \"ok\": true, \"severity\": \"blocking\", \"msg\": \"\"}, {\"code\": \"NO_CAPS\", \"ok\": true, \"severity\": \"blocking\", \"msg\": \"\"}, {\"code\": \"NO_SPECIAL\", \"ok\": true, \"severity\": \"soft\", \"msg\": \"\"}, {\"code\": \"NO_MULTI_EXCL\", \"ok\": true, \"severity\": \"soft\", \"msg\": \"\"}, {\"code\": \"NO_SPACED_LETTERS\", \"ok\": true, \"severity\": \"soft\", \"msg\": \"\"}, {\"code\": \"NO_REPEATED_CHARS\", \"ok\": true, \"severity\": \"soft\", \"msg\": \"\"}, {\"code\": \"NO_REPEATED_WORDS\", \"ok\": true, \"severity\": \"soft\", \"msg\": \"\"}, {\"code\": \"NO_EXTRA_SPACES\", \"ok\": true, \"severity\": \"soft\", \"msg\": \"\"}, {\"code\": \"NO_SOCIALS\", \"ok\": true, \"severity\": \"blocking\", \"msg\": \"\"}, {\"code\": \"NO_OFFSITE\", \"ok\": true, \"severity\": \"blocking\", \"msg\": \"\"}, {\"code\": \"NO_AVITO_MENTION\", \"ok\": true, \"severity\": \"blocking\", \"msg\": \"\"}, {\"code\": \"NO_UNPROVEN\", \"ok\": true, \"severity\": \"blocking\", \"msg\": \"\"}, {\"code\": \"NO_VAGUE_PROMO\", \"ok\": true, \"severity\": \"blocking\", \"msg\": \"\"}, {\"code\": \"EXECUTOR_TYPE\", \"ok\": true, \"severity\": \"blocking\", \"msg\": \"\"}, {\"code\": \"MIN_LEN\", \"ok\": true, \"severity\": \"blocking\", \"msg\": \"\"}, {\"code\": \"NO_HIDDEN_PRICE_TERMS\", \"ok\": true, \"severity\": \"blocking\", \"msg\": \"\"}, {\"code\": \"LATIN_SHARE\", \"ok\": true, \"severity\": \"warn\", \"msg\": \"43/1302\"}, {\"code\": \"MANUAL_REVIEW\", \"ok\": true, \"severity\": \"warn\", \"msg\": \"вручную: нецензурная лексика, угрозы, несвязанные услуги, посторонняя реклама, противоречия с фото\"}, {\"code\": \"TAGS\", \"ok\": true, \"severity\": \"blocking\", \"msg\": \"\"}, {\"code\": \"NO_CONTACTS\", \"ok\": true, \"severity\": \"blocking\", \"msg\": \"\"}, {\"code\": \"EMOJI\", \"ok\": true, \"severity\": \"blocking\", \"msg\": \"\"}, {\"code\": \"PLATFORM_LEN\", \"ok\": true, \"severity\": \"blocking\", \"msg\": \"1671\"}, {\"code\": \"NO_KEYLIST\", \"ok\": true, \"severity\": \"blocking\", \"msg\": \"\"}, {\"code\": \"NO_CLICHES\", \"ok\": true, \"severity\": \"blocking\", \"msg\": \"\"}, {\"code\": \"TITLE_LEN\", \"ok\": true, \"severity\": \"blocking\", \"msg\": \"32\"}, {\"code\": \"TITLE_TOP1_EXACT\", \"ok\": true, \"severity\": \"internal\", \"msg\": \"кипиа\"}, {\"code\": \"TITLE_NO_GEO\", \"ok\": true, \"severity\": \"internal\", \"msg\": \"\"}, {\"code\": \"TITLE_TRIGGERS\", \"ok\": true, \"severity\": \"soft\", \"msg\": \"\"}, {\"code\": \"VF_IN_TEXT\", \"ok\": true, \"severity\": \"internal\", \"msg\": \"кипиа,слесарь кипиа,инженер кипиа,ремонт автоматики\"}, {\"code\": \"BOLD_SHARE\", \"ok\": true, \"severity\": \"internal\", \"msg\": \"9.3%\"}, {\"code\": \"BOLD_NOT_ON_HEADS\", \"ok\": true, \"severity\": \"internal\", \"msg\": \"\"}, {\"code\": \"ONE_PRICE\", \"ok\": true, \"severity\": \"internal\", \"msg\": \"\"}, {\"code\": \"B1_LEN\", \"ok\": true, \"severity\": \"internal\", \"msg\": \"\"}, {\"code\": \"BRANDS\", \"ok\": true, \"severity\": \"internal\", \"msg\": \"\"}, {\"code\": \"STRUCT_UL_OL\", \"ok\": true, \"severity\": \"internal\", \"msg\": \"\"}, {\"code\": \"CTA_ONCE\", \"ok\": true, \"severity\": \"internal\", \"msg\": \"\"}, {\"code\": \"TARGET_LEN\", \"ok\": true, \"severity\": \"warn\", \"msg\": \"1671\"}, {\"code\": \"ANTI_DUP\", \"ok\": true, \"severity\": \"internal\", \"msg\": \"0.00\"}], \"metrics\": {\"chars\": 1671, \"bold_share\": 0.093, \"title_chars\": 32}}\n",
+    "stderr": ""
+  },
+  "qa": {
+    "passed": true,
+    "checks": [
+      {
+        "code": "TITLE_NO_PRICE",
+        "ok": true,
+        "severity": "blocking",
+        "msg": ""
+      },
+      {
+        "code": "TITLE_NO_EMOJI",
+        "ok": true,
+        "severity": "blocking",
+        "msg": ""
+      },
+      {
+        "code": "TITLE_NO_HASHTAG",
+        "ok": true,
+        "severity": "blocking",
+        "msg": ""
+      },
+      {
+        "code": "TITLE_NOT_KEYLIST",
+        "ok": true,
+        "severity": "blocking",
+        "msg": ""
+      },
+      {
+        "code": "DESC_NO_HASHTAG",
+        "ok": true,
+        "severity": "blocking",
+        "msg": ""
+      },
+      {
+        "code": "NO_CAPS",
+        "ok": true,
+        "severity": "blocking",
+        "msg": ""
+      },
+      {
+        "code": "NO_SPECIAL",
+        "ok": true,
+        "severity": "soft",
+        "msg": ""
+      },
+      {
+        "code": "NO_MULTI_EXCL",
+        "ok": true,
+        "severity": "soft",
+        "msg": ""
+      },
+      {
+        "code": "NO_SPACED_LETTERS",
+        "ok": true,
+        "severity": "soft",
+        "msg": ""
+      },
+      {
+        "code": "NO_REPEATED_CHARS",
+        "ok": true,
+        "severity": "soft",
+        "msg": ""
+      },
+      {
+        "code": "NO_REPEATED_WORDS",
+        "ok": true,
+        "severity": "soft",
+        "msg": ""
+      },
+      {
+        "code": "NO_EXTRA_SPACES",
+        "ok": true,
+        "severity": "soft",
+        "msg": ""
+      },
+      {
+        "code": "NO_SOCIALS",
+        "ok": true,
+        "severity": "blocking",
+        "msg": ""
+      },
+      {
+        "code": "NO_OFFSITE",
+        "ok": true,
+        "severity": "blocking",
+        "msg": ""
+      },
+      {
+        "code": "NO_AVITO_MENTION",
+        "ok": true,
+        "severity": "blocking",
+        "msg": ""
+      },
+      {
+        "code": "NO_UNPROVEN",
+        "ok": true,
+        "severity": "blocking",
+        "msg": ""
+      },
+      {
+        "code": "NO_VAGUE_PROMO",
+        "ok": true,
+        "severity": "blocking",
+        "msg": ""
+      },
+      {
+        "code": "EXECUTOR_TYPE",
+        "ok": true,
+        "severity": "blocking",
+        "msg": ""
+      },
+      {
+        "code": "MIN_LEN",
+        "ok": true,
+        "severity": "blocking",
+        "msg": ""
+      },
+      {
+        "code": "NO_HIDDEN_PRICE_TERMS",
+        "ok": true,
+        "severity": "blocking",
+        "msg": ""
+      },
+      {
+        "code": "LATIN_SHARE",
+        "ok": true,
+        "severity": "warn",
+        "msg": "43/1302"
+      },
+      {
+        "code": "MANUAL_REVIEW",
+        "ok": true,
+        "severity": "warn",
+        "msg": "вручную: нецензурная лексика, угрозы, несвязанные услуги, посторонняя реклама, противоречия с фото"
+      },
+      {
+        "code": "TAGS",
+        "ok": true,
+        "severity": "blocking",
+        "msg": ""
+      },
+      {
+        "code": "NO_CONTACTS",
+        "ok": true,
+        "severity": "blocking",
+        "msg": ""
+      },
+      {
+        "code": "EMOJI",
+        "ok": true,
+        "severity": "blocking",
+        "msg": ""
+      },
+      {
+        "code": "PLATFORM_LEN",
+        "ok": true,
+        "severity": "blocking",
+        "msg": "1671"
+      },
+      {
+        "code": "NO_KEYLIST",
+        "ok": true,
+        "severity": "blocking",
+        "msg": ""
+      },
+      {
+        "code": "NO_CLICHES",
+        "ok": true,
+        "severity": "blocking",
+        "msg": ""
+      },
+      {
+        "code": "TITLE_LEN",
+        "ok": true,
+        "severity": "blocking",
+        "msg": "32"
+      },
+      {
+        "code": "TITLE_TOP1_EXACT",
+        "ok": true,
+        "severity": "internal",
+        "msg": "кипиа"
+      },
+      {
+        "code": "TITLE_NO_GEO",
+        "ok": true,
+        "severity": "internal",
+        "msg": ""
+      },
+      {
+        "code": "TITLE_TRIGGERS",
+        "ok": true,
+        "severity": "soft",
+        "msg": ""
+      },
+      {
+        "code": "VF_IN_TEXT",
+        "ok": true,
+        "severity": "internal",
+        "msg": "кипиа,слесарь кипиа,инженер кипиа,ремонт автоматики"
+      },
+      {
+        "code": "BOLD_SHARE",
+        "ok": true,
+        "severity": "internal",
+        "msg": "9.3%"
+      },
+      {
+        "code": "BOLD_NOT_ON_HEADS",
+        "ok": true,
+        "severity": "internal",
+        "msg": ""
+      },
+      {
+        "code": "ONE_PRICE",
+        "ok": true,
+        "severity": "internal",
+        "msg": ""
+      },
+      {
+        "code": "B1_LEN",
+        "ok": true,
+        "severity": "internal",
+        "msg": ""
+      },
+      {
+        "code": "BRANDS",
+        "ok": true,
+        "severity": "internal",
+        "msg": ""
+      },
+      {
+        "code": "STRUCT_UL_OL",
+        "ok": true,
+        "severity": "internal",
+        "msg": ""
+      },
+      {
+        "code": "CTA_ONCE",
+        "ok": true,
+        "severity": "internal",
+        "msg": ""
+      },
+      {
+        "code": "TARGET_LEN",
+        "ok": true,
+        "severity": "warn",
+        "msg": "1671"
+      },
+      {
+        "code": "ANTI_DUP",
+        "ok": true,
+        "severity": "internal",
+        "msg": "0.00"
+      }
+    ],
+    "metrics": {
+      "chars": 1671,
+      "bold_share": 0.093,
+      "title_chars": 32
+    }
+  }
+}

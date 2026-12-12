@@ -1,0 +1,133 @@
+{
+  "cluster_id": "A11",
+  "queries": {
+    "монтаж электрооборудования": 11704,
+    "монтаж концевой муфты": 4528,
+    "монтаж соединительной муфты": 3166,
+    "электрик по ремонту электрооборудования": 2244,
+    "промышленная электрика": 1035,
+    "электрик на производство": 848,
+    "электрик по оборудованию": 716,
+    "ремонт электрооборудования": 346
+  },
+  "facts": {
+    "geo": "Казань",
+    "radius_km": 100,
+    "experience": "более 10 лет",
+    "objects": "более 100 объектов",
+    "equipment": [
+      "мегаомметр Е6-32 с поверкой",
+      "осциллограф ZOYI ZT-703S 50 МГц",
+      "мультиметр UNI-T TRUE RMS 171"
+    ],
+    "credentials": [
+      "V группа по электробезопасности"
+    ],
+    "warranty_scope": "на монтажные работы после испытаний и ПНР",
+    "warranty_exclusions": [
+      "эксплуатация без ввода по нормам РФ"
+    ],
+    "terms": {
+      "payment": "Аванс 50% безналично; есть рассрочка от банка",
+      "resources_label": "Материалы",
+      "resources": [
+        "Подбор и доставка — с нас",
+        "Оплата с НДС напрямую поставщику"
+      ],
+      "client_preparation": [
+        "схема",
+        "паспорт оборудования",
+        "доступ на место"
+      ],
+      "site_access": [
+        "справка об отсутствии судимости",
+        "СИЗ"
+      ],
+      "timing": "Сроки определяются вместе с расчётом стоимости"
+    },
+    "legal": {
+      "status": "ИП",
+      "vat": "без НДС",
+      "documents": [
+        "договор",
+        "счёт",
+        "акт",
+        "закрывающие",
+        "ЭДО"
+      ]
+    },
+    "filter": {
+      "not_for": [
+        "Генподрядчикам — берём только нежилые объекты (жилые МКД и быт исключены). Входящие предложения — только с ТЗ (объём) и бюджетом (цена)."
+      ],
+      "do_not_buy_sell": [
+        "Б/у оборудование, неликвиды и остатки КИПиА не покупаем и не продаём."
+      ],
+      "excluded_professions": [
+        "электрик",
+        "электромеханик",
+        "инженер электрик",
+        "механик электрик"
+      ]
+    },
+    "executor_type": "Компания"
+  },
+  "entry_service": {
+    "name": "Выезд на осмотр",
+    "price": 6000,
+    "unit": "за услугу",
+    "scope": "batch",
+    "timing": "в течение дня",
+    "timing_scope": "только выезд на осмотр, не срок ремонта/монтажа"
+  },
+  "brands": [],
+  "force_pricelist": [],
+  "policy": {
+    "min_phrases_per_ad": 7,
+    "on_deficit": "request_more",
+    "fallback_by_command": "flexible_min_3_7",
+    "manual_only": [
+      "merge_related",
+      "absorb_into_existing"
+    ],
+    "deficit_does_not_block_batch": false,
+    "deficit_status": "awaiting_phrases",
+    "tier_split": [
+      0.2,
+      0.5
+    ],
+    "tiers_scope": "local",
+    "fill_slots_by_frequency": true,
+    "bold_share_max": 0.3,
+    "bold_share_warn": 0.25,
+    "bold_targets": [
+      "key_phrase_in_query_bounds",
+      "number_separate_from_word"
+    ],
+    "text_length_target": 1700,
+    "text_length_hard_max": 7500,
+    "length_over_target_action": "искать дубли, не резать факты",
+    "product_intent_threshold": 0.5,
+    "product_intent_measure": "общая выдача без фильтра категории",
+    "similarity_max": 0.8,
+    "prices_source": "user_only",
+    "emoji": 0,
+    "title_max": 50,
+    "capacity_mode": "unlimited",
+    "protected_passport_phrases": true,
+    "filter_strategy": "A+B",
+    "e5b_mode": "collector_or_manual_review",
+    "specifics_auto_candidates": true,
+    "excluded_professions": [
+      "электрик",
+      "электромеханик",
+      "инженер электрик",
+      "механик электрик"
+    ],
+    "launch_requires_complete_info": true,
+    "on_missing_info": "block_launch",
+    "missing_info_scope": "all_questions",
+    "deficit_blocks_launch": true,
+    "specifics_require_approval": true
+  }
+}

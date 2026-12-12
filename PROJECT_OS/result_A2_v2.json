@@ -1,0 +1,363 @@
+{
+  "origin": "machine_qa_after_user_edits",
+  "date": "2026-12-01",
+  "changes": [
+    "removed unsupported fact в течение дня",
+    "removed strong from V",
+    "set five work prices to 12000",
+    "fields_to_fill cleared"
+  ],
+  "result": {
+    "title": "Ремонт КИПиА и монтаж автоматики",
+    "title_alt_ab": "Ремонт КИПиА и настройка автоматики",
+    "text_html_file": "A2_final_v2.html",
+    "entry_service": {
+      "name": "Выезд на осмотр",
+      "price": 6000,
+      "unit": "за услугу"
+    },
+    "price_field": {
+      "name": "Выезд на осмотр",
+      "price": 6000,
+      "unit": "за услугу"
+    },
+    "price_list": [
+      {
+        "name": "Выезд на осмотр",
+        "price": 6000,
+        "unit": "за услугу",
+        "query": null
+      },
+      {
+        "name": "Наладка КИП автоматики",
+        "price": 12000,
+        "unit": "за услугу",
+        "query": "кип автоматика"
+      },
+      {
+        "name": "Электромонтаж КИП",
+        "price": 12000,
+        "unit": "за услугу",
+        "query": "кип электромонтаж",
+        "flag": "naming_variant, инверсия развёрнута P63"
+      },
+      {
+        "name": "Установка автоматики",
+        "price": 12000,
+        "unit": "за услугу",
+        "query": "установка автоматики"
+      },
+      {
+        "name": "Подключение автоматики",
+        "price": 12000,
+        "unit": "за услугу",
+        "query": "подключение автоматики"
+      },
+      {
+        "name": "Настройка автоматики",
+        "price": 12000,
+        "unit": "за услугу",
+        "query": "настройка автоматики",
+        "flag": "force_pricelist P75"
+      }
+    ],
+    "placement": {
+      "text": [
+        "ремонт кипиа",
+        "кипиа",
+        "монтаж автоматики",
+        "ремонт автоматики",
+        "промышленная автоматика",
+        "инженер кипиа",
+        "слесарь кипиа",
+        "наладчик кипиа"
+      ],
+      "variant_of": {
+        "кипа слесарь": "слесарь кипиа",
+        "инженер кип": "инженер кипиа",
+        "инженер кипа": "инженер кипиа",
+        "кипиа автоматика": "кип автоматика"
+      },
+      "pricelist": [
+        "настройка автоматики",
+        "кип автоматика",
+        "кип электромонтаж",
+        "установка автоматики",
+        "подключение автоматики"
+      ],
+      "excluded_role": [
+        "мастер кипа",
+        "мастер кипиа",
+        "электрик кипиа",
+        "техник кипиа",
+        "монтажник кипиа",
+        "электромонтер кипиа"
+      ]
+    },
+    "fields_to_fill": []
+  },
+  "qa": {
+    "passed": true,
+    "checks": [
+      {
+        "code": "TITLE_NO_PRICE",
+        "ok": true,
+        "severity": "blocking",
+        "msg": ""
+      },
+      {
+        "code": "TITLE_NO_EMOJI",
+        "ok": true,
+        "severity": "blocking",
+        "msg": ""
+      },
+      {
+        "code": "TITLE_NO_HASHTAG",
+        "ok": true,
+        "severity": "blocking",
+        "msg": ""
+      },
+      {
+        "code": "TITLE_NOT_KEYLIST",
+        "ok": true,
+        "severity": "blocking",
+        "msg": ""
+      },
+      {
+        "code": "DESC_NO_HASHTAG",
+        "ok": true,
+        "severity": "blocking",
+        "msg": ""
+      },
+      {
+        "code": "NO_CAPS",
+        "ok": true,
+        "severity": "blocking",
+        "msg": ""
+      },
+      {
+        "code": "NO_SPECIAL",
+        "ok": true,
+        "severity": "soft",
+        "msg": ""
+      },
+      {
+        "code": "NO_MULTI_EXCL",
+        "ok": true,
+        "severity": "soft",
+        "msg": ""
+      },
+      {
+        "code": "NO_SPACED_LETTERS",
+        "ok": true,
+        "severity": "soft",
+        "msg": ""
+      },
+      {
+        "code": "NO_REPEATED_CHARS",
+        "ok": true,
+        "severity": "soft",
+        "msg": ""
+      },
+      {
+        "code": "NO_REPEATED_WORDS",
+        "ok": true,
+        "severity": "soft",
+        "msg": ""
+      },
+      {
+        "code": "NO_EXTRA_SPACES",
+        "ok": true,
+        "severity": "soft",
+        "msg": ""
+      },
+      {
+        "code": "NO_SOCIALS",
+        "ok": true,
+        "severity": "blocking",
+        "msg": ""
+      },
+      {
+        "code": "NO_OFFSITE",
+        "ok": true,
+        "severity": "blocking",
+        "msg": ""
+      },
+      {
+        "code": "NO_AVITO_MENTION",
+        "ok": true,
+        "severity": "blocking",
+        "msg": ""
+      },
+      {
+        "code": "NO_UNPROVEN",
+        "ok": true,
+        "severity": "blocking",
+        "msg": ""
+      },
+      {
+        "code": "NO_VAGUE_PROMO",
+        "ok": true,
+        "severity": "blocking",
+        "msg": ""
+      },
+      {
+        "code": "EXECUTOR_TYPE",
+        "ok": true,
+        "severity": "blocking",
+        "msg": ""
+      },
+      {
+        "code": "MIN_LEN",
+        "ok": true,
+        "severity": "blocking",
+        "msg": ""
+      },
+      {
+        "code": "NO_HIDDEN_PRICE_TERMS",
+        "ok": true,
+        "severity": "blocking",
+        "msg": ""
+      },
+      {
+        "code": "LATIN_SHARE",
+        "ok": true,
+        "severity": "warn",
+        "msg": "43/1291"
+      },
+      {
+        "code": "MANUAL_REVIEW",
+        "ok": true,
+        "severity": "warn",
+        "msg": "вручную: нецензурная лексика, угрозы, несвязанные услуги, посторонняя реклама, противоречия с фото"
+      },
+      {
+        "code": "TAGS",
+        "ok": true,
+        "severity": "blocking",
+        "msg": ""
+      },
+      {
+        "code": "NO_CONTACTS",
+        "ok": true,
+        "severity": "blocking",
+        "msg": ""
+      },
+      {
+        "code": "EMOJI",
+        "ok": true,
+        "severity": "blocking",
+        "msg": ""
+      },
+      {
+        "code": "PLATFORM_LEN",
+        "ok": true,
+        "severity": "blocking",
+        "msg": "1656"
+      },
+      {
+        "code": "NO_KEYLIST",
+        "ok": true,
+        "severity": "blocking",
+        "msg": ""
+      },
+      {
+        "code": "NO_CLICHES",
+        "ok": true,
+        "severity": "blocking",
+        "msg": ""
+      },
+      {
+        "code": "TITLE_LEN",
+        "ok": true,
+        "severity": "blocking",
+        "msg": "32"
+      },
+      {
+        "code": "TITLE_TOP1_EXACT",
+        "ok": true,
+        "severity": "internal",
+        "msg": "кипиа"
+      },
+      {
+        "code": "TITLE_NO_GEO",
+        "ok": true,
+        "severity": "internal",
+        "msg": ""
+      },
+      {
+        "code": "TITLE_TRIGGERS",
+        "ok": true,
+        "severity": "soft",
+        "msg": ""
+      },
+      {
+        "code": "VF_IN_TEXT",
+        "ok": true,
+        "severity": "internal",
+        "msg": "кипиа,слесарь кипиа,инженер кипиа,ремонт автоматики"
+      },
+      {
+        "code": "BOLD_SHARE",
+        "ok": true,
+        "severity": "internal",
+        "msg": "9.4%"
+      },
+      {
+        "code": "BOLD_NOT_ON_HEADS",
+        "ok": true,
+        "severity": "internal",
+        "msg": ""
+      },
+      {
+        "code": "ONE_PRICE",
+        "ok": true,
+        "severity": "internal",
+        "msg": ""
+      },
+      {
+        "code": "B1_LEN",
+        "ok": true,
+        "severity": "internal",
+        "msg": ""
+      },
+      {
+        "code": "BRANDS",
+        "ok": true,
+        "severity": "internal",
+        "msg": ""
+      },
+      {
+        "code": "STRUCT_UL_OL",
+        "ok": true,
+        "severity": "internal",
+        "msg": ""
+      },
+      {
+        "code": "CTA_ONCE",
+        "ok": true,
+        "severity": "internal",
+        "msg": ""
+      },
+      {
+        "code": "TARGET_LEN",
+        "ok": true,
+        "severity": "warn",
+        "msg": "1656"
+      },
+      {
+        "code": "ANTI_DUP",
+        "ok": true,
+        "severity": "internal",
+        "msg": "0.00"
+      }
+    ],
+    "metrics": {
+      "chars": 1656,
+      "bold_share": 0.094,
+      "title_chars": 32
+    }
+  },
+  "b1_plain": "Ремонт КИПиА и монтаж автоматики для промышленных предприятий Казани. Выезд на осмотр — 6 000 руб., гарантия 1 год.",
+  "b1_chars": 115
+}

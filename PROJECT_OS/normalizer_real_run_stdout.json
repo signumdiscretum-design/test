@@ -1,0 +1,87 @@
+{
+ "input": "avito_export_2026-12-01.json",
+ "meta": {
+  "page_url": "https://www.avito.ru/kazan/predlozheniya_uslug",
+  "collected_at": "2026-12-01T07:06:14.697Z",
+  "count": 50,
+  "method": "A2b_v4"
+ },
+ "cards_in": 50,
+ "normalized": 49,
+ "excluded": [
+  {
+   "id": "8375161303",
+   "reason": "own_ad"
+  }
+ ],
+ "segments": {
+  "industrial": 35,
+  "consumer": 2,
+  "mixed": 12
+ },
+ "price_field": {
+  "n": 42,
+  "min": 1,
+  "median": 1500,
+  "max": 20000
+ },
+ "price_list": {
+  "n": 17,
+  "min": 500,
+  "median": 1000,
+  "max": 5000
+ },
+ "promo_share": 0.245,
+ "reviews_top": [
+  {
+   "id": "3279864345",
+   "seller": "Рамиль",
+   "reviews": 168
+  },
+  {
+   "id": "668022209",
+   "seller": "Адель",
+   "reviews": 142
+  },
+  {
+   "id": "4363279117",
+   "seller": "Экспресс - Сервис",
+   "reviews": 133
+  },
+  {
+   "id": "1263957859",
+   "seller": "Рамис",
+   "reviews": 133
+  },
+  {
+   "id": "2556028034",
+   "seller": "Ильгам Ринатович",
+   "reviews": 124
+  },
+  {
+   "id": "2422726473",
+   "seller": "Line Service",
+   "reviews": 90
+  },
+  {
+   "id": "4501785218",
+   "seller": "МАСТЕР № 1 в Казани",
+   "reviews": 80
+  },
+  {
+   "id": "8433248320",
+   "seller": "CLASS ROOM KAZAN",
+   "reviews": 61
+  },
+  {
+   "id": "1950377070",
+   "seller": "Дмитрий",
+   "reviews": 58
+  },
+  {
+   "id": "8355533172",
+   "seller": "АС",
+   "reviews": 54
+  }
+ ]
+}

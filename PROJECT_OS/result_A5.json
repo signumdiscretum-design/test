@@ -1,0 +1,324 @@
+{
+  "result": {
+    "title": "Релейная защита и автоматика РЗА",
+    "title_alt_ab": "Релейная защита и автоматика РЗА",
+    "text_html": "<p>Релейная защита и автоматика для предприятий Казани. Выезд на осмотр — <strong>6 000</strong> руб., в течение дня, гарантия <strong>1</strong> год.</p><p>Специализация:</p><ul><li><strong>Релейная защита и автоматика</strong> (РЗА): наладка, проверка, испытания.</li><li><strong>Релейная автоматика</strong>: диагностика, проверка цепей и логики.</li><li><strong>Автоматика и телемеханика</strong>: настройка, проверка каналов.</li><li><strong>Ретрофит ячеек</strong>: замена и модернизация устройств РЗА.</li></ul><p>Оборудование: НТЦ Механотроника (БМРЗ, БМПА), ЧЭАЗ (БЭМП РУ), Микропроцессорные технологии, Радиус автоматика.</p><p>Факты:</p><ul><li>Опыт: <strong>более 10 лет</strong>; объектов: <strong>более 100 объектов</strong>; допуск: V группа по электробезопасности.</li><li>Приборы: мегаомметр Е6-32 с поверкой, осциллограф ZOYI ZT-703S 50 МГц, мультиметр UNI-T TRUE RMS 171.</li><li>Гарантия: на монтажные работы после испытаний и ПНР; не покрывает эксплуатацию без ввода по нормам РФ.</li></ul><p>Этапы:</p><ol><li>Заявка: марка, модель, симптомы.</li><li>Осмотр: причина, сумма, срок.</li><li>Работы после согласования.</li><li>Испытания, акт, гарантия.</li></ol><p>Материалы: подбираем и доставляем сами; оплата с НДС напрямую поставщику.</p><p>Условия:</p><ul><li>Оплата: безналичный аванс <strong>50%</strong>; доступна рассрочка от банка.</li><li>До выезда: схема и паспорт оборудования, доступ.</li><li>Допуск: справка об отсутствии судимости, СИЗ.</li><li>Сроки: согласуем вместе с расчётом стоимости.</li><li>ЭДО; документы: договор, счёт, акт, закрывающие. ИП, без НДС.</li></ul><p>Работаем: Казань и радиус 100 км; дальше по согласованию.</p><p>Напишите в чат: модель, симптомы, фото объекта.</p><p>Важно:</p><ul><li>Генподрядчикам: работаем только по нежилым объектам, от вас ТЗ и бюджет; жилые МКД и быт не берём.</li><li>Не покупаем и не продаём б/у, неликвиды и остатки КИПиА.</li></ul>",
+    "entry_service": {
+      "name": "Выезд на осмотр",
+      "unit": "за услугу"
+    },
+    "price_field": {
+      "name": "Выезд на осмотр",
+      "unit": "за услугу"
+    },
+    "price_list": [
+      {
+        "name": "Выезд на осмотр",
+        "price": 6000,
+        "unit": "за услугу",
+        "query": null
+      },
+      {
+        "name": "Релейная защита и автоматика",
+        "price": 12000,
+        "unit": "за услугу",
+        "query": "релейная защита и автоматика"
+      },
+      {
+        "name": "Ретрофит ячеек",
+        "price": 12000,
+        "unit": "за услугу",
+        "query": "ретрофит ячеек"
+      },
+      {
+        "name": "Автоматика и телемеханика",
+        "price": 12000,
+        "unit": "за услугу",
+        "query": "автоматика и телемеханика"
+      }
+    ],
+    "placement": {
+      "text": [
+        "релейная защита и автоматика",
+        "релейная автоматика",
+        "автоматика и телемеханика",
+        "ретрофит ячеек"
+      ],
+      "variant_of": {
+        "ретрофит": "ретрофит ячеек",
+        "автоматика рза": "релейная защита и автоматика",
+        "релейная защита и автоматика рза": "релейная защита и автоматика",
+        "рза": "релейная защита и автоматика"
+      },
+      "pricelist": [
+        "релейная защита и автоматика",
+        "ретрофит ячеек",
+        "автоматика и телемеханика"
+      ],
+      "excluded_role": []
+    },
+    "fields_to_fill": []
+  },
+  "qa": {
+    "passed": false,
+    "checks": [
+      {
+        "code": "TITLE_NO_PRICE",
+        "ok": true,
+        "severity": "blocking",
+        "msg": ""
+      },
+      {
+        "code": "TITLE_NO_EMOJI",
+        "ok": true,
+        "severity": "blocking",
+        "msg": ""
+      },
+      {
+        "code": "TITLE_NO_HASHTAG",
+        "ok": true,
+        "severity": "blocking",
+        "msg": ""
+      },
+      {
+        "code": "TITLE_NOT_KEYLIST",
+        "ok": true,
+        "severity": "blocking",
+        "msg": ""
+      },
+      {
+        "code": "DESC_NO_HASHTAG",
+        "ok": true,
+        "severity": "blocking",
+        "msg": ""
+      },
+      {
+        "code": "NO_CAPS",
+        "ok": true,
+        "severity": "blocking",
+        "msg": ""
+      },
+      {
+        "code": "NO_SPECIAL",
+        "ok": true,
+        "severity": "soft",
+        "msg": ""
+      },
+      {
+        "code": "NO_MULTI_EXCL",
+        "ok": true,
+        "severity": "soft",
+        "msg": ""
+      },
+      {
+        "code": "NO_SPACED_LETTERS",
+        "ok": true,
+        "severity": "soft",
+        "msg": ""
+      },
+      {
+        "code": "NO_REPEATED_CHARS",
+        "ok": true,
+        "severity": "soft",
+        "msg": ""
+      },
+      {
+        "code": "NO_REPEATED_WORDS",
+        "ok": true,
+        "severity": "soft",
+        "msg": ""
+      },
+      {
+        "code": "NO_EXTRA_SPACES",
+        "ok": true,
+        "severity": "soft",
+        "msg": ""
+      },
+      {
+        "code": "NO_SOCIALS",
+        "ok": true,
+        "severity": "blocking",
+        "msg": ""
+      },
+      {
+        "code": "NO_OFFSITE",
+        "ok": true,
+        "severity": "blocking",
+        "msg": ""
+      },
+      {
+        "code": "NO_AVITO_MENTION",
+        "ok": true,
+        "severity": "blocking",
+        "msg": ""
+      },
+      {
+        "code": "NO_UNPROVEN",
+        "ok": true,
+        "severity": "blocking",
+        "msg": ""
+      },
+      {
+        "code": "NO_VAGUE_PROMO",
+        "ok": true,
+        "severity": "blocking",
+        "msg": ""
+      },
+      {
+        "code": "EXECUTOR_TYPE",
+        "ok": true,
+        "severity": "blocking",
+        "msg": ""
+      },
+      {
+        "code": "MIN_LEN",
+        "ok": true,
+        "severity": "blocking",
+        "msg": ""
+      },
+      {
+        "code": "NO_HIDDEN_PRICE_TERMS",
+        "ok": true,
+        "severity": "blocking",
+        "msg": ""
+      },
+      {
+        "code": "LATIN_SHARE",
+        "ok": true,
+        "severity": "warn",
+        "msg": "19/1177"
+      },
+      {
+        "code": "MANUAL_REVIEW",
+        "ok": true,
+        "severity": "warn",
+        "msg": "вручную: нецензурная лексика, угрозы, несвязанные услуги, посторонняя реклама, противоречия с фото"
+      },
+      {
+        "code": "TAGS",
+        "ok": true,
+        "severity": "blocking",
+        "msg": ""
+      },
+      {
+        "code": "NO_CONTACTS",
+        "ok": true,
+        "severity": "blocking",
+        "msg": ""
+      },
+      {
+        "code": "EMOJI",
+        "ok": true,
+        "severity": "blocking",
+        "msg": ""
+      },
+      {
+        "code": "PLATFORM_LEN",
+        "ok": true,
+        "severity": "blocking",
+        "msg": "1520"
+      },
+      {
+        "code": "NO_KEYLIST",
+        "ok": true,
+        "severity": "blocking",
+        "msg": ""
+      },
+      {
+        "code": "NO_CLICHES",
+        "ok": true,
+        "severity": "blocking",
+        "msg": ""
+      },
+      {
+        "code": "TITLE_LEN",
+        "ok": true,
+        "severity": "blocking",
+        "msg": "32"
+      },
+      {
+        "code": "TITLE_TOP1_EXACT",
+        "ok": false,
+        "severity": "internal",
+        "msg": "релейная автоматика"
+      },
+      {
+        "code": "TITLE_NO_GEO",
+        "ok": true,
+        "severity": "internal",
+        "msg": ""
+      },
+      {
+        "code": "TITLE_TRIGGERS",
+        "ok": true,
+        "severity": "soft",
+        "msg": ""
+      },
+      {
+        "code": "VF_IN_TEXT",
+        "ok": true,
+        "severity": "internal",
+        "msg": "релейная автоматика,релейная защита и автоматика"
+      },
+      {
+        "code": "BOLD_SHARE",
+        "ok": true,
+        "severity": "internal",
+        "msg": "8.2%"
+      },
+      {
+        "code": "BOLD_NOT_ON_HEADS",
+        "ok": true,
+        "severity": "internal",
+        "msg": ""
+      },
+      {
+        "code": "ONE_PRICE",
+        "ok": true,
+        "severity": "internal",
+        "msg": ""
+      },
+      {
+        "code": "B1_LEN",
+        "ok": true,
+        "severity": "internal",
+        "msg": ""
+      },
+      {
+        "code": "BRANDS",
+        "ok": true,
+        "severity": "internal",
+        "msg": ""
+      },
+      {
+        "code": "STRUCT_UL_OL",
+        "ok": true,
+        "severity": "internal",
+        "msg": ""
+      },
+      {
+        "code": "CTA_ONCE",
+        "ok": true,
+        "severity": "internal",
+        "msg": ""
+      },
+      {
+        "code": "TARGET_LEN",
+        "ok": true,
+        "severity": "warn",
+        "msg": "1520"
+      },
+      {
+        "code": "ANTI_DUP",
+        "ok": true,
+        "severity": "internal",
+        "msg": "0.67"
+      }
+    ],
+    "metrics": {
+      "chars": 1520,
+      "bold_share": 0.082,
+      "title_chars": 32
+    }
+  }
+}

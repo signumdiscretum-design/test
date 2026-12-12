@@ -1,0 +1,48 @@
+{
+  "ok_to_launch": false,
+  "ok_to_export": false,
+  "checked_at": "2026-12-12T08:07:25.770235+00:00",
+  "missing_count": 3,
+  "launch_blockers": 2,
+  "missing": [
+    {
+      "id": "photo_rules",
+      "scope": "global",
+      "kind": "rules",
+      "status": "deferred_by_user",
+      "blocks": [
+        "photo",
+        "export"
+      ],
+      "question": "Передать avito_photo_rules.json, когда текстовая часть будет закрыта."
+    },
+    {
+      "id": "titles:A12",
+      "scope": "cluster",
+      "cluster": "A12",
+      "kind": "approval",
+      "status": "missing",
+      "blocks": [
+        "generation",
+        "finalization",
+        "export"
+      ],
+      "question": "Утвердить заголовок A12",
+      "resolution": "ожидает утверждения"
+    },
+    {
+      "id": "phrases:A13",
+      "scope": "cluster",
+      "cluster": "A13",
+      "kind": "phrases",
+      "status": "awaiting_phrases",
+      "blocks": [
+        "generation",
+        "finalization",
+        "export"
+      ],
+      "question": "A13 в ожидании: добрать фразы до ≥7 или объединить",
+      "resolution": "пользователь выбрал ожидание; текст не пишется"
+    }
+  ]
+}

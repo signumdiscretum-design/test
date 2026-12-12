@@ -1,0 +1,1510 @@
+{
+  "assembly_status": "batch_drafts_generated_qa_passed",
+  "originals_modified": false,
+  "files": [
+    {
+      "path": "generator_patch.py",
+      "status": "available",
+      "role": "фрагмент для qa(), не самостоятельный модуль",
+      "source": "message",
+      "bytes": 1174,
+      "sha256": "a3e3931e2dcfee0e5fd0cb9234ae2c902b3579d5c46075a087bb6c5d139fe8cc"
+    },
+    {
+      "path": "auto_cluster.py",
+      "status": "available",
+      "role": "скрипт автокластеризации",
+      "source": "message",
+      "bytes": 3245,
+      "sha256": "68c7ba12d162482b1942f3c442aa1ed3053c874db06d017a148ace1a707cf139"
+    },
+    {
+      "path": "preflight_universal.py",
+      "status": "available",
+      "role": "скрипт предфильтрации",
+      "source": "message",
+      "bytes": 2412,
+      "sha256": "e419bf5f356813cc867fa80028cbc5151af0f48834276228e8d346176bd38cef"
+    },
+    {
+      "path": "profile_template.json",
+      "status": "available",
+      "role": "шаблон профиля, не заполненный profile.json",
+      "source": "attachment",
+      "bytes": 2631,
+      "sha256": "1059ca9acef543d706a3f4330352d974718f0f1c3b323094ab8a31ebed73e617"
+    },
+    {
+      "path": "questionnaire.txt",
+      "status": "available",
+      "role": "анкета тематики",
+      "source": "attachment",
+      "bytes": 1830,
+      "sha256": "99fdd68327dca1575f05b7e5d7654381360e67c32c347609d521a48507db2a5f"
+    },
+    {
+      "path": "start_prompt_universal.txt",
+      "status": "available",
+      "role": "универсальный стартовый промпт",
+      "source": "attachment",
+      "bytes": 1594,
+      "sha256": "662b00ff0512fa4831e760b64fcfd2a423e1b9b4ebf5f931cdcd187d69d47746"
+    },
+    {
+      "path": "structure_universal.json",
+      "status": "available",
+      "role": "универсальная структура текста",
+      "source": "attachment",
+      "bytes": 3075,
+      "sha256": "29a44f0eced809edff6f371c35e8823985ae771f9e5ef647a70c13b89b127fed"
+    },
+    {
+      "path": "project_passport.json",
+      "status": "modified_with_user_approval",
+      "role": "паспорт проекта S2 с профилем, кластерами, карточками и журналом",
+      "source": "attachment",
+      "bytes": 34131,
+      "sha256": "b32b0921345993dcb8372d94a8d4e9d500076272862b4e3a759c3c2ab0b14663",
+      "backup": "project_passport.backup_before_additions.json",
+      "note": "additions applied; original backup preserved"
+    },
+    {
+      "path": "preflight_filter_v3.py",
+      "status": "available",
+      "role": "проектный предфильтр E1–E5 и контроль кластеров, исходник сохранён без изменений",
+      "source": "message",
+      "bytes": 3086,
+      "sha256": "d94d8d5f5af03cc91e80d71cddc972c934c2d77697547f98ec12fbc55eb2a7be"
+    },
+    {
+      "path": "queries.tsv",
+      "status": "available",
+      "role": "исходные 144 строки запросов с частотами",
+      "source": "message",
+      "bytes": 6791,
+      "sha256": "c64b45cab4af8fe85e1a75435a80635a1c27c5ed3fd4b87e5dee4071ebec55c4"
+    },
+    {
+      "path": "texts_archive.json",
+      "status": "available",
+      "role": "архив plain text объявлений, одна запись A2",
+      "source": "attachment",
+      "bytes": 3105,
+      "sha256": "c137956f1f4482224a6a494cd1ac7751aa94e917fb1477cc8477d2a34529d770"
+    },
+    {
+      "path": "start_prompt_project.txt",
+      "status": "available",
+      "role": "проектный стартовый промпт S2",
+      "source": "attachment",
+      "bytes": 2470,
+      "sha256": "774f41802a7646c9778bafa80eb17ebfa6b013e9f90d270d619cef6a9b2c1e46"
+    },
+    {
+      "path": "avito_ad_gen_v3.py",
+      "status": "available",
+      "role": "генератор объявлений, исходник сохранён без изменений",
+      "source": "message",
+      "bytes": 11117,
+      "sha256": "62a1332bbd4d16d70eacf2ec740bf23d5314fb95931f50324a8b3b28d9e89908"
+    },
+    {
+      "path": "platform_checks.py",
+      "status": "available",
+      "role": "модуль проверок площадки, исходник сохранён без изменений",
+      "source": "message",
+      "bytes": 4025,
+      "sha256": "ffe0cd5641666d6efcd6e33f22e900cdfd4fe61af303761ed1324cf1c7208f38"
+    },
+    {
+      "path": "collector_A2b_v4.1.js",
+      "status": "available",
+      "role": "bookmarklet collector A2b v4.1, исходник сохранён без изменений",
+      "source": "message",
+      "bytes": 7293,
+      "sha256": "181941ce9026934576b5cf79ba510ba98d98b7ce6a47eadcf159c71b6014d40e"
+    },
+    {
+      "path": "normalizer.py",
+      "status": "available",
+      "role": "нормализатор снапшотов collector, исходник сохранён без изменений",
+      "source": "message",
+      "bytes": 5529,
+      "sha256": "1adfea5485ffb251123fbd0a02ed50e07720dd7994c8f7a6dfe425b8aff3ad5e"
+    },
+    {
+      "path": "title rules.json",
+      "status": "available",
+      "role": "правила заголовков, проектная каноническая реконструкция",
+      "source": "attachment",
+      "bytes": 3708,
+      "sha256": "671fae5d1a427e9cfb695b784b5f2793f2063511b967284d810bc43efbd2e3dc"
+    },
+    {
+      "path": "description rules.json",
+      "status": "available",
+      "role": "правила описаний, проектная каноническая реконструкция",
+      "source": "attachment",
+      "bytes": 3559,
+      "sha256": "8497c69cf983d67be57d2c1207d83c2e68725ec3c5e1b79439334f4ef0053950"
+    },
+    {
+      "path": "profile.json",
+      "status": "available",
+      "role": "универсальный профиль, собранный из паспорта и шаблона",
+      "bytes": 9666,
+      "sha256": "67905260ebd3f3d5c6067c583252c24a37224c73acbe210559aba383ad27f27d"
+    },
+    {
+      "path": "1_start_prompt_universal.txt",
+      "status": "available",
+      "role": "дубликат start_prompt_universal.txt, совпадает по SHA-256",
+      "source": "attachment",
+      "bytes": 1594,
+      "sha256": "662b00ff0512fa4831e760b64fcfd2a423e1b9b4ebf5f931cdcd187d69d47746"
+    },
+    {
+      "path": "A2_final.html",
+      "status": "available",
+      "role": "исходный HTML объявления A2",
+      "source": "attachment",
+      "bytes": 3543,
+      "sha256": "0b70d70349e5c1663d266085835fa858126229e4d5c84a415fbacac6f4622092"
+    },
+    {
+      "path": "result_A2.json",
+      "status": "available",
+      "role": "ручной result/QA A2, desk_check_manual",
+      "source": "attachment",
+      "bytes": 6791,
+      "sha256": "46e318faef8969c448721c32a1af3491c25b8b7343eccbcb0be709b5df54477b"
+    },
+    {
+      "path": "own_ids.txt",
+      "status": "available",
+      "role": "список своих объявлений для normalizer",
+      "bytes": 10,
+      "sha256": "34737b90482bc4bf1a10356694dc12ba2c586781e41b75d695bf4d401110e689"
+    },
+    {
+      "path": "avito_export_2026-12-01.json",
+      "status": "available",
+      "role": "реальный экспорт collector, 50 карточек",
+      "bytes": 127441,
+      "sha256": "823e93d502efa7e63d8e219fbfb9a4dbd6e0512bfbe62d4d16cc7c0d50fa4d26"
+    },
+    {
+      "path": "avito_export_2026-12-01.csv",
+      "status": "available",
+      "role": "реальный CSV экспорт collector",
+      "bytes": 98446,
+      "sha256": "fea93f9a06ec48bb9b3271431e40c61dc7ef52c1360515a7872da7a2767df0b2"
+    },
+    {
+      "path": "A2_final_v2.html",
+      "status": "available",
+      "role": "исправленный HTML A2 после правок пользователя",
+      "bytes": 3483,
+      "sha256": "4278356f6e6f7c81b0290f9529c7d569c013afb66f5476692d9b0bdb38a5eb31"
+    },
+    {
+      "path": "result_A2_v2.json",
+      "status": "available",
+      "role": "машинный QA A2 после правок, passed",
+      "bytes": 8861,
+      "sha256": "77838f96e6d9a7d3b7078038633037efd182cc4e7046789c416dc8265f522f1d"
+    },
+    {
+      "path": "input_A2_from_passport.json",
+      "status": "available",
+      "role": "вход генератора A2 из паспорта",
+      "bytes": 2386,
+      "sha256": "5fb5bcea8a0eb2cc139448d1f844be82eb99bd3add6f143a8806da50864f968f"
+    },
+    {
+      "path": "brand_candidates_draft.json",
+      "status": "available",
+      "role": "черновик кандидатов конкретики по кластерам",
+      "bytes": 3932,
+      "sha256": "62c4137625d9d67c799232ef6afe3edb989ecabc7991994761f6144b6f379841"
+    },
+    {
+      "path": "capacity_table.json",
+      "status": "available",
+      "role": "таблица ёмкости и дефицитов",
+      "bytes": 3203,
+      "sha256": "e0dab34b99f647634d2f3042d4a4879a67b8a8a322785a38da4d54c91b58a411"
+    },
+    {
+      "path": "preflight_protected.py",
+      "status": "available",
+      "role": "предфильтр A+B с защитой паспортных фраз",
+      "bytes": 4965,
+      "sha256": "88c1df66a8129443f1cc0f70057a8b4a77b582e022e46b415402ba34bb5a1938"
+    },
+    {
+      "path": "brand_candidates.py",
+      "status": "available",
+      "role": "автоматизация кандидатов конкретики",
+      "bytes": 5602,
+      "sha256": "aaee06c81a67b691cf2c59facfe8d28d95be8c503c4670045dfc78a594986c79"
+    },
+    {
+      "path": "brand_candidates_auto.json",
+      "status": "available",
+      "role": "результат автоматического подбора конкретики",
+      "bytes": 5542,
+      "sha256": "ab491eb0abb4e16bf61bdd48775d19f5044493e61c4e5641cb89aa4099007cca"
+    },
+    {
+      "path": "pipeline_orchestrator.py",
+      "status": "available",
+      "role": "оркестратор этапов",
+      "bytes": 4267,
+      "sha256": "64256d93e961fbd4f38a8e3ba6128d9240d403e6f7d46274fe3a15fd195411bc"
+    },
+    {
+      "path": "pipeline_state.json",
+      "status": "available",
+      "role": "состояние оркестратора",
+      "bytes": 14655,
+      "sha256": "e89f540da4bbfc8ca3e4d6253a154f23808a592033cd1685a9e304d22741bfae"
+    },
+    {
+      "path": "rules_check_map.json",
+      "status": "available",
+      "role": "таблица соответствия правил и проверок",
+      "bytes": 13184,
+      "sha256": "49e618ed3859590594ab2bf7e6f68ba7bb01925bcc835053218e834662727215"
+    },
+    {
+      "path": "rules_check_map.csv",
+      "status": "available",
+      "role": "таблица соответствия правил и проверок CSV",
+      "bytes": 7241,
+      "sha256": "323ad16e0bf4f5e3329f0143d9e881f27e25d465eed84365d9a02b6d7648a0c6"
+    },
+    {
+      "path": "additional_queries.template.tsv",
+      "status": "available",
+      "role": "шаблон дополнительных фраз",
+      "bytes": 362,
+      "sha256": "a3b56a4e26c570bb4b32761d1676764707cde28592a75085316b89e60ecd1aa9"
+    },
+    {
+      "path": "additional_queries_submitted.tsv",
+      "status": "available",
+      "role": "присланные дополнительные фразы",
+      "bytes": 3503,
+      "sha256": "4a67eeaf5a3d4fda0653a2e9847ea070959889ca9a17564ee0a871413a027c25"
+    },
+    {
+      "path": "additional_queries_review.json",
+      "status": "available",
+      "role": "маршрутизация и флаги дополнительных фраз",
+      "bytes": 13205,
+      "sha256": "68ca0f91e60ffd68bffd7ecd117a6eaf46a9e729f5d173cd1390b7ba07980ce4"
+    },
+    {
+      "path": "cluster_additions_proposed.json",
+      "status": "available",
+      "role": "черновик добавления фраз в кластеры",
+      "bytes": 9035,
+      "sha256": "eeab9459a57d4bf63b22f0a37514ed90302a9a755dc45627bde3937dab24e56c"
+    },
+    {
+      "path": "capacity_unlimited.json",
+      "status": "available",
+      "role": "таблица кластеров без ограничения ёмкости",
+      "bytes": 2958,
+      "sha256": "82edf76a40a70a8b3e3187a86a65b5cc054dd0edaf8049eeb2cf723d8d43720e"
+    },
+    {
+      "path": "preflight_protected_report.json",
+      "status": "available",
+      "role": "отчёт защищённого предфильтра",
+      "bytes": 293,
+      "sha256": "c745300c7ba73f4ed45efd11e28f8f67c9ed6153f57b9d861b985fb598ab8cb8"
+    },
+    {
+      "path": "protected_passport_hits.json",
+      "status": "available",
+      "role": "защищённые паспортные фразы",
+      "bytes": 11518,
+      "sha256": "dccca91ecc77a0c700a6fe710070ed1b278b3e940f46b142aade563d6750bb44"
+    },
+    {
+      "path": "A2_machine_qa_v2.json",
+      "status": "available",
+      "role": "машинный QA A2 v2",
+      "bytes": 4883,
+      "sha256": "908449a0a6bf615fec0422ef157f9e3873cf5cbe1d49d6c99929bdc0ca9c1255"
+    },
+    {
+      "path": "EXECUTION_REPORT.md",
+      "status": "available",
+      "role": "отчёт выполнения задач",
+      "bytes": 11977,
+      "sha256": "64f484cd668cf8f47ad32c97272289719c02b0e2276c290a1779a7e79d9e5904"
+    },
+    {
+      "path": "project_passport.backup_before_additions.json",
+      "status": "generated",
+      "role": "бэкап паспорта до применения additions",
+      "source": "pipeline",
+      "bytes": 22195,
+      "sha256": "47a59208212eaaa85b2d5b1b878784d5a62f9e20dfc3e44b59f99cf258442520"
+    },
+    {
+      "path": "passport_additions_applied.json",
+      "status": "generated",
+      "role": "журнал применённых additions и новый control",
+      "source": "pipeline",
+      "bytes": 9084,
+      "sha256": "03886056c420b063ee435bac070db8d3d20aa02c2eee3728265fc2bc1b43a746"
+    },
+    {
+      "path": "A2_final_v3.html",
+      "status": "generated",
+      "role": "актуальный HTML A2 после подтверждений",
+      "source": "pipeline",
+      "bytes": 3509,
+      "sha256": "9d5247b87967c20ef89f6e2108d33bd238feda0af52a87c99abe21104a020262"
+    },
+    {
+      "path": "result_A2_v3.json",
+      "status": "generated",
+      "role": "result A2 v3 + QA",
+      "source": "pipeline",
+      "bytes": 8804,
+      "sha256": "33b10875fcaf902885354eceb9f8be143bba14da38fc3e9cf97759f2d9594151"
+    },
+    {
+      "path": "A2_machine_qa_v3.json",
+      "status": "generated",
+      "role": "машинный QA A2 v3",
+      "source": "pipeline",
+      "bytes": 4883,
+      "sha256": "8220afe60b1067af91ea31a504cf147947a8e03e58f7aa644bbdd4f02d382af8"
+    },
+    {
+      "path": "A2_V3_QA_REPORT.md",
+      "status": "generated",
+      "role": "отчёт по A2 v3",
+      "source": "pipeline",
+      "bytes": 1392,
+      "sha256": "ee22b1ee9fe37f3f205e36647c55e3182ffe4b92cdde9879851c0ffd5c260edb"
+    },
+    {
+      "path": "RULES_GAPS_EXPLAINED.md",
+      "status": "generated",
+      "role": "пояснение главных пробелов правил",
+      "source": "pipeline",
+      "bytes": 6108,
+      "sha256": "600d6a070b0e3c716ae71c8c5f4a7ab4c38598f21d35738bf9f60bc6901f5ad1"
+    },
+    {
+      "path": "COLLECTOR_CLUSTER_EXPORT_PLAN.md",
+      "status": "generated",
+      "role": "рекомендация по кластерным collector-экспортам",
+      "source": "pipeline",
+      "bytes": 2396,
+      "sha256": "06f40d27881e1fad33a961ee1f2f4335b5088c5ca3958eb8b4761308578c0342"
+    },
+    {
+      "path": "collector_cluster_queries.tsv",
+      "status": "generated",
+      "role": "план запросов для collector по кластерам",
+      "source": "pipeline",
+      "bytes": 4108,
+      "sha256": "bafc4d3b9216d87b15c01282b5a530b34f1984465c4e89aaac3ed64f4c445f11"
+    },
+    {
+      "path": "preflight_protected_stdout.json",
+      "status": "generated",
+      "role": "stdout защищённого предфильтра",
+      "source": "pipeline",
+      "bytes": 3474,
+      "sha256": "aa9a1f68e9cb837e530d6d6980e3f0b8ec2c57f6ceb89d61890d5e726e473fb6"
+    },
+    {
+      "path": "orchestrator_preflight_stdout.json",
+      "status": "generated",
+      "role": "stdout этапа preflight",
+      "source": "pipeline",
+      "bytes": 4246,
+      "sha256": "b9de0f6956c342b44b42cbf2ac0fa757e29e8255fa3017563dc4cc1160181428"
+    },
+    {
+      "path": "orchestrator_verify_stdout.json",
+      "status": "generated",
+      "role": "stdout этапа verify",
+      "source": "pipeline",
+      "bytes": 3704,
+      "sha256": "8bbef3802c4203445425c1fa7b760df807978fef2e251273cf70d71e7f235c6b"
+    },
+    {
+      "path": "orchestrator_capacity_stdout.json",
+      "status": "generated",
+      "role": "stdout этапа capacity",
+      "source": "pipeline",
+      "bytes": 89,
+      "sha256": "b662628165282113e4c708346bc83d0f6601fc7d462323a323d125123f7f4f74"
+    },
+    {
+      "path": "orchestrator_specifics_stdout.json",
+      "status": "generated",
+      "role": "stdout этапа specifics",
+      "source": "pipeline",
+      "bytes": 405,
+      "sha256": "91d22c9347420e534cc8cd84f5981e15a9593c1cd6419172a42f746cdea57a9b"
+    },
+    {
+      "path": "orchestrator_qa_a2_stdout.json",
+      "status": "generated",
+      "role": "stdout этапа qa-a2",
+      "source": "pipeline",
+      "bytes": 10139,
+      "sha256": "4a713b85553b2a6ff7e0ca75b1a3240d3c60192f65a851ad6115ed896d9df863"
+    },
+    {
+      "path": "compose_cards.py",
+      "status": "generated",
+      "role": "пакет черновиков карточек",
+      "source": "pipeline",
+      "bytes": 16986,
+      "sha256": "15f115fe0fa76cb2c110c1bb6fb814e7bdbcecc5d7954a24152e4579bba7b204"
+    },
+    {
+      "path": "CARDS_BATCH_PREVIEW.html",
+      "status": "generated",
+      "role": "пакет черновиков карточек",
+      "source": "pipeline",
+      "bytes": 52061,
+      "sha256": "b6df601f857344d2cd278887495390d0c92436b6e67a5d0951c9c69cfbc9869b"
+    },
+    {
+      "path": "CARDS_BATCH_REPORT.md",
+      "status": "generated",
+      "role": "пакет черновиков карточек",
+      "source": "pipeline",
+      "bytes": 3264,
+      "sha256": "969384257bb3b92ae69a7c8399aa130d5a1d5abe0905dd3f26c326b104845625"
+    },
+    {
+      "path": "compose_cards_report.json",
+      "status": "generated",
+      "role": "пакет черновиков карточек",
+      "source": "pipeline",
+      "bytes": 5504,
+      "sha256": "131ee2d48e715e6aed1f6a9b3afa65bf5e94f3eeba808d2ea4215ed172d81aca"
+    },
+    {
+      "path": "compose_cards_final_verify.json",
+      "status": "generated",
+      "role": "пакет черновиков карточек",
+      "source": "pipeline",
+      "bytes": 1523,
+      "sha256": "42991cf17be2f7efe5c5fde033856a10c2d84b68c53d0cf5dfefa6758fa4407d"
+    },
+    {
+      "path": "prices_needed.json",
+      "status": "generated",
+      "role": "пакет черновиков карточек",
+      "source": "pipeline",
+      "bytes": 10735,
+      "sha256": "39a1c1af4cb294901d4026b544cf84518b77d4ecd304486165092029a6688d2d"
+    },
+    {
+      "path": "texts_archive_v2.json",
+      "status": "generated",
+      "role": "пакет черновиков карточек",
+      "source": "pipeline",
+      "bytes": 38856,
+      "sha256": "c386e6229f4261c10a6d8cb16cab7ea331b26eee6a1c8a35639d6a5cd802d0b4"
+    },
+    {
+      "path": "compose_cards_stdout.json",
+      "status": "generated",
+      "role": "пакет черновиков карточек",
+      "source": "pipeline",
+      "bytes": 5505,
+      "sha256": "b7960aa655db358f75fb3df5211f5688e9e8bf86e85365c3c4f35940fe93e7d6"
+    },
+    {
+      "path": "A1_final.html",
+      "status": "generated",
+      "role": "пакет черновиков карточек",
+      "source": "pipeline",
+      "bytes": 3335,
+      "sha256": "b3e3c8f1f13a76dda556cd8387f548ef8313abd690ff9e426fb4c4089886b4d7"
+    },
+    {
+      "path": "result_A1.json",
+      "status": "generated",
+      "role": "пакет черновиков карточек",
+      "source": "pipeline",
+      "bytes": 12208,
+      "sha256": "d469dd131f8150c1f96bf558e29eb965cd118c7f8ad9d6f559bc0d2484ed5e0e"
+    },
+    {
+      "path": "A1_machine_qa.json",
+      "status": "generated",
+      "role": "пакет черновиков карточек",
+      "source": "pipeline",
+      "bytes": 4900,
+      "sha256": "99decd5ce4e9b21e1194301d10773c18e29953680f91338cbbf4f700a51f647e"
+    },
+    {
+      "path": "input_A1_from_passport.json",
+      "status": "generated",
+      "role": "пакет черновиков карточек",
+      "source": "pipeline",
+      "bytes": 5060,
+      "sha256": "81cf38aded813d2b60f8f7083cad305d06ac40eb505fe30560a8e42f5e03e385"
+    },
+    {
+      "path": "prompt_A1.md",
+      "status": "generated",
+      "role": "пакет черновиков карточек",
+      "source": "pipeline",
+      "bytes": 7404,
+      "sha256": "87fe041b14a1874a556ea86ce9f2834c64fa0947b39d840dba92d099f2533aa2"
+    },
+    {
+      "path": "A1_phrases.txt",
+      "status": "generated",
+      "role": "пакет черновиков карточек",
+      "source": "pipeline",
+      "bytes": 1094,
+      "sha256": "b464b911b3b6c35a55ff98b90d67d8a8a4d90ceeed4cc2cb877adc2ae88f70c6"
+    },
+    {
+      "path": "A3_final.html",
+      "status": "generated",
+      "role": "пакет черновиков карточек",
+      "source": "pipeline",
+      "bytes": 3177,
+      "sha256": "ad9be3f7539055e2df953b98697a3c3c8c53943badd3f2bf424e43d85ccf6719"
+    },
+    {
+      "path": "result_A3.json",
+      "status": "generated",
+      "role": "пакет черновиков карточек",
+      "source": "pipeline",
+      "bytes": 11923,
+      "sha256": "cdcfffd32801e358982a7978c57b5a2a70ebd987c7a89a8eb5114dac1c370733"
+    },
+    {
+      "path": "A3_machine_qa.json",
+      "status": "generated",
+      "role": "пакет черновиков карточек",
+      "source": "pipeline",
+      "bytes": 4861,
+      "sha256": "92a1275468549c6e8ccc04af330ceb277180d7581572f82bfa736034ba44da05"
+    },
+    {
+      "path": "input_A3_from_passport.json",
+      "status": "generated",
+      "role": "пакет черновиков карточек",
+      "source": "pipeline",
+      "bytes": 4950,
+      "sha256": "6731cb2258ae90a224fda660df697fe3edf8f0e1fcd28604e5cbba29d5054299"
+    },
+    {
+      "path": "prompt_A3.md",
+      "status": "generated",
+      "role": "пакет черновиков карточек",
+      "source": "pipeline",
+      "bytes": 7301,
+      "sha256": "5fbfd099626df65891fc9be6ea6373d3b3d4ed5ea2b8b2489229ebe227a61789"
+    },
+    {
+      "path": "A3_phrases.txt",
+      "status": "generated",
+      "role": "пакет черновиков карточек",
+      "source": "pipeline",
+      "bytes": 1054,
+      "sha256": "92f659f4331f1e6b020729726d8ac3d774fd3f04fa8fda4d99434a25a8146a02"
+    },
+    {
+      "path": "A4_final.html",
+      "status": "generated",
+      "role": "пакет черновиков карточек",
+      "source": "pipeline",
+      "bytes": 3453,
+      "sha256": "5cc3946cc9d8eea5670e00960e2b3c4ae1418c83947a4f053da1daed76bd9998"
+    },
+    {
+      "path": "result_A4.json",
+      "status": "generated",
+      "role": "пакет черновиков карточек",
+      "source": "pipeline",
+      "bytes": 11208,
+      "sha256": "d3364bb65b6ca72c5857ef230feacb14c202a9839084f0f3d7eecd43d38579aa"
+    },
+    {
+      "path": "A4_machine_qa.json",
+      "status": "generated",
+      "role": "пакет черновиков карточек",
+      "source": "pipeline",
+      "bytes": 4856,
+      "sha256": "0af3603e745c72f164c0e7b2747ddfa604e91c3c534d0426f55fa98f46dd95ed"
+    },
+    {
+      "path": "input_A4_from_passport.json",
+      "status": "generated",
+      "role": "пакет черновиков карточек",
+      "source": "pipeline",
+      "bytes": 4720,
+      "sha256": "ab28084a08ee05e652c51ce73ec86b5b03b82683488cd5e535e2558643d5a970"
+    },
+    {
+      "path": "prompt_A4.md",
+      "status": "generated",
+      "role": "пакет черновиков карточек",
+      "source": "pipeline",
+      "bytes": 7081,
+      "sha256": "2e4fa4bf4595d393726ce9c857688411d7569442fd67a649ccae05e736151a26"
+    },
+    {
+      "path": "A4_phrases.txt",
+      "status": "generated",
+      "role": "пакет черновиков карточек",
+      "source": "pipeline",
+      "bytes": 909,
+      "sha256": "19be5ab83ccfddb366da4f4da0536f31586506372ddca055eafa796a91486f04"
+    },
+    {
+      "path": "A5_final.html",
+      "status": "generated",
+      "role": "пакет черновиков карточек",
+      "source": "pipeline",
+      "bytes": 3144,
+      "sha256": "93535cc23fc924a9157e2afd53cc76857f226cd536c8dd2a87fdc784a90700b5"
+    },
+    {
+      "path": "result_A5.json",
+      "status": "generated",
+      "role": "пакет черновиков карточек",
+      "source": "pipeline",
+      "bytes": 9922,
+      "sha256": "463f00752ae33ac1a5eba8992d9474fba5f24d394f14670b851fd83094c3e9c5"
+    },
+    {
+      "path": "A5_machine_qa.json",
+      "status": "generated",
+      "role": "пакет черновиков карточек",
+      "source": "pipeline",
+      "bytes": 4906,
+      "sha256": "8bc3d5ee6e5cb3c46ac2a977da2ec0104913e39c8980b4c8ff92695c3a0276c3"
+    },
+    {
+      "path": "input_A5_from_passport.json",
+      "status": "generated",
+      "role": "пакет черновиков карточек",
+      "source": "pipeline",
+      "bytes": 4417,
+      "sha256": "5a1cadc4a3ffe142f05b711a6fdb985af233e6174bef4b0428a6388d1f906ce6"
+    },
+    {
+      "path": "prompt_A5.md",
+      "status": "generated",
+      "role": "пакет черновиков карточек",
+      "source": "pipeline",
+      "bytes": 6782,
+      "sha256": "de00630b7debd9e684fcb9c6c38d5e3be6d4ed711b158125cbf9be08e1183913"
+    },
+    {
+      "path": "A5_phrases.txt",
+      "status": "generated",
+      "role": "пакет черновиков карточек",
+      "source": "pipeline",
+      "bytes": 675,
+      "sha256": "cef2bf87db4e4e1015ba8c22b6700f5604f9375c2b746466c4d00dfec74d4686"
+    },
+    {
+      "path": "A6_final.html",
+      "status": "generated",
+      "role": "пакет черновиков карточек",
+      "source": "pipeline",
+      "bytes": 3264,
+      "sha256": "8ef42e7890f853e8edea9035f90c66fcf7e3c60875289e05c6ca2e62476a7e6f"
+    },
+    {
+      "path": "result_A6.json",
+      "status": "generated",
+      "role": "пакет черновиков карточек",
+      "source": "pipeline",
+      "bytes": 11833,
+      "sha256": "98b83d570d7290e423d35c00e648280ed5757c02d69c667e8f924ec7a500f71f"
+    },
+    {
+      "path": "A6_machine_qa.json",
+      "status": "generated",
+      "role": "пакет черновиков карточек",
+      "source": "pipeline",
+      "bytes": 5008,
+      "sha256": "fc7a749c84fd3c397be678e3825cfbd385a4bb13ec141759893eddc36957623f"
+    },
+    {
+      "path": "input_A6_from_passport.json",
+      "status": "generated",
+      "role": "пакет черновиков карточек",
+      "source": "pipeline",
+      "bytes": 5374,
+      "sha256": "c6b624a7fb5657f771598c1befbb3ce0a9c153daeafa14d01bd8c89d5feb4470"
+    },
+    {
+      "path": "prompt_A6.md",
+      "status": "generated",
+      "role": "пакет черновиков карточек",
+      "source": "pipeline",
+      "bytes": 7707,
+      "sha256": "01feeeef5b22648fc0bc847c3589316bf994512c2654252fd31606b1b4df15ef"
+    },
+    {
+      "path": "A6_phrases.txt",
+      "status": "generated",
+      "role": "пакет черновиков карточек",
+      "source": "pipeline",
+      "bytes": 1007,
+      "sha256": "6f640d7f18b1465864788ef18926418acfac88818b424d6b85de8eb47fd85377"
+    },
+    {
+      "path": "A7_final.html",
+      "status": "generated",
+      "role": "пакет черновиков карточек",
+      "source": "pipeline",
+      "bytes": 3221,
+      "sha256": "aa509815febbd98ccf51afd98a356e298a156c5e8ee86facddac227600884d83"
+    },
+    {
+      "path": "result_A7.json",
+      "status": "generated",
+      "role": "пакет черновиков карточек",
+      "source": "pipeline",
+      "bytes": 10114,
+      "sha256": "dc32fef18b4b82078681cf100cb40449de0ba70de094f9e0e627fbdd51e6e2ab"
+    },
+    {
+      "path": "A7_machine_qa.json",
+      "status": "generated",
+      "role": "пакет черновиков карточек",
+      "source": "pipeline",
+      "bytes": 4866,
+      "sha256": "c27d4924d1cce98a7f6c7ce4cf3ea213727ad92b17ad746a07a0ad5d3eb34be6"
+    },
+    {
+      "path": "input_A7_from_passport.json",
+      "status": "generated",
+      "role": "пакет черновиков карточек",
+      "source": "pipeline",
+      "bytes": 4427,
+      "sha256": "29438f58d0ea858484b5232b80669f3dd308363c0ecb75a469e5ade6ae27d351"
+    },
+    {
+      "path": "prompt_A7.md",
+      "status": "generated",
+      "role": "пакет черновиков карточек",
+      "source": "pipeline",
+      "bytes": 6792,
+      "sha256": "5ca543a0095b170d8243cb72243445700dce4f7227bbc0fbd6dfccf3a818c3c0"
+    },
+    {
+      "path": "A7_phrases.txt",
+      "status": "generated",
+      "role": "пакет черновиков карточек",
+      "source": "pipeline",
+      "bytes": 679,
+      "sha256": "1c53db996ef3f54b89d5614375915e7982bd3f75437f0c00abb233e91ed736ae"
+    },
+    {
+      "path": "A8_final.html",
+      "status": "generated",
+      "role": "пакет черновиков карточек",
+      "source": "pipeline",
+      "bytes": 3305,
+      "sha256": "4f50c49044ca923453814db6b49ab121ef55c0233dcb7ac1d3f941a69d7e5563"
+    },
+    {
+      "path": "result_A8.json",
+      "status": "generated",
+      "role": "пакет черновиков карточек",
+      "source": "pipeline",
+      "bytes": 11952,
+      "sha256": "27fb0bb8867dc4a3c41ccaef9750e8756568bfbd744b67b378c14b1c45c23a6f"
+    },
+    {
+      "path": "A8_machine_qa.json",
+      "status": "generated",
+      "role": "пакет черновиков карточек",
+      "source": "pipeline",
+      "bytes": 4915,
+      "sha256": "1d1462708e4393206392fb7ae8ca78d15e34849c998a630444012f6aee641e84"
+    },
+    {
+      "path": "input_A8_from_passport.json",
+      "status": "generated",
+      "role": "пакет черновиков карточек",
+      "source": "pipeline",
+      "bytes": 4781,
+      "sha256": "32cc03d824b04829eddcc73e05dce06b1699cb88f7bf05a50a8b785a2a7bbd39"
+    },
+    {
+      "path": "prompt_A8.md",
+      "status": "generated",
+      "role": "пакет черновиков карточек",
+      "source": "pipeline",
+      "bytes": 7136,
+      "sha256": "966ed8d91ea70d031a18c9d9409d18e667ef042537aacb2bbaea42b32f3a3fd3"
+    },
+    {
+      "path": "A8_phrases.txt",
+      "status": "generated",
+      "role": "пакет черновиков карточек",
+      "source": "pipeline",
+      "bytes": 1038,
+      "sha256": "bcd776016b7093f7e8e3372d8d81c9070029fd1a87359e8a8dccea04893f4811"
+    },
+    {
+      "path": "A9_final.html",
+      "status": "generated",
+      "role": "пакет черновиков карточек",
+      "source": "pipeline",
+      "bytes": 3342,
+      "sha256": "123e25a5f09eb9219e7e4ec18cdf129da473ccfa30e5599ba699fc77cc933059"
+    },
+    {
+      "path": "result_A9.json",
+      "status": "generated",
+      "role": "пакет черновиков карточек",
+      "source": "pipeline",
+      "bytes": 10150,
+      "sha256": "9aae9a98c46e7fa367584e3c840ce67896b7cf17288776f3d565e2447064380e"
+    },
+    {
+      "path": "A9_machine_qa.json",
+      "status": "generated",
+      "role": "пакет черновиков карточек",
+      "source": "pipeline",
+      "bytes": 4906,
+      "sha256": "d9e6a6cdb911f2882b5fc766fb752ac8c41174949c802d00580a04a8bb7e2d82"
+    },
+    {
+      "path": "input_A9_from_passport.json",
+      "status": "generated",
+      "role": "пакет черновиков карточек",
+      "source": "pipeline",
+      "bytes": 4472,
+      "sha256": "d6addd0ed9be0dabf059c2efcd6b44331b80938e2a19c549d3350e26a7e71f1e"
+    },
+    {
+      "path": "prompt_A9.md",
+      "status": "generated",
+      "role": "пакет черновиков карточек",
+      "source": "pipeline",
+      "bytes": 6837,
+      "sha256": "00ed6a1b583201c8b1577a41845c15e7205b8267876e088c6da7b8f29f0ec8b1"
+    },
+    {
+      "path": "A9_phrases.txt",
+      "status": "generated",
+      "role": "пакет черновиков карточек",
+      "source": "pipeline",
+      "bytes": 702,
+      "sha256": "9f99adf02a9c02370e4cee4cec9551154e3bab04fcea50ce5a2613fee3e367df"
+    },
+    {
+      "path": "A10_final.html",
+      "status": "generated",
+      "role": "пакет черновиков карточек",
+      "source": "pipeline",
+      "bytes": 3352,
+      "sha256": "397f79630bd39d609747722fd035599537b2dbfac0f9ba66cc046fc36a544e8e"
+    },
+    {
+      "path": "result_A10.json",
+      "status": "generated",
+      "role": "пакет черновиков карточек",
+      "source": "pipeline",
+      "bytes": 12011,
+      "sha256": "d52b499baec14c8a4e2bd36266cca61c97c39bd4465b43de5baafc46f5999d78"
+    },
+    {
+      "path": "A10_machine_qa.json",
+      "status": "generated",
+      "role": "пакет черновиков карточек",
+      "source": "pipeline",
+      "bytes": 4916,
+      "sha256": "d1c1a807c1657de2513af357a16d90c03b0b96ce828a21d61489b9a104a7d762"
+    },
+    {
+      "path": "input_A10_from_passport.json",
+      "status": "generated",
+      "role": "пакет черновиков карточек",
+      "source": "pipeline",
+      "bytes": 4927,
+      "sha256": "d9fd44fb733710e305bf66491fa388d2d2c47ad76af5b42d24cc375f007e66d6"
+    },
+    {
+      "path": "prompt_A10.md",
+      "status": "generated",
+      "role": "пакет черновиков карточек",
+      "source": "pipeline",
+      "bytes": 7278,
+      "sha256": "611a5a72f92fe3ef5d0f40f29a1083b640a61dc966bafea2775a379486bcd81a"
+    },
+    {
+      "path": "A10_phrases.txt",
+      "status": "generated",
+      "role": "пакет черновиков карточек",
+      "source": "pipeline",
+      "bytes": 1048,
+      "sha256": "b7da4b8b2819e82cf43d601bcd341ad575574edb2c157195e17dc8fbc2851efa"
+    },
+    {
+      "path": "A11_final.html",
+      "status": "generated",
+      "role": "пакет черновиков карточек",
+      "source": "pipeline",
+      "bytes": 3128,
+      "sha256": "a58d1b75b21c4998f4108b5fe6879a12679aec1ceb0fc4637438210877271cb3"
+    },
+    {
+      "path": "result_A11.json",
+      "status": "generated",
+      "role": "пакет черновиков карточек",
+      "source": "pipeline",
+      "bytes": 9854,
+      "sha256": "0801891b6927cc751566a1b87e60ba2e28dbead5d74d6f0ffd0bc2023c1f828c"
+    },
+    {
+      "path": "A11_machine_qa.json",
+      "status": "generated",
+      "role": "пакет черновиков карточек",
+      "source": "pipeline",
+      "bytes": 4921,
+      "sha256": "f325a0d3a0bf63ea0fb05ff565d0baf8f19c160dbbdea2cab15527e840126354"
+    },
+    {
+      "path": "input_A11_from_passport.json",
+      "status": "generated",
+      "role": "пакет черновиков карточек",
+      "source": "pipeline",
+      "bytes": 4548,
+      "sha256": "2a0350f32e127494259623919abbcb04aa31649c52ab4309af40f7636cda6594"
+    },
+    {
+      "path": "prompt_A11.md",
+      "status": "generated",
+      "role": "пакет черновиков карточек",
+      "source": "pipeline",
+      "bytes": 6913,
+      "sha256": "f6c286e39fddb415956ef69228c9f6f7286a4a7c313bfc313431840f1fec347d"
+    },
+    {
+      "path": "A11_phrases.txt",
+      "status": "generated",
+      "role": "пакет черновиков карточек",
+      "source": "pipeline",
+      "bytes": 740,
+      "sha256": "ae3182300c01f3822b7a1595997601981b30a4e3a1fc7e9df52efca7ef5a5874"
+    },
+    {
+      "path": "A14_final.html",
+      "status": "generated",
+      "role": "пакет черновиков карточек",
+      "source": "pipeline",
+      "bytes": 3422,
+      "sha256": "eb098d922f88bddee4ee81502c37ebbf47b7e64f93c8d50af91262a0422d9169"
+    },
+    {
+      "path": "result_A14.json",
+      "status": "generated",
+      "role": "пакет черновиков карточек",
+      "source": "pipeline",
+      "bytes": 11723,
+      "sha256": "3820f9dfd9b48c26b89c719667f866a7cc6bed9599c5179497a3f63a894deefb"
+    },
+    {
+      "path": "A14_machine_qa.json",
+      "status": "generated",
+      "role": "пакет черновиков карточек",
+      "source": "pipeline",
+      "bytes": 4891,
+      "sha256": "398cd85f240a53692c00b6a1c618b382dc7e209326bb689ce5489ead72128314"
+    },
+    {
+      "path": "input_A14_from_passport.json",
+      "status": "generated",
+      "role": "пакет черновиков карточек",
+      "source": "pipeline",
+      "bytes": 4746,
+      "sha256": "07c3a5c828d81add4021a4da8df13f59a5ceeca31cf2fc279f9122a9e0e0fecd"
+    },
+    {
+      "path": "prompt_A14.md",
+      "status": "generated",
+      "role": "пакет черновиков карточек",
+      "source": "pipeline",
+      "bytes": 7103,
+      "sha256": "40b417b8c2ae23432183d236274648cb1001f71a76d554dda7fd376ee6562339"
+    },
+    {
+      "path": "A14_phrases.txt",
+      "status": "generated",
+      "role": "пакет черновиков карточек",
+      "source": "pipeline",
+      "bytes": 984,
+      "sha256": "a0769aae4e80f98cfe4b34631c9b60e3298ed17d04e3cae93c04ae82b772eb55"
+    },
+    {
+      "path": "A15_final.html",
+      "status": "generated",
+      "role": "пакет черновиков карточек",
+      "source": "pipeline",
+      "bytes": 3302,
+      "sha256": "8e0071c2a31e9c2e600aff64e966cadaec4abbf12421d7ed0793fa47c9dbad7b"
+    },
+    {
+      "path": "result_A15.json",
+      "status": "generated",
+      "role": "пакет черновиков карточек",
+      "source": "pipeline",
+      "bytes": 12042,
+      "sha256": "feab857dd962101adf44b96594cb7196c99ab671a1c8dc94b5338ae653e22c66"
+    },
+    {
+      "path": "A15_machine_qa.json",
+      "status": "generated",
+      "role": "пакет черновиков карточек",
+      "source": "pipeline",
+      "bytes": 4913,
+      "sha256": "0925cc3070f34d7adbce2a2e9c4d3b30aaa033ba9699797c36e405a168ab08e5"
+    },
+    {
+      "path": "input_A15_from_passport.json",
+      "status": "generated",
+      "role": "пакет черновиков карточек",
+      "source": "pipeline",
+      "bytes": 4853,
+      "sha256": "d1c50f34eaef4c717863f49b3e6310b8199b3448c33adba80c6b3596a8e27dfc"
+    },
+    {
+      "path": "prompt_A15.md",
+      "status": "generated",
+      "role": "пакет черновиков карточек",
+      "source": "pipeline",
+      "bytes": 7206,
+      "sha256": "33fea30bdaaffbf66a72ad88d11955a18843fcfbcb9428a5b30f8f9697089ac3"
+    },
+    {
+      "path": "A15_phrases.txt",
+      "status": "generated",
+      "role": "пакет черновиков карточек",
+      "source": "pipeline",
+      "bytes": 1031,
+      "sha256": "3e61c35e93c3816a79d3e19b77616294fea09aea8de437fbf5647b723cb864a0"
+    },
+    {
+      "path": "finalize_batch.py",
+      "status": "generated",
+      "role": "пакет черновиков карточек",
+      "source": "pipeline",
+      "bytes": 9636,
+      "sha256": "8a0169f400d6676c88bf7a9cb671b4b2820cb5fef17427e571b0b4b7576e7ce8"
+    },
+    {
+      "path": "spec_curated.py",
+      "status": "generated",
+      "role": "пакет черновиков карточек",
+      "source": "pipeline",
+      "bytes": 19995,
+      "sha256": "25aa484489e87233d3939c3c22540032db6c900e5c39cdeedea0a65deb763f60"
+    },
+    {
+      "path": "anti_spam_check.json",
+      "status": "generated",
+      "role": "пакет черновиков карточек",
+      "source": "pipeline",
+      "bytes": 954,
+      "sha256": "7ec7e4023e1d9f63f1be8f3c941c4bd36f61fdfc394463d4feee15d413fe96b6"
+    },
+    {
+      "path": "A1_INTENT_REVIEW.md",
+      "status": "generated",
+      "role": "объединение/интент/бренды",
+      "source": "pipeline",
+      "bytes": 2590,
+      "sha256": "2f6b31780a387a0e9a3377f5eb8b9a94dba5cf3cd246804f40fd1346ddc2903f"
+    },
+    {
+      "path": "A5_BRANDS_QUESTION.md",
+      "status": "generated",
+      "role": "объединение/интент/бренды",
+      "source": "pipeline",
+      "bytes": 2618,
+      "sha256": "c42f36fb9edfe10c48bd7bd59d1e2b0778c124ebadc838199c9a14f5c3f475df"
+    },
+    {
+      "path": "MERGE_A3_A4_REPORT.md",
+      "status": "generated",
+      "role": "объединение/интент/бренды",
+      "source": "pipeline",
+      "bytes": 1352,
+      "sha256": "8bd8952382872886e7654ba8515ba205728f4c3cabc5d2349bf021dda66b48dc"
+    },
+    {
+      "path": "project_passport.backup_before_merge_A3_A4.json",
+      "status": "generated",
+      "role": "объединение/интент/бренды",
+      "source": "pipeline",
+      "bytes": 32333,
+      "sha256": "3e8a9946f4bf1fc08262042e48440cea21a60aa329c53497dc2040b43ff5f89e"
+    },
+    {
+      "path": "info_gate.py",
+      "status": "generated",
+      "role": "шлюз полноты информации",
+      "source": "pipeline",
+      "bytes": 3388,
+      "sha256": "d93fd9a259e8496579b8f10b413f234d40d8a5dc37ba8f824a0a4b1a648db1c8"
+    },
+    {
+      "path": "required_info_registry.json",
+      "status": "generated",
+      "role": "шлюз полноты информации",
+      "source": "pipeline",
+      "bytes": 1819,
+      "sha256": "1bf7fa8935eefe9af78f1108ebade19a8a6a5fc4b5e84fcfacd354e7376deac5"
+    },
+    {
+      "path": "info_gate_report.json",
+      "status": "generated",
+      "role": "шлюз полноты информации",
+      "source": "pipeline",
+      "bytes": 6910,
+      "sha256": "c21f43ba4cf5b8b5a701586c01d2c788f4a8bd73f73b47aa83e77478701e883b"
+    },
+    {
+      "path": "INFO_GATE_RULES.md",
+      "status": "generated",
+      "role": "шлюз полноты информации",
+      "source": "pipeline",
+      "bytes": 2189,
+      "sha256": "27571b76ef3f02429099d89b9c0fa7beefb448c57c66e925f63f9787ac59cf4a"
+    },
+    {
+      "path": "compose_cards_blocked.json",
+      "status": "generated",
+      "role": "шлюз полноты информации",
+      "source": "pipeline",
+      "bytes": 7386,
+      "sha256": "5c0f7f5c23b80db35b2f7e11d1a213595480b39ca8b190f5cca103c0a9eea49c"
+    },
+    {
+      "path": "info_gate_stdout.txt",
+      "status": "generated",
+      "role": "шлюз полноты информации",
+      "source": "pipeline",
+      "bytes": 3112,
+      "sha256": "f05f8f2cdebfde3a688a4036fd050aa55206f8f8fb19da54a9eca54149ac395f"
+    },
+    {
+      "path": "A5_SPECIFICS_PROPOSAL.json",
+      "status": "generated",
+      "role": "утверждение/цены/A1",
+      "source": "pipeline",
+      "bytes": 2400,
+      "sha256": "fa26b148efaac4aaddccfcb3c793d237837c96e4dc582fb23e3570e3c781f831"
+    },
+    {
+      "path": "titles_for_approval.json",
+      "status": "generated",
+      "role": "утверждение/цены/A1",
+      "source": "pipeline",
+      "bytes": 2124,
+      "sha256": "bca5a913f447911df4aa3775abd7207d7aa0575e1bccae087c9ba9db0519bcd9"
+    },
+    {
+      "path": "APPROVAL_REQUEST.md",
+      "status": "generated",
+      "role": "утверждение/цены/A1",
+      "source": "pipeline",
+      "bytes": 4582,
+      "sha256": "7e98f83b7b80c3f39267a5d126f843fea0ded2e60f445747342f2c3746d48261"
+    },
+    {
+      "path": "prices_confirmed.json",
+      "status": "generated",
+      "role": "утверждение/цены/A1",
+      "source": "pipeline",
+      "bytes": 8862,
+      "sha256": "ecf6e79407b5facc25d60a5df921a613193abebeb85ee491f161aabe83ed43a8"
+    },
+    {
+      "path": "A1_product_heads_parked.json",
+      "status": "generated",
+      "role": "утверждение/цены/A1",
+      "source": "pipeline",
+      "bytes": 156,
+      "sha256": "0f0067258b1a0caddb6e3d187972b62cd1a38822ec4dad3b73cacfd1ac2e537c"
+    },
+    {
+      "path": "project_passport.backup_before_A1_service_split.json",
+      "status": "generated",
+      "role": "утверждение/цены/A1",
+      "source": "pipeline",
+      "bytes": 34342,
+      "sha256": "eed27b82d3748f1e24da24e135a7b1b88d4ff955bf80dd62a96cef1e70db6a4a"
+    },
+    {
+      "path": "PROJECT_ARTIFACT.html",
+      "status": "generated",
+      "role": "единый HTML-артефакт проекта",
+      "source": "pipeline",
+      "bytes": 153487,
+      "sha256": "74d00e197e732f2360e0ab88d053aa9fe1839c75fde1247d5ba2aa5a5d599040"
+    },
+    {
+      "path": "PROJECT_ARTIFACT.json",
+      "status": "generated",
+      "role": "JSON-снимок артефакта",
+      "source": "pipeline",
+      "bytes": 80476,
+      "sha256": "60e7bb7555a260d309760984973cd9f7d4caf9b2a5c217be7cc695fc212841df"
+    },
+    {
+      "path": "build_artifact.py",
+      "status": "generated",
+      "role": "генератор артефакта",
+      "source": "pipeline",
+      "bytes": 16523,
+      "sha256": "b6fe97cafb95369b46c381d2a5c2ccdb3e3640c5e7d7c864fe45b52bacaee54a"
+    },
+    {
+      "path": "APPROVAL_CONSOLE.html",
+      "status": "generated",
+      "role": "интерактивная панель утверждений",
+      "source": "pipeline",
+      "bytes": 20902,
+      "sha256": "e3338631a75168247d1ebb9d1ffa4566c84771c2d042118ac3408bc548e5a074"
+    },
+    {
+      "path": "build_approval_console.py",
+      "status": "generated",
+      "role": "генератор панели утверждений",
+      "source": "pipeline",
+      "bytes": 10614,
+      "sha256": "baa05f643df02f81b53e61c77664277f8d5f745001723774aec912ef3b14faec"
+    },
+    {
+      "path": "agent_pipeline.py",
+      "status": "generated",
+      "role": "единый воспроизводимый конвейер агента",
+      "source": "pipeline",
+      "bytes": 7442,
+      "sha256": "d35b9a6ccdcbba636670c7d31753f16d7617659cadeb2a380d5576e0ff1cc935"
+    },
+    {
+      "path": "apply_decisions.py",
+      "status": "generated",
+      "role": "применение подтверждённых решений",
+      "source": "pipeline",
+      "bytes": 4001,
+      "sha256": "541c14d4e523339a3164c4cdcdc85c44c059fb831d71e7e70246db1fd676684f"
+    },
+    {
+      "path": "decisions.json",
+      "status": "generated",
+      "role": "подтверждённые решения",
+      "source": "pipeline",
+      "bytes": 2014,
+      "sha256": "c9ec6471c1be9a98b90c6ff08ad940833c7f73c955f07888e84ff33351b2a4e7"
+    },
+    {
+      "path": "AGENT_PIPELINE_README.md",
+      "status": "generated",
+      "role": "инструкция конвейера",
+      "source": "pipeline",
+      "bytes": 4303,
+      "sha256": "6306c6ce016d032d833ed9f75790c4d898a1ef5d9228d580960548b930bb7c4d"
+    },
+    {
+      "path": "AGENT_PIPELINE_BUNDLE.zip",
+      "status": "generated",
+      "role": "переносимый пакет конвейера",
+      "source": "pipeline",
+      "bytes": 522779,
+      "sha256": "726501e47ec66fffee45fcda87fb4e039a66814a2b9477d0b281a693f997ccad"
+    },
+    {
+      "path": "approved_titles.json",
+      "status": "generated",
+      "role": "утверждённые заголовки",
+      "source": "pipeline",
+      "bytes": 172,
+      "sha256": "00708352e2f4d825ac04ab07b4ebed9a4ebbaca79dfaad573dcb3c86c65a4642"
+    },
+    {
+      "path": "pipeline_qa_report.json",
+      "status": "generated",
+      "role": "QA всех карточек",
+      "source": "pipeline",
+      "bytes": 941,
+      "sha256": "30d06037b9f77796d59c61d788b4b2407dafec4007f35c0467243eef182449f0"
+    },
+    {
+      "path": "build_project_os.py",
+      "status": "generated",
+      "role": "генератор PROJECT_OS",
+      "source": "pipeline",
+      "bytes": 38184,
+      "sha256": "e18e5502b755c69b5e046d44f156eb5bcc3bd9a13566236b4b4fd5974d1d158e"
+    },
+    {
+      "path": "PROJECT_OS.zip",
+      "status": "generated",
+      "role": "Операционная система проекта (пакет)",
+      "source": "pipeline",
+      "bytes": 560539,
+      "sha256": "b0b38dffa531bffbff2711f6b0f886381efc32feb023e834e3b9b11a295231e2"
+    },
+    {
+      "path": "PROJECT_OS/index.html",
+      "status": "generated",
+      "role": "точка входа PROJECT_OS",
+      "source": "pipeline",
+      "bytes": 8132,
+      "sha256": "5b39b3c17a9128a888e0160390d63cb48bdadef8faa4ffdd317b1ac408199f96"
+    },
+    {
+      "path": "build_os_console.py",
+      "status": "generated",
+      "role": "генератор интерфейса с подсказками",
+      "source": "pipeline",
+      "bytes": 24959,
+      "sha256": "81b0897522a4a6751c11a724bb98cf8382bbb4b3772b8672dd6163c80948d3ee"
+    },
+    {
+      "path": "OS_CONSOLE.html",
+      "status": "generated",
+      "role": "самодостаточный интерфейс (копия)",
+      "source": "pipeline",
+      "bytes": 55341,
+      "sha256": "839286b777f99fce57e49b0281ee6047d44e91f6ac4f1e0bffe535f5978067d3"
+    },
+    {
+      "path": "PROJECT_OS/console/os_console.html",
+      "status": "generated",
+      "role": "единый интерфейс PROJECT_OS",
+      "source": "pipeline",
+      "bytes": 55341,
+      "sha256": "839286b777f99fce57e49b0281ee6047d44e91f6ac4f1e0bffe535f5978067d3"
+    }
+  ],
+  "generated_outputs_expected": [
+    "queries_accepted.json",
+    "queries_parked.json",
+    "queries_intent_check.json",
+    "clusters_auto.json",
+    "A2_platform_check.json",
+    "preflight_v3_passport_dryrun.json"
+  ],
+  "review_docs": [
+    "ASSEMBLY_REPORT.md",
+    "AUTOMATION_OPTIONS.md",
+    "STAGE_INSTRUCTIONS.md",
+    "USER_REQUEST_TEMPLATES.json",
+    "GENERATOR_REVIEW.md",
+    "PLATFORM_CHECKS_REVIEW.md",
+    "RULES_ALIGNMENT_REVIEW.md",
+    "NORMALIZER_REVIEW.md",
+    "PASSPORT_ARCHIVE_REVIEW.md",
+    "PREFLIGHT_FILTER_V3_REVIEW.md",
+    "COLLECTOR_REVIEW.md",
+    "QUERIES_REAL_RUN_REPORT.md",
+    "A2_FULL_QA_REPORT.md",
+    "A2_READY_REPORT.md",
+    "REAL_EXPORT_REPORT.md",
+    "PIPELINE_DECISIONS.md",
+    "EXECUTION_REPORT.md"
+  ],
+  "generated_outputs_present": [
+    "queries_accepted.json",
+    "queries_parked.json",
+    "queries_intent_check.json",
+    "queries_real_preflight_report.json",
+    "A2_platform_check.json",
+    "preflight_v3_passport_dryrun.json",
+    "A2_machine_qa.json",
+    "input_A2_from_passport.json",
+    "A2_final_v2.html",
+    "result_A2_v2.json",
+    "avito_export_2026-12-01_normalized.json",
+    "avito_export_2026-12-01_report.json",
+    "capacity_table.json",
+    "brand_candidates_draft.json"
+  ],
+  "updated_at": "2026-12-12T08:07:26.753331+00:00",
+  "current_a2": {
+    "html": "A2_final_v3.html",
+    "result": "result_A2_v3.json",
+    "qa": "A2_machine_qa_v3.json",
+    "b1_len": 130,
+    "chars": 1671,
+    "passed": true
+  },
+  "passport_control": {
+    "ads": 14,
+    "phrases": 180,
+    "freq_sum": 1076096
+  },
+  "recommendations": [
+    "Для качественных кандидатов конкретики нужны collector-экспорты по конкретным запросам кластеров."
+  ],
+  "cards_batch": {
+    "passed": 8,
+    "skipped_deficit": [
+      "A12",
+      "A13"
+    ],
+    "preview": "CARDS_BATCH_PREVIEW.html",
+    "report": "CARDS_BATCH_REPORT.md",
+    "prices_needed": "prices_needed.json"
+  },
+  "launch_gate": {
+    "ok_to_launch": false,
+    "missing_count": 5,
+    "report": "info_gate_report.json",
+    "rules": "INFO_GATE_RULES.md"
+  },
+  "current_a1": {
+    "html": "A1_final.html",
+    "result": "result_A1.json",
+    "qa": "A1_machine_qa.json",
+    "passed": true,
+    "b1_len": 130,
+    "chars": 1578,
+    "title": "Настройка частотного преобразователя и ремонт"
+  },
+  "artifact": {
+    "html": "PROJECT_ARTIFACT.html",
+    "json": "PROJECT_ARTIFACT.json"
+  },
+  "agent_pipeline": {
+    "runner": "agent_pipeline.py",
+    "bundle": "AGENT_PIPELINE_BUNDLE.zip",
+    "readme": "AGENT_PIPELINE_README.md",
+    "command": "python3 agent_pipeline.py all"
+  },
+  "project_os": {
+    "folder": "PROJECT_OS",
+    "entry": "PROJECT_OS/index.html",
+    "bundle": "PROJECT_OS.zip",
+    "runner": "PROJECT_OS/agent_pipeline.py",
+    "command": "python3 agent_pipeline.py all",
+    "interface": "PROJECT_OS/index.html (self-contained, с подсказками)"
+  }
+}
