@@ -1,0 +1,185 @@
+{
+  "version": "1.0",
+  "purpose": "Шаблоны запросов к пользователю по этапам конвейера. Подставляйте значения в фигурные скобки. Не выдумывайте факты, цены и обещания.",
+  "principles": [
+    "Пустое обязательное поле профиля — вопрос пользователю.",
+    "Правила площадки выше внутренних правил проекта.",
+    "Цены не предлагать; источник цен — только пользователь.",
+    "Дефицит фраз одной карточки не блокирует остальные карточки.",
+    "Объединение и поглощение кластеров — только по явному подтверждению.",
+    "Названия тем, спорные фразы и синонимы предлагает машина, утверждает пользователь.",
+    "Исходные файлы пользователя не менять без подтверждения."
+  ],
+  "statuses": [
+    "ready",
+    "awaiting_user",
+    "awaiting_phrases",
+    "awaiting_intent_check",
+    "awaiting_facts",
+    "blocked",
+    "done",
+    "skipped"
+  ],
+  "requests": [
+    {
+      "id": "S0_MISSING_SOURCES",
+      "stage": 0,
+      "name": "Приём исходников",
+      "trigger": "missing_required_files",
+      "blocking": false,
+      "message": "Пришлите, пожалуйста, недостающие файлы: {missing_files}. Если файл пока недоступен, напишите, можно ли работать без него и какие ограничения принять.",
+      "placeholders": ["missing_files"],
+      "expected_response": "Файлы или разрешение продолжать с ограничениями."
+    },
+    {
+      "id": "S1_PROFILE_EMPTY",
+      "stage": 1,
+      "name": "Профиль не заполнен",
+      "trigger": "profile_empty_or_partial",
+      "blocking": true,
+      "message": "Заполните, пожалуйста, анкету тематики: категория и подкатегория; что оказываете и чего НЕ делаете; аудитория; город и радиус; входная услуга, цена, единица; тип исполнителя; доказательства; гарантия; условия; юр.статус, НДС, документы; конкретика; фильтр; запрещённые обещания; синонимы и аббревиатуры. Можно ответить по пунктам.",
+      "placeholders": [],
+      "expected_response": "Ответы по анкете или заполненный profile.json."
+    },
+    {
+      "id": "S1_PROFILE_MISSING_FIELDS",
+      "stage": 1,
+      "name": "Не хватает обязательных полей профиля",
+      "trigger": "required_profile_fields_missing",
+      "blocking": true,
+      "message": "В профиле не хватает обязательных полей: {missing_fields}. Пришлите значения или напишите, что поле неприменимо. Пустые обязательные поля я не буду заполнять предположениями.",
+      "placeholders": ["missing_fields"],
+      "expected_response": "Значения полей или явная неприменимость."
+    },
+    {
+      "id": "S2_QUERIES_INPUT",
+      "stage": 2,
+      "name": "Приём запросов",
+      "trigger": "queries_missing_or_format_unknown",
+      "blocking": true,
+      "message": "Пришлите queries.tsv в формате: запрос<TAB>частота. Если есть заголовок, другой разделитель или другой формат, укажите это. Если частот нет, напишите, можно ли работать без частот и как ранжировать фразы.",
+      "placeholders": [],
+      "expected_response": "Файл запросов или разрешение работать без частот."
+    },
+    {
+      "id": "S3_PARKED_REVIEW",
+      "stage": 3,
+      "name": "Спорные отсеянные фразы",
+      "trigger": "parked_queries_need_review",
+      "blocking": false,
+      "message": "Предфильтр отсеял фразы: {parked_examples}. Подтвердите, пожалуйста: оставить отсеянными, вернуть в работу или уточнить маркеры темы/аудитории/товарных слов. Без подтверждения спорные фразы автоматически не возвращаю.",
+      "placeholders": ["parked_examples"],
+      "expected_response": "Решение по каждой спорной фразе или уточнение маркеров."
+    },
+    {
+      "id": "S4_INTENT_CHECK",
+      "stage": 4,
+      "name": "Проверка товарного интента",
+      "trigger": "intent_check_queries_present",
+      "blocking": true,
+      "message": "Нужно проверить товарный интент по фразам: {intent_check_queries}. Метод из профиля: {product_intent_measure}. Порог: {product_intent_threshold}. Пришлите долю товарной выдачи или решение «оставить / отсеять». Если проверку выполнить нельзя, напишите, оставить фразы в очереди awaiting_intent_check или исключить их.",
+      "placeholders": ["intent_check_queries", "product_intent_measure", "product_intent_threshold"],
+      "expected_response": "Результаты проверки интента или решение об очереди/исключении."
+    },
+    {
+      "id": "S6_CLUSTER_CONFIRMATION",
+      "stage": 6,
+      "name": "Подтверждение раскладки",
+      "trigger": "clusters_need_confirmation",
+      "blocking": true,
+      "message": "Подтвердите раскладку: названия тем, спорные фразы, синонимы и дефицитные кластеры. По дефицитам выберите действие: request_more — добрать фразы; merge_related — объединить с близкой темой; absorb_into_existing — поглотить в существующую карточку; flexible_min_3_7 — использовать гибкий минимум, если разрешено командой. Объединение и поглощение выполняю только после подтверждения.",
+      "placeholders": [],
+      "expected_response": "Утверждение тем/синонимов/спорных фраз и действия по дефицитам."
+    },
+    {
+      "id": "S7_CAPACITY_CONFLICT",
+      "stage": 7,
+      "name": "Конфликт ёмкости",
+      "trigger": "clusters_exceed_capacity",
+      "blocking": false,
+      "message": "Кластеров больше, чем ёмкость: {clusters_count} из {capacity_total}. По умолчанию заполняю по убыванию частоты. Подтвердите или укажите приоритетные темы вручную.",
+      "placeholders": ["clusters_count", "capacity_total"],
+      "expected_response": "Подтверждение заполнения по частоте или ручной приоритет."
+    },
+    {
+      "id": "S8_AMBIGUOUS_LINKS",
+      "stage": 8,
+      "name": "Спорные вложения и варианты",
+      "trigger": "ambiguous_attachments_or_variants",
+      "blocking": false,
+      "message": "Есть спорные связи карточек: {ambiguous_links}. Подтвердите, какие объявления сделать самостоятельными, какие вложенными, какие вариантами. Без подтверждения спорные связи оставляю самостоятельными.",
+      "placeholders": ["ambiguous_links"],
+      "expected_response": "Решения по связям карточек."
+    },
+    {
+      "id": "S9_MISSING_FACTS",
+      "stage": 9,
+      "name": "Не хватает фактов для текста",
+      "trigger": "required_facts_missing",
+      "blocking": true,
+      "message": "Для карточек {card_ids} не хватает фактов: {missing_facts}. Пришлите значения или напишите, что блок неприменим. Обязательные факты не выдумываю. Необязательные блоки могу опустить только после подтверждения.",
+      "placeholders": ["card_ids", "missing_facts"],
+      "expected_response": "Факты или разрешение опустить неприменимые блоки."
+    },
+    {
+      "id": "S9_PHRASE_DEFICIT",
+      "stage": 9,
+      "name": "Дефицит фраз",
+      "trigger": "card_phrases_below_minimum",
+      "blocking": false,
+      "message": "Карточка {card_id}: {n} фраз из {min_phrases_per_ad}. Текст не пишу. Нужно добрать ещё {need} фраз или разрешить гибкий минимум, если это предусмотрено командой. Остальные карточки продолжаю.",
+      "placeholders": ["card_id", "n", "min_phrases_per_ad", "need"],
+      "expected_response": "Дополнительные фразы или разрешение гибкого минимума."
+    },
+    {
+      "id": "S10_TITLE_RULE_CONFLICT",
+      "stage": 10,
+      "name": "Спорный заголовок",
+      "trigger": "title_violates_rules",
+      "blocking": true,
+      "message": "Заголовок {title} нарушает правило: {rule}. Варианты исправления: {options}. Выберите вариант или пришлите свой. Факты и ключевую фразу без подтверждения не меняю.",
+      "placeholders": ["title", "rule", "options"],
+      "expected_response": "Выбранный вариант заголовка или пользовательская формулировка."
+    },
+    {
+      "id": "S11_PRICES_REQUEST",
+      "stage": 11,
+      "name": "Цены для прайса",
+      "trigger": "user_wants_prices",
+      "blocking": false,
+      "message": "Названия прайса подготовлены без цен. Цены не предлагаю. Если нужно добавить цены, пришлите их сами: услуга — цена — единица.",
+      "placeholders": [],
+      "expected_response": "Пользовательские цены или отказ от добавления цен."
+    },
+    {
+      "id": "S12_BLOCKING_CHECK",
+      "stage": 12,
+      "name": "Блокирующая проверка",
+      "trigger": "blocking_qa_or_platform_check",
+      "blocking": true,
+      "message": "Карточка {card_id} не проходит блокирующую проверку: {check}. Причина: {reason}. Пришлите исправленный факт/формулировку или разрешите изменить структуру. Факты автоматически не режу.",
+      "placeholders": ["card_id", "check", "reason"],
+      "expected_response": "Исправленный факт/формулировка или разрешение на структурное изменение."
+    },
+    {
+      "id": "S12_WARNING",
+      "stage": 12,
+      "name": "Предупреждение проверки",
+      "trigger": "non_blocking_warning",
+      "blocking": false,
+      "message": "Есть предупреждение: {warning}. Можно оставить как есть или исправить. Подтвердите действие.",
+      "placeholders": ["warning"],
+      "expected_response": "Оставить предупреждение или исправить."
+    },
+    {
+      "id": "S13_EXPORT_CONFIRMATION",
+      "stage": 13,
+      "name": "Выгрузка и архив",
+      "trigger": "package_ready_for_export",
+      "blocking": true,
+      "message": "Пакет готов: {done_count} карточек, {awaiting_count} в ожидании, {blocked_count} заблокировано. Подтвердите выгрузку и добавление в архив. Если нужно, укажите имя пакета/версии.",
+      "placeholders": ["done_count", "awaiting_count", "blocked_count"],
+      "expected_response": "Подтверждение выгрузки и имя пакета/версии при необходимости."
+    }
+  ]
+}

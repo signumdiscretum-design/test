@@ -1,0 +1,40 @@
+{
+  "file": "title rules.json",
+  "status": "project_canonical_reconstruction",
+  "scope": {"platform": "avito", "section": "Услуги", "field": "title"},
+  "sources": [
+    "https://support.avito.ru/pro/articles/3856",
+    "https://support.avito.ru/pro/articles/3859",
+    "https://www.avito.ru/legal/services/services-listings",
+    "https://www.avito.ru/legal/rules/listings/listing-policy"
+  ],
+  "length": {"min": 1, "max": 50, "enforcement_overflow": "truncate_or_reject"},
+  "content_rules": [
+    {"id": "T01", "rule": "название конкретной услуги, а не общее слово", "severity": "blocking"},
+    {"id": "T02", "rule": "соответствие описанию, цене, фото и категории", "severity": "blocking"},
+    {"id": "T03", "rule": "запрещено перечисление несвязанных услуг", "severity": "blocking"},
+    {"id": "T04", "rule": "запрещены наборы ключей и хештеги", "severity": "blocking"},
+    {"id": "T05", "rule": "запрещены контакты, ссылки, названия сайтов/групп/каналов/профилей", "severity": "blocking"},
+    {"id": "T06", "rule": "запрещены цена, цифры с ₽/руб, слово цена", "severity": "blocking"},
+    {"id": "T07", "rule": "запрещены скидка/акция и аналоги", "severity": "blocking"},
+    {"id": "T08", "rule": "подарок/презент/бонус/сувенир только с конкретным бесплатным предложением", "severity": "blocking"},
+    {"id": "T09", "rule": "запрещены слова привлечения внимания: кликай, заходи, внимание, недорого, за разумные деньги, по отличной цене", "severity": "soft", "enforcement": "auto_remove_or_rank_down"},
+    {"id": "T10", "rule": "запрещены упоминания/одобрение Авито", "severity": "blocking"},
+    {"id": "T11", "rule": "Компания/Команда: нельзя ФИО и я частный мастер; исключение ИП Имя Фамилия", "severity": "blocking"},
+    {"id": "T12", "rule": "запрещена запрещённая законом информация, оскорбления, угрозы, нецензурная лексика", "severity": "blocking"}
+  ],
+  "format_rules": [
+    {"id": "F01", "rule": "CAPS целиком запрещён", "severity": "soft"},
+    {"id": "F02", "rule": "эмодзи запрещены", "severity": "soft"},
+    {"id": "F03", "rule": "спецсимволы типа ★ запрещены", "severity": "soft"},
+    {"id": "F04", "rule": "множественные !!! запрещены", "severity": "soft"},
+    {"id": "F05", "rule": "разрядка букв пробелами запрещена", "severity": "soft"},
+    {"id": "F06", "rule": "повторы слов/букв запрещены", "severity": "soft"},
+    {"id": "F07", "rule": "лишние пробелы запрещены", "severity": "soft"}
+  ],
+  "project_overrides_internal": [
+    {"id": "PT01", "rule": "гео в заголовок не ставим", "basis": "рекомендация Авито + экономия символов"},
+    {"id": "PT02", "rule": "топ-1 локальной частоты точным вхождением, остальные ВЧ если влезают", "basis": "P39"},
+    {"id": "PT03", "rule": "заголовок после текста, ключи заголовка должны быть в тексте", "basis": "P35"}
+  ]
+}

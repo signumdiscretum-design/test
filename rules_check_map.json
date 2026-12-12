@@ -1,0 +1,402 @@
+[
+  {
+    "field": "title",
+    "rule_id": "T01",
+    "rule": "название конкретной услуги, а не общее слово",
+    "rule_severity": "blocking",
+    "check_codes": "TITLE_TOP1_EXACT",
+    "coverage": "partial",
+    "mode": "automatic+manual",
+    "note": "конкретность услуги семантически не проверяется"
+  },
+  {
+    "field": "title",
+    "rule_id": "T02",
+    "rule": "соответствие описанию, цене, фото и категории",
+    "rule_severity": "blocking",
+    "check_codes": "MANUAL_REVIEW",
+    "coverage": "manual",
+    "mode": "manual",
+    "note": "соответствие описанию/цене/фото/категории"
+  },
+  {
+    "field": "title",
+    "rule_id": "T03",
+    "rule": "запрещено перечисление несвязанных услуг",
+    "rule_severity": "blocking",
+    "check_codes": "MANUAL_REVIEW",
+    "coverage": "manual",
+    "mode": "manual",
+    "note": "несвязанные услуги"
+  },
+  {
+    "field": "title",
+    "rule_id": "T04",
+    "rule": "запрещены наборы ключей и хештеги",
+    "rule_severity": "blocking",
+    "check_codes": "TITLE_NO_HASHTAG;TITLE_NOT_KEYLIST",
+    "coverage": "partial",
+    "mode": "automatic",
+    "note": "эвристика запятых"
+  },
+  {
+    "field": "title",
+    "rule_id": "T05",
+    "rule": "запрещены контакты, ссылки, названия сайтов/групп/каналов/профилей",
+    "rule_severity": "blocking",
+    "check_codes": "NO_SOCIALS;NO_OFFSITE",
+    "coverage": "gap",
+    "mode": "automatic+manual",
+    "note": "нет универсальной проверки телефона/email/URL в заголовке"
+  },
+  {
+    "field": "title",
+    "rule_id": "T06",
+    "rule": "запрещены цена, цифры с ₽/руб, слово цена",
+    "rule_severity": "blocking",
+    "check_codes": "TITLE_NO_PRICE",
+    "coverage": "covered",
+    "mode": "automatic",
+    "note": ""
+  },
+  {
+    "field": "title",
+    "rule_id": "T07",
+    "rule": "запрещены скидка/акция и аналоги",
+    "rule_severity": "blocking",
+    "check_codes": "TITLE_TRIGGERS",
+    "coverage": "partial",
+    "mode": "automatic",
+    "note": "severity soft вместо blocking"
+  },
+  {
+    "field": "title",
+    "rule_id": "T08",
+    "rule": "подарок/презент/бонус/сувенир только с конкретным бесплатным предложением",
+    "rule_severity": "blocking",
+    "check_codes": "TITLE_TRIGGERS",
+    "coverage": "gap",
+    "mode": "manual",
+    "note": "нет условия конкретного бесплатного предложения"
+  },
+  {
+    "field": "title",
+    "rule_id": "T09",
+    "rule": "запрещены слова привлечения внимания: кликай, заходи, внимание, недорого, за разумные деньги, по отличной цене",
+    "rule_severity": "soft",
+    "check_codes": "TITLE_TRIGGERS",
+    "coverage": "partial",
+    "mode": "automatic",
+    "note": "список слов не полный"
+  },
+  {
+    "field": "title",
+    "rule_id": "T10",
+    "rule": "запрещены упоминания/одобрение Авито",
+    "rule_severity": "blocking",
+    "check_codes": "NO_AVITO_MENTION",
+    "coverage": "covered",
+    "mode": "automatic",
+    "note": ""
+  },
+  {
+    "field": "title",
+    "rule_id": "T11",
+    "rule": "Компания/Команда: нельзя ФИО и я частный мастер; исключение ИП Имя Фамилия",
+    "rule_severity": "blocking",
+    "check_codes": "EXECUTOR_TYPE",
+    "coverage": "partial",
+    "mode": "automatic+manual",
+    "note": "нет ФИО и исключения ИП"
+  },
+  {
+    "field": "title",
+    "rule_id": "T12",
+    "rule": "запрещена запрещённая законом информация, оскорбления, угрозы, нецензурная лексика",
+    "rule_severity": "blocking",
+    "check_codes": "MANUAL_REVIEW",
+    "coverage": "manual",
+    "mode": "manual",
+    "note": ""
+  },
+  {
+    "field": "title",
+    "rule_id": "F01",
+    "rule": "CAPS целиком запрещён",
+    "rule_severity": "soft",
+    "check_codes": "NO_CAPS",
+    "coverage": "covered",
+    "mode": "automatic",
+    "note": "severity blocking вместо soft"
+  },
+  {
+    "field": "title",
+    "rule_id": "F02",
+    "rule": "эмодзи запрещены",
+    "rule_severity": "soft",
+    "check_codes": "TITLE_NO_EMOJI",
+    "coverage": "covered",
+    "mode": "automatic",
+    "note": "severity blocking вместо soft"
+  },
+  {
+    "field": "title",
+    "rule_id": "F03",
+    "rule": "спецсимволы типа ★ запрещены",
+    "rule_severity": "soft",
+    "check_codes": "NO_SPECIAL",
+    "coverage": "covered",
+    "mode": "automatic",
+    "note": ""
+  },
+  {
+    "field": "title",
+    "rule_id": "F04",
+    "rule": "множественные !!! запрещены",
+    "rule_severity": "soft",
+    "check_codes": "NO_MULTI_EXCL",
+    "coverage": "covered",
+    "mode": "automatic",
+    "note": ""
+  },
+  {
+    "field": "title",
+    "rule_id": "F05",
+    "rule": "разрядка букв пробелами запрещена",
+    "rule_severity": "soft",
+    "check_codes": "NO_SPACED_LETTERS",
+    "coverage": "covered",
+    "mode": "automatic",
+    "note": ""
+  },
+  {
+    "field": "title",
+    "rule_id": "F06",
+    "rule": "повторы слов/букв запрещены",
+    "rule_severity": "soft",
+    "check_codes": "NO_REPEATED_CHARS;NO_REPEATED_WORDS",
+    "coverage": "partial",
+    "mode": "automatic",
+    "note": "ложные повторы на границе title/text"
+  },
+  {
+    "field": "title",
+    "rule_id": "F07",
+    "rule": "лишние пробелы запрещены",
+    "rule_severity": "soft",
+    "check_codes": "NO_EXTRA_SPACES",
+    "coverage": "partial",
+    "mode": "automatic",
+    "note": "описание нормализуется, склейка title/text"
+  },
+  {
+    "field": "title",
+    "rule_id": "PT01",
+    "rule": "гео в заголовок не ставим",
+    "rule_severity": "internal",
+    "check_codes": "TITLE_NO_GEO",
+    "coverage": "covered",
+    "mode": "automatic",
+    "note": "дефолт Казань"
+  },
+  {
+    "field": "title",
+    "rule_id": "PT02",
+    "rule": "топ-1 локальной частоты точным вхождением, остальные ВЧ если влезают",
+    "rule_severity": "internal",
+    "check_codes": "TITLE_TOP1_EXACT",
+    "coverage": "covered",
+    "mode": "automatic",
+    "note": ""
+  },
+  {
+    "field": "title",
+    "rule_id": "PT03",
+    "rule": "заголовок после текста, ключи заголовка должны быть в тексте",
+    "rule_severity": "internal",
+    "check_codes": "",
+    "coverage": "process",
+    "mode": "process",
+    "note": "заголовок после текста"
+  },
+  {
+    "field": "description",
+    "rule_id": "D01",
+    "rule": "описание конкретной услуги, а не общая реклама компании",
+    "rule_severity": "blocking",
+    "check_codes": "MANUAL_REVIEW",
+    "coverage": "manual",
+    "mode": "manual",
+    "note": ""
+  },
+  {
+    "field": "description",
+    "rule_id": "D02",
+    "rule": "соответствие названию, цене, фото и категории",
+    "rule_severity": "blocking",
+    "check_codes": "MANUAL_REVIEW",
+    "coverage": "manual",
+    "mode": "manual",
+    "note": ""
+  },
+  {
+    "field": "description",
+    "rule_id": "D03",
+    "rule": "запрещены несвязанные услуги",
+    "rule_severity": "blocking",
+    "check_codes": "MANUAL_REVIEW",
+    "coverage": "manual",
+    "mode": "manual",
+    "note": ""
+  },
+  {
+    "field": "description",
+    "rule_id": "D04",
+    "rule": "запрещены контакты, ссылки, мессенджеры, QR, как найти вне Авито",
+    "rule_severity": "blocking",
+    "check_codes": "NO_CONTACTS;NO_SOCIALS;NO_OFFSITE",
+    "coverage": "partial",
+    "mode": "automatic",
+    "note": "QR/мессенджеры частично"
+  },
+  {
+    "field": "description",
+    "rule_id": "D05",
+    "rule": "запрещены хештеги и наборы ключей вне связного текста",
+    "rule_severity": "blocking",
+    "check_codes": "DESC_NO_HASHTAG;NO_KEYLIST",
+    "coverage": "partial",
+    "mode": "automatic",
+    "note": ""
+  },
+  {
+    "field": "description",
+    "rule_id": "D06",
+    "rule": "запрещены избыточные повторы слов/символов для продвижения",
+    "rule_severity": "blocking",
+    "check_codes": "NO_REPEATED_CHARS;NO_REPEATED_WORDS",
+    "coverage": "partial",
+    "mode": "automatic",
+    "note": "soft вместо blocking, не только продвиженческие повторы"
+  },
+  {
+    "field": "description",
+    "rule_id": "D07",
+    "rule": "запрещены скрытые условия, меняющие смысл цены",
+    "rule_severity": "blocking",
+    "check_codes": "NO_HIDDEN_PRICE_TERMS",
+    "coverage": "partial",
+    "mode": "automatic",
+    "note": "зависит от unit содержит услуг"
+  },
+  {
+    "field": "description",
+    "rule_id": "D08",
+    "rule": "запрещены необоснованные гарантии результата и недоказанные свойства",
+    "rule_severity": "blocking",
+    "check_codes": "NO_UNPROVEN",
+    "coverage": "partial",
+    "mode": "automatic",
+    "note": ""
+  },
+  {
+    "field": "description",
+    "rule_id": "D09",
+    "rule": "запрещены общие фразы о скидках без конкретики",
+    "rule_severity": "blocking",
+    "check_codes": "NO_VAGUE_PROMO",
+    "coverage": "partial",
+    "mode": "automatic",
+    "note": ""
+  },
+  {
+    "field": "description",
+    "rule_id": "D10",
+    "rule": "запрещены упоминания/имитация одобрения Авито",
+    "rule_severity": "blocking",
+    "check_codes": "NO_AVITO_MENTION",
+    "coverage": "covered",
+    "mode": "automatic",
+    "note": ""
+  },
+  {
+    "field": "description",
+    "rule_id": "D11",
+    "rule": "Компания/Команда: нельзя ФИО и я частный мастер; исключение ИП Имя Фамилия",
+    "rule_severity": "blocking",
+    "check_codes": "EXECUTOR_TYPE",
+    "coverage": "partial",
+    "mode": "automatic+manual",
+    "note": ""
+  },
+  {
+    "field": "description",
+    "rule_id": "D12",
+    "rule": "запрещена запрещённая законом информация, оскорбления, угрозы, нецензурная лексика",
+    "rule_severity": "blocking",
+    "check_codes": "MANUAL_REVIEW",
+    "coverage": "manual",
+    "mode": "manual",
+    "note": ""
+  },
+  {
+    "field": "description",
+    "rule_id": "PD01",
+    "rule": "эмодзи 0",
+    "rule_severity": "internal",
+    "check_codes": "EMOJI",
+    "coverage": "covered",
+    "mode": "automatic",
+    "note": "проектный запрет"
+  },
+  {
+    "field": "description",
+    "rule_id": "PD02",
+    "rule": "цены работ только в прайс-листе; в тексте одна цена входной услуги",
+    "rule_severity": "internal",
+    "check_codes": "ONE_PRICE",
+    "coverage": "partial",
+    "mode": "automatic",
+    "note": "эвристика ₽/руб"
+  },
+  {
+    "field": "description",
+    "rule_id": "PD03",
+    "rule": "strong только на ключевой фразе в границах запроса и на числе отдельно от слова; доля ≤30%",
+    "rule_severity": "internal",
+    "check_codes": "BOLD_SHARE;BOLD_NOT_ON_HEADS",
+    "coverage": "partial",
+    "mode": "automatic+manual",
+    "note": "нет проверки strong только ключ/число"
+  },
+  {
+    "field": "description",
+    "rule_id": "PD04",
+    "rule": "front-loading: главное слово первым",
+    "rule_severity": "internal",
+    "check_codes": "",
+    "coverage": "gap",
+    "mode": "manual",
+    "note": "front-loading не проверяется"
+  },
+  {
+    "field": "description",
+    "rule_id": "PD05",
+    "rule": "ориентир длины 1700, жёсткий лимит 7500",
+    "rule_severity": "internal",
+    "check_codes": "TARGET_LEN;PLATFORM_LEN",
+    "coverage": "covered",
+    "mode": "automatic",
+    "note": ""
+  },
+  {
+    "field": "description",
+    "rule_id": "PD06",
+    "rule": "список фраз выводится отдельно, не в объявлении",
+    "rule_severity": "internal",
+    "check_codes": "NO_KEYLIST",
+    "coverage": "partial",
+    "mode": "automatic+process",
+    "note": "ведомость отдельно"
+  }
+]

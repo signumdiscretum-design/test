@@ -1,0 +1,149 @@
+{
+  "cluster_id": "A6",
+  "queries": {
+    "подключение генератора": 81442,
+    "авр для генератора": 17504,
+    "автоматика авр": 2575,
+    "ремонт дгу": 564,
+    "монтаж дгу": 433,
+    "монтаж дизель генератора": 225,
+    "монтаж дизельных генераторов": 188,
+    "монтаж газового генератора": 186,
+    "монтаж генератора с авр": 123,
+    "услуги электрика по монтажу генератора": 58,
+    "настройка авр генератора": 64,
+    "контроллер авр настройка": 22,
+    "услуги электрика по настройке авр": 16,
+    "авр для генератора ремонт": 61,
+    "ремонт авр бензогенератора": 49,
+    "ремонт блока авр": 37,
+    "ремонт и ревизия авр": 10,
+    "ремонт платы авр": 15,
+    "ремонт авр для включения генератора": 21,
+    "подключение авр дизельного генератора": 236,
+    "дизель генераторная установка": 7562,
+    "подключение дэс": 264,
+    "установка дгу": 2008,
+    "подключение дгу": 1357
+  },
+  "facts": {
+    "geo": "Казань",
+    "radius_km": 100,
+    "experience": "более 10 лет",
+    "objects": "более 100 объектов",
+    "equipment": [
+      "мегаомметр Е6-32 с поверкой",
+      "осциллограф ZOYI ZT-703S 50 МГц",
+      "мультиметр UNI-T TRUE RMS 171"
+    ],
+    "credentials": [
+      "V группа по электробезопасности"
+    ],
+    "warranty_scope": "на монтажные работы после испытаний и ПНР",
+    "warranty_exclusions": [
+      "эксплуатация без ввода по нормам РФ"
+    ],
+    "terms": {
+      "payment": "Аванс 50% безналично; есть рассрочка от банка",
+      "resources_label": "Материалы",
+      "resources": [
+        "Подбор и доставка — с нас",
+        "Оплата с НДС напрямую поставщику"
+      ],
+      "client_preparation": [
+        "схема",
+        "паспорт оборудования",
+        "доступ на место"
+      ],
+      "site_access": [
+        "справка об отсутствии судимости",
+        "СИЗ"
+      ],
+      "timing": "Сроки определяются вместе с расчётом стоимости"
+    },
+    "legal": {
+      "status": "ИП",
+      "vat": "без НДС",
+      "documents": [
+        "договор",
+        "счёт",
+        "акт",
+        "закрывающие",
+        "ЭДО"
+      ]
+    },
+    "filter": {
+      "not_for": [
+        "Генподрядчикам — берём только нежилые объекты (жилые МКД и быт исключены). Входящие предложения — только с ТЗ (объём) и бюджетом (цена)."
+      ],
+      "do_not_buy_sell": [
+        "Б/у оборудование, неликвиды и остатки КИПиА не покупаем и не продаём."
+      ],
+      "excluded_professions": [
+        "электрик",
+        "электромеханик",
+        "инженер электрик",
+        "механик электрик"
+      ]
+    },
+    "executor_type": "Компания"
+  },
+  "entry_service": {
+    "name": "Выезд на осмотр",
+    "price": 6000,
+    "unit": "за услугу",
+    "scope": "batch",
+    "timing": "в течение дня",
+    "timing_scope": "только выезд на осмотр, не срок ремонта/монтажа"
+  },
+  "brands": [],
+  "force_pricelist": [],
+  "policy": {
+    "min_phrases_per_ad": 7,
+    "on_deficit": "request_more",
+    "fallback_by_command": "flexible_min_3_7",
+    "manual_only": [
+      "merge_related",
+      "absorb_into_existing"
+    ],
+    "deficit_does_not_block_batch": false,
+    "deficit_status": "awaiting_phrases",
+    "tier_split": [
+      0.2,
+      0.5
+    ],
+    "tiers_scope": "local",
+    "fill_slots_by_frequency": true,
+    "bold_share_max": 0.3,
+    "bold_share_warn": 0.25,
+    "bold_targets": [
+      "key_phrase_in_query_bounds",
+      "number_separate_from_word"
+    ],
+    "text_length_target": 1700,
+    "text_length_hard_max": 7500,
+    "length_over_target_action": "искать дубли, не резать факты",
+    "product_intent_threshold": 0.5,
+    "product_intent_measure": "общая выдача без фильтра категории",
+    "similarity_max": 0.8,
+    "prices_source": "user_only",
+    "emoji": 0,
+    "title_max": 50,
+    "capacity_mode": "unlimited",
+    "protected_passport_phrases": true,
+    "filter_strategy": "A+B",
+    "e5b_mode": "collector_or_manual_review",
+    "specifics_auto_candidates": true,
+    "excluded_professions": [
+      "электрик",
+      "электромеханик",
+      "инженер электрик",
+      "механик электрик"
+    ],
+    "launch_requires_complete_info": true,
+    "on_missing_info": "block_launch",
+    "missing_info_scope": "all_questions",
+    "deficit_blocks_launch": true,
+    "specifics_require_approval": true
+  }
+}

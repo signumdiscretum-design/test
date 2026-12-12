@@ -1,0 +1,20 @@
+{
+  "ok": true,
+  "cmd": {
+    "cmd": [
+      "/usr/bin/python3",
+      "brand_candidates.py",
+      "--profile",
+      "profile.json",
+      "--passport",
+      "project_passport.json",
+      "--normalized",
+      "avito_export_2026-12-01_normalized.json",
+      "--out",
+      "brand_candidates_auto.json"
+    ],
+    "returncode": 0,
+    "stdout": "brand_candidates_auto.json\n",
+    "stderr": ""
+  }
+}

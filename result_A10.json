@@ -1,0 +1,338 @@
+{
+  "result": {
+    "title": "Монтаж светильников и освещения",
+    "title_alt_ab": "Монтаж освещения и ремонт светильников",
+    "text_html": "<p>Монтаж светильников и освещения для предприятий Казани. Выезд на осмотр — <strong>6 000</strong> руб., в течение дня, гарантия <strong>1</strong> год.</p><p>Специализация:</p><ul><li><strong>Монтаж светильников</strong>: светодиодных, уличных, прожекторов.</li><li><strong>Монтаж освещения</strong>: наружного и уличного, щиты освещения.</li><li><strong>Ремонт освещения</strong>: диагностика, восстановление линий и групп.</li><li><strong>Монтаж щита освещения</strong>: сборка, подключение групп.</li></ul><p>Факты:</p><ul><li>Опыт: <strong>более 10 лет</strong>; объектов: <strong>более 100 объектов</strong>; допуск: V группа по электробезопасности.</li><li>Приборы: мегаомметр Е6-32 с поверкой, осциллограф ZOYI ZT-703S 50 МГц, мультиметр UNI-T TRUE RMS 171.</li><li>Гарантия: на монтажные работы после испытаний и ПНР; не покрывает эксплуатацию без ввода по нормам РФ.</li></ul><p>Этапы:</p><ol><li>Заявка: марка, модель, симптомы.</li><li>Осмотр: причина, сумма, срок.</li><li>Работы после согласования.</li><li>Испытания, акт, гарантия.</li></ol><p>Материалы: подбор и доставку берём на себя; расчёт с НДС напрямую поставщику.</p><p>Условия:</p><ul><li>Оплата: аванс <strong>50%</strong> безналичным расчётом; есть рассрочка от банка.</li><li>Подготовка: схема, паспорт оборудования, доступ на место.</li><li>Допуск на объект: справка об отсутствии судимости, СИЗ.</li><li>Сроки: определяются вместе с расчётом стоимости.</li><li>Документы и ЭДО: договор, счёт, акт, закрывающие. ИП, без НДС.</li></ul><p>Выезд по Казани и до 100 км; дальние объекты согласуем.</p><p>Напишите в чат Авито: модель, что происходит, фото.</p><p>Важно:</p><ul><li>Генподрядчикам: берём только нежилые объекты, нужны ТЗ и бюджет; жилые МКД и быт исключаем.</li><li>Б/у оборудование, неликвиды и остатки КИПиА не покупаем и не продаём.</li></ul>",
+    "entry_service": {
+      "name": "Выезд на осмотр",
+      "unit": "за услугу"
+    },
+    "price_field": {
+      "name": "Выезд на осмотр",
+      "unit": "за услугу"
+    },
+    "price_list": [
+      {
+        "name": "Выезд на осмотр",
+        "price": 6000,
+        "unit": "за услугу",
+        "query": null
+      },
+      {
+        "name": "Монтаж светильников",
+        "price": 12000,
+        "unit": "за услугу",
+        "query": "монтаж светильников"
+      },
+      {
+        "name": "Монтаж освещения",
+        "price": 12000,
+        "unit": "за услугу",
+        "query": "монтаж освещения"
+      },
+      {
+        "name": "Ремонт освещения",
+        "price": 12000,
+        "unit": "за услугу",
+        "query": "ремонт освещения"
+      },
+      {
+        "name": "Монтаж щита освещения",
+        "price": 12000,
+        "unit": "за услугу",
+        "query": "монтаж щита освещения"
+      }
+    ],
+    "placement": {
+      "text": [
+        "монтаж светильников",
+        "монтаж освещения",
+        "ремонт освещения",
+        "монтаж щита освещения"
+      ],
+      "variant_of": {
+        "монтаж светодиодных светильников": "монтаж светильников",
+        "монтаж уличных светильников": "монтаж светильников",
+        "монтаж прожектора": "монтаж светильников",
+        "монтаж светодиодного прожектора": "монтаж светильников",
+        "монтаж уличного прожектора": "монтаж светильников",
+        "монтаж прожекторов освещения": "монтаж светильников",
+        "монтаж наружного освещения": "монтаж освещения",
+        "монтаж уличного освещения": "монтаж освещения",
+        "ремонт уличного освещения": "ремонт освещения",
+        "ремонт наружного освещения": "ремонт освещения",
+        "ремонт системы освещения": "ремонт освещения"
+      },
+      "pricelist": [
+        "монтаж светильников",
+        "монтаж освещения",
+        "ремонт освещения",
+        "монтаж щита освещения"
+      ],
+      "excluded_role": []
+    },
+    "fields_to_fill": []
+  },
+  "qa": {
+    "passed": true,
+    "checks": [
+      {
+        "code": "TITLE_NO_PRICE",
+        "ok": true,
+        "severity": "blocking",
+        "msg": ""
+      },
+      {
+        "code": "TITLE_NO_EMOJI",
+        "ok": true,
+        "severity": "blocking",
+        "msg": ""
+      },
+      {
+        "code": "TITLE_NO_HASHTAG",
+        "ok": true,
+        "severity": "blocking",
+        "msg": ""
+      },
+      {
+        "code": "TITLE_NOT_KEYLIST",
+        "ok": true,
+        "severity": "blocking",
+        "msg": ""
+      },
+      {
+        "code": "DESC_NO_HASHTAG",
+        "ok": true,
+        "severity": "blocking",
+        "msg": ""
+      },
+      {
+        "code": "NO_CAPS",
+        "ok": true,
+        "severity": "blocking",
+        "msg": ""
+      },
+      {
+        "code": "NO_SPECIAL",
+        "ok": true,
+        "severity": "soft",
+        "msg": ""
+      },
+      {
+        "code": "NO_MULTI_EXCL",
+        "ok": true,
+        "severity": "soft",
+        "msg": ""
+      },
+      {
+        "code": "NO_SPACED_LETTERS",
+        "ok": true,
+        "severity": "soft",
+        "msg": ""
+      },
+      {
+        "code": "NO_REPEATED_CHARS",
+        "ok": true,
+        "severity": "soft",
+        "msg": ""
+      },
+      {
+        "code": "NO_REPEATED_WORDS",
+        "ok": true,
+        "severity": "soft",
+        "msg": ""
+      },
+      {
+        "code": "NO_EXTRA_SPACES",
+        "ok": true,
+        "severity": "soft",
+        "msg": ""
+      },
+      {
+        "code": "NO_SOCIALS",
+        "ok": true,
+        "severity": "blocking",
+        "msg": ""
+      },
+      {
+        "code": "NO_OFFSITE",
+        "ok": true,
+        "severity": "blocking",
+        "msg": ""
+      },
+      {
+        "code": "NO_AVITO_MENTION",
+        "ok": true,
+        "severity": "blocking",
+        "msg": ""
+      },
+      {
+        "code": "NO_UNPROVEN",
+        "ok": true,
+        "severity": "blocking",
+        "msg": ""
+      },
+      {
+        "code": "NO_VAGUE_PROMO",
+        "ok": true,
+        "severity": "blocking",
+        "msg": ""
+      },
+      {
+        "code": "EXECUTOR_TYPE",
+        "ok": true,
+        "severity": "blocking",
+        "msg": ""
+      },
+      {
+        "code": "MIN_LEN",
+        "ok": true,
+        "severity": "blocking",
+        "msg": ""
+      },
+      {
+        "code": "NO_HIDDEN_PRICE_TERMS",
+        "ok": true,
+        "severity": "blocking",
+        "msg": ""
+      },
+      {
+        "code": "LATIN_SHARE",
+        "ok": true,
+        "severity": "warn",
+        "msg": "19/1120"
+      },
+      {
+        "code": "MANUAL_REVIEW",
+        "ok": true,
+        "severity": "warn",
+        "msg": "вручную: нецензурная лексика, угрозы, несвязанные услуги, посторонняя реклама, противоречия с фото"
+      },
+      {
+        "code": "TAGS",
+        "ok": true,
+        "severity": "blocking",
+        "msg": ""
+      },
+      {
+        "code": "NO_CONTACTS",
+        "ok": true,
+        "severity": "blocking",
+        "msg": ""
+      },
+      {
+        "code": "EMOJI",
+        "ok": true,
+        "severity": "blocking",
+        "msg": ""
+      },
+      {
+        "code": "PLATFORM_LEN",
+        "ok": true,
+        "severity": "blocking",
+        "msg": "1442"
+      },
+      {
+        "code": "NO_KEYLIST",
+        "ok": true,
+        "severity": "blocking",
+        "msg": ""
+      },
+      {
+        "code": "NO_CLICHES",
+        "ok": true,
+        "severity": "blocking",
+        "msg": ""
+      },
+      {
+        "code": "TITLE_LEN",
+        "ok": true,
+        "severity": "blocking",
+        "msg": "31"
+      },
+      {
+        "code": "TITLE_TOP1_EXACT",
+        "ok": true,
+        "severity": "internal",
+        "msg": "монтаж светильников"
+      },
+      {
+        "code": "TITLE_NO_GEO",
+        "ok": true,
+        "severity": "internal",
+        "msg": ""
+      },
+      {
+        "code": "TITLE_TRIGGERS",
+        "ok": true,
+        "severity": "soft",
+        "msg": ""
+      },
+      {
+        "code": "VF_IN_TEXT",
+        "ok": true,
+        "severity": "internal",
+        "msg": "монтаж светильников,монтаж освещения,ремонт освещения"
+      },
+      {
+        "code": "BOLD_SHARE",
+        "ok": true,
+        "severity": "internal",
+        "msg": "7.7%"
+      },
+      {
+        "code": "BOLD_NOT_ON_HEADS",
+        "ok": true,
+        "severity": "internal",
+        "msg": ""
+      },
+      {
+        "code": "ONE_PRICE",
+        "ok": true,
+        "severity": "internal",
+        "msg": ""
+      },
+      {
+        "code": "B1_LEN",
+        "ok": true,
+        "severity": "internal",
+        "msg": ""
+      },
+      {
+        "code": "BRANDS",
+        "ok": true,
+        "severity": "internal",
+        "msg": ""
+      },
+      {
+        "code": "STRUCT_UL_OL",
+        "ok": true,
+        "severity": "internal",
+        "msg": ""
+      },
+      {
+        "code": "CTA_ONCE",
+        "ok": true,
+        "severity": "internal",
+        "msg": ""
+      },
+      {
+        "code": "TARGET_LEN",
+        "ok": true,
+        "severity": "warn",
+        "msg": "1442"
+      },
+      {
+        "code": "ANTI_DUP",
+        "ok": true,
+        "severity": "internal",
+        "msg": "0.70"
+      }
+    ],
+    "metrics": {
+      "chars": 1442,
+      "bold_share": 0.077,
+      "title_chars": 31
+    }
+  }
+}

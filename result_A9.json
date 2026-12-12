@@ -1,0 +1,331 @@
+{
+  "result": {
+    "title": "Ремонт трансформаторов и КТП",
+    "title_alt_ab": "Замена трансформатора и монтаж КТП",
+    "text_html": "<p>Ремонт трансформаторов и КТП для предприятий Казани. Выезд на осмотр — <strong>6 000</strong> руб., в течение дня, гарантия <strong>1</strong> год.</p><p>Специализация:</p><ul><li><strong>Ремонт трансформаторов</strong>: диагностика, дефектовка, восстановление.</li><li><strong>Замена трансформатора</strong>: демонтаж, установка, проверка.</li><li><strong>Монтаж трансформатора</strong> и КТП: установка, подключение.</li><li>Трансформаторы тока: монтаж, замена; ремонт трансформаторной подстанции и КТП.</li></ul><p>Факты:</p><ul><li>Опыт: <strong>более 10 лет</strong>; объектов: <strong>более 100 объектов</strong>; допуск: V группа по электробезопасности.</li><li>Приборы: мегаомметр Е6-32 с поверкой, осциллограф ZOYI ZT-703S 50 МГц, мультиметр UNI-T TRUE RMS 171.</li><li>Гарантия: на монтажные работы после испытаний и ПНР; не покрывает эксплуатацию без ввода по нормам РФ.</li></ul><p>Этапы:</p><ol><li>Заявка: марка, модель, симптомы.</li><li>Осмотр: причина, сумма, срок.</li><li>Работы после согласования.</li><li>Испытания, акт, гарантия.</li></ol><p>Материалы: подбор и доставка — с нас; оплата с НДС напрямую поставщику.</p><p>Условия:</p><ul><li>ЭДО; документы: договор, счёт, акт, закрывающие. ИП, без НДС.</li><li>Оплата: аванс <strong>50%</strong> безналично; рассрочка от банка.</li><li>До выезда: схема, паспорт оборудования, доступ.</li><li>Допуск: справка об отсутствии судимости, СИЗ.</li><li>Сроки: вместе с расчётом стоимости.</li></ul><p>Выезд: Казань и до 100 км; дальше — по согласованию.</p><p>Напишите в чат: модель, симптомы, фото объекта.</p><p>Важно:</p><ul><li>Генподрядчикам: только нежилые объекты; ТЗ и бюджет. Жилые МКД и быт исключены.</li><li>Б/у, неликвиды и остатки КИПиА не покупаем и не продаём.</li></ul>",
+    "entry_service": {
+      "name": "Выезд на осмотр",
+      "unit": "за услугу"
+    },
+    "price_field": {
+      "name": "Выезд на осмотр",
+      "unit": "за услугу"
+    },
+    "price_list": [
+      {
+        "name": "Выезд на осмотр",
+        "price": 6000,
+        "unit": "за услугу",
+        "query": null
+      },
+      {
+        "name": "Ремонт трансформаторов",
+        "price": 12000,
+        "unit": "за услугу",
+        "query": "ремонт трансформаторов"
+      },
+      {
+        "name": "Замена трансформатора",
+        "price": 12000,
+        "unit": "за услугу",
+        "query": "замена трансформатора"
+      },
+      {
+        "name": "Монтаж трансформатора",
+        "price": 12000,
+        "unit": "за услугу",
+        "query": "монтаж трансформатора"
+      },
+      {
+        "name": "Монтаж КТП",
+        "price": 12000,
+        "unit": "за услугу",
+        "query": "монтаж ктп"
+      }
+    ],
+    "placement": {
+      "text": [
+        "ремонт трансформаторов",
+        "замена трансформатора",
+        "монтаж трансформатора"
+      ],
+      "variant_of": {
+        "монтаж ктп": "монтаж трансформатора",
+        "монтаж трансформатора тока": "монтаж трансформатора",
+        "замена трансформаторов тока": "замена трансформатора",
+        "ремонт трансформаторной подстанции": "ремонт трансформаторов",
+        "ремонт ктп": "ремонт трансформаторов"
+      },
+      "pricelist": [
+        "ремонт трансформаторов",
+        "замена трансформатора",
+        "монтаж трансформатора",
+        "монтаж ктп"
+      ],
+      "excluded_role": []
+    },
+    "fields_to_fill": []
+  },
+  "qa": {
+    "passed": true,
+    "checks": [
+      {
+        "code": "TITLE_NO_PRICE",
+        "ok": true,
+        "severity": "blocking",
+        "msg": ""
+      },
+      {
+        "code": "TITLE_NO_EMOJI",
+        "ok": true,
+        "severity": "blocking",
+        "msg": ""
+      },
+      {
+        "code": "TITLE_NO_HASHTAG",
+        "ok": true,
+        "severity": "blocking",
+        "msg": ""
+      },
+      {
+        "code": "TITLE_NOT_KEYLIST",
+        "ok": true,
+        "severity": "blocking",
+        "msg": ""
+      },
+      {
+        "code": "DESC_NO_HASHTAG",
+        "ok": true,
+        "severity": "blocking",
+        "msg": ""
+      },
+      {
+        "code": "NO_CAPS",
+        "ok": true,
+        "severity": "blocking",
+        "msg": ""
+      },
+      {
+        "code": "NO_SPECIAL",
+        "ok": true,
+        "severity": "soft",
+        "msg": ""
+      },
+      {
+        "code": "NO_MULTI_EXCL",
+        "ok": true,
+        "severity": "soft",
+        "msg": ""
+      },
+      {
+        "code": "NO_SPACED_LETTERS",
+        "ok": true,
+        "severity": "soft",
+        "msg": ""
+      },
+      {
+        "code": "NO_REPEATED_CHARS",
+        "ok": true,
+        "severity": "soft",
+        "msg": ""
+      },
+      {
+        "code": "NO_REPEATED_WORDS",
+        "ok": true,
+        "severity": "soft",
+        "msg": ""
+      },
+      {
+        "code": "NO_EXTRA_SPACES",
+        "ok": true,
+        "severity": "soft",
+        "msg": ""
+      },
+      {
+        "code": "NO_SOCIALS",
+        "ok": true,
+        "severity": "blocking",
+        "msg": ""
+      },
+      {
+        "code": "NO_OFFSITE",
+        "ok": true,
+        "severity": "blocking",
+        "msg": ""
+      },
+      {
+        "code": "NO_AVITO_MENTION",
+        "ok": true,
+        "severity": "blocking",
+        "msg": ""
+      },
+      {
+        "code": "NO_UNPROVEN",
+        "ok": true,
+        "severity": "blocking",
+        "msg": ""
+      },
+      {
+        "code": "NO_VAGUE_PROMO",
+        "ok": true,
+        "severity": "blocking",
+        "msg": ""
+      },
+      {
+        "code": "EXECUTOR_TYPE",
+        "ok": true,
+        "severity": "blocking",
+        "msg": ""
+      },
+      {
+        "code": "MIN_LEN",
+        "ok": true,
+        "severity": "blocking",
+        "msg": ""
+      },
+      {
+        "code": "NO_HIDDEN_PRICE_TERMS",
+        "ok": true,
+        "severity": "blocking",
+        "msg": ""
+      },
+      {
+        "code": "LATIN_SHARE",
+        "ok": true,
+        "severity": "warn",
+        "msg": "19/1062"
+      },
+      {
+        "code": "MANUAL_REVIEW",
+        "ok": true,
+        "severity": "warn",
+        "msg": "вручную: нецензурная лексика, угрозы, несвязанные услуги, посторонняя реклама, противоречия с фото"
+      },
+      {
+        "code": "TAGS",
+        "ok": true,
+        "severity": "blocking",
+        "msg": ""
+      },
+      {
+        "code": "NO_CONTACTS",
+        "ok": true,
+        "severity": "blocking",
+        "msg": ""
+      },
+      {
+        "code": "EMOJI",
+        "ok": true,
+        "severity": "blocking",
+        "msg": ""
+      },
+      {
+        "code": "PLATFORM_LEN",
+        "ok": true,
+        "severity": "blocking",
+        "msg": "1377"
+      },
+      {
+        "code": "NO_KEYLIST",
+        "ok": true,
+        "severity": "blocking",
+        "msg": ""
+      },
+      {
+        "code": "NO_CLICHES",
+        "ok": true,
+        "severity": "blocking",
+        "msg": ""
+      },
+      {
+        "code": "TITLE_LEN",
+        "ok": true,
+        "severity": "blocking",
+        "msg": "28"
+      },
+      {
+        "code": "TITLE_TOP1_EXACT",
+        "ok": true,
+        "severity": "internal",
+        "msg": "ремонт трансформаторов"
+      },
+      {
+        "code": "TITLE_NO_GEO",
+        "ok": true,
+        "severity": "internal",
+        "msg": ""
+      },
+      {
+        "code": "TITLE_TRIGGERS",
+        "ok": true,
+        "severity": "soft",
+        "msg": ""
+      },
+      {
+        "code": "VF_IN_TEXT",
+        "ok": true,
+        "severity": "internal",
+        "msg": "ремонт трансформаторов,замена трансформатора"
+      },
+      {
+        "code": "BOLD_SHARE",
+        "ok": true,
+        "severity": "internal",
+        "msg": "7.5%"
+      },
+      {
+        "code": "BOLD_NOT_ON_HEADS",
+        "ok": true,
+        "severity": "internal",
+        "msg": ""
+      },
+      {
+        "code": "ONE_PRICE",
+        "ok": true,
+        "severity": "internal",
+        "msg": ""
+      },
+      {
+        "code": "B1_LEN",
+        "ok": true,
+        "severity": "internal",
+        "msg": ""
+      },
+      {
+        "code": "BRANDS",
+        "ok": true,
+        "severity": "internal",
+        "msg": ""
+      },
+      {
+        "code": "STRUCT_UL_OL",
+        "ok": true,
+        "severity": "internal",
+        "msg": ""
+      },
+      {
+        "code": "CTA_ONCE",
+        "ok": true,
+        "severity": "internal",
+        "msg": ""
+      },
+      {
+        "code": "TARGET_LEN",
+        "ok": true,
+        "severity": "warn",
+        "msg": "1377"
+      },
+      {
+        "code": "ANTI_DUP",
+        "ok": true,
+        "severity": "internal",
+        "msg": "0.76"
+      }
+    ],
+    "metrics": {
+      "chars": 1377,
+      "bold_share": 0.075,
+      "title_chars": 28
+    }
+  }
+}
