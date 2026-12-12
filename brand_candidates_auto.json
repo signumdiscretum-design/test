@@ -1,0 +1,240 @@
+{
+  "method": "collector_normalized + dictionary extraction + cluster matching",
+  "requires_user_approval": true,
+  "clusters": {
+    "A1": {
+      "topic": "Частотные преобразователи",
+      "kind": "brands",
+      "matched_cards": 2,
+      "candidates": [
+        "ОВЕН",
+        "INVT",
+        "Delta"
+      ],
+      "status": "approved",
+      "scores": {
+        "brands": {
+          "Siemens": 1,
+          "ABB": 1,
+          "Delta": 1,
+          "Omron": 1,
+          "Веспер": 1
+        },
+        "equipment": {},
+        "materials": {}
+      }
+    },
+    "A2": {
+      "topic": "КИПиА и промышленная автоматика",
+      "kind": "brands",
+      "matched_cards": 7,
+      "candidates": [
+        "Siemens",
+        "Schneider Electric",
+        "ОВЕН"
+      ],
+      "status": "approved",
+      "scores": {
+        "brands": {},
+        "equipment": {},
+        "materials": {
+          "автомат": 4
+        }
+      }
+    },
+    "A3": {
+      "topic": "Пусконаладочные работы",
+      "kind": "equipment",
+      "matched_cards": 8,
+      "candidates": [],
+      "status": "no_candidates",
+      "scores": {
+        "brands": {
+          "Siemens": 1
+        },
+        "equipment": {},
+        "materials": {
+          "автомат": 3
+        }
+      }
+    },
+    "A4": {
+      "topic": "Электролаборатория и испытания",
+      "kind": "equipment",
+      "matched_cards": 1,
+      "candidates": [
+        "мегаомметр Е6-32 с поверкой",
+        "осциллограф ZOYI ZT-703S 50 МГц",
+        "мультиметр UNI-T TRUE RMS 171"
+      ],
+      "status": "approved",
+      "scores": {
+        "brands": {},
+        "equipment": {},
+        "materials": {}
+      }
+    },
+    "A5": {
+      "topic": "РЗА, ретрофит, телемеханика",
+      "kind": "brands_or_equipment",
+      "matched_cards": 0,
+      "candidates": [],
+      "status": "no_candidates",
+      "scores": {
+        "brands": {},
+        "equipment": {},
+        "materials": {}
+      }
+    },
+    "A6": {
+      "topic": "Генераторы, АВР, ДГУ",
+      "kind": "mixed",
+      "matched_cards": 0,
+      "candidates": [
+        "TSS",
+        "SDMO",
+        "Cummins",
+        "ДГУ",
+        "ДЭС",
+        "АВР"
+      ],
+      "status": "approved",
+      "scores": {
+        "brands": {},
+        "equipment": {},
+        "materials": {}
+      }
+    },
+    "A7": {
+      "topic": "Щиты и шкафы управления",
+      "kind": "brands_or_components",
+      "matched_cards": 17,
+      "candidates": [
+        "Siemens",
+        "ABB",
+        "Delta"
+      ],
+      "status": "draft_requires_approval",
+      "scores": {
+        "brands": {
+          "Siemens": 2,
+          "ABB": 1,
+          "Delta": 1,
+          "Omron": 1,
+          "Веспер": 1
+        },
+        "equipment": {
+          "насос": 1,
+          "таль": 1
+        },
+        "materials": {
+          "автомат": 5
+        }
+      }
+    },
+    "A8": {
+      "topic": "Станки",
+      "kind": "brands_or_cnc",
+      "matched_cards": 2,
+      "candidates": [],
+      "status": "no_candidates",
+      "scores": {
+        "brands": {},
+        "equipment": {},
+        "materials": {}
+      }
+    },
+    "A9": {
+      "topic": "Трансформаторы, КТП, подстанции",
+      "kind": "equipment_types",
+      "matched_cards": 0,
+      "candidates": [],
+      "status": "no_candidates",
+      "scores": {
+        "brands": {},
+        "equipment": {},
+        "materials": {}
+      }
+    },
+    "A10": {
+      "topic": "Освещение",
+      "kind": "brands_or_fixture_types",
+      "matched_cards": 0,
+      "candidates": [],
+      "status": "no_candidates",
+      "scores": {
+        "brands": {},
+        "equipment": {},
+        "materials": {}
+      }
+    },
+    "A11": {
+      "topic": "Промышленный электромонтаж и муфты",
+      "kind": "materials_or_equipment",
+      "matched_cards": 0,
+      "candidates": [],
+      "status": "no_candidates",
+      "scores": {
+        "brands": {},
+        "equipment": {},
+        "materials": {}
+      }
+    },
+    "A12": {
+      "topic": "Электродвигатели и электроприводы",
+      "kind": "brands_or_motor_types",
+      "matched_cards": 1,
+      "candidates": [],
+      "status": "no_candidates",
+      "scores": {
+        "brands": {},
+        "equipment": {
+          "насос": 1
+        },
+        "materials": {
+          "автомат": 1
+        }
+      }
+    },
+    "A13": {
+      "topic": "Компрессоры и насосы",
+      "kind": "brands",
+      "matched_cards": 1,
+      "candidates": [],
+      "status": "no_candidates",
+      "scores": {
+        "brands": {},
+        "equipment": {
+          "насос": 1
+        },
+        "materials": {
+          "автомат": 1
+        }
+      }
+    },
+    "A14": {
+      "topic": "Вентиляция и электронагрев",
+      "kind": "brands_or_equipment",
+      "matched_cards": 0,
+      "candidates": [],
+      "status": "no_candidates",
+      "scores": {
+        "brands": {},
+        "equipment": {},
+        "materials": {}
+      }
+    },
+    "A15": {
+      "topic": "Подъёмное оборудование",
+      "kind": "equipment_types",
+      "matched_cards": 4,
+      "candidates": [],
+      "status": "no_candidates",
+      "scores": {
+        "brands": {},
+        "equipment": {},
+        "materials": {}
+      }
+    }
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "purpose": "Черновик кандидатов конкретики по кластерам. Не утверждено. Топ-бренды рынка не доказывают, что исполнитель обслуживает именно эти бренды; требуется подтверждение пользователя.",
+  "method": "collector exports per cluster query -> normalizer -> brand/model extraction -> frequency score -> web cross-check -> user approval -> profile.specifics.by_cluster",
+  "clusters": {
+    "A1": {
+      "topic": "Частотные преобразователи",
+      "status": "discussion",
+      "candidate_top3_global": [
+        "Siemens",
+        "ABB",
+        "Danfoss"
+      ],
+      "alternative_local_practical": [
+        "ОВЕН",
+        "INVT",
+        "Delta"
+      ],
+      "notes": "Нужно выбрать: глобальный топ или бренды, реально обслуживаемые в Казани/РФ. Из реального экспорта встречаются Siemens, Delta, ABB, Omron."
+    },
+    "A2": {
+      "topic": "КИПиА и промышленная автоматика",
+      "status": "already_in_passport",
+      "approved_in_passport": [
+        "Siemens",
+        "Schneider Electric",
+        "ОВЕН"
+      ],
+      "notes": "Можно оставить как есть или пересмотреть после сбора конкурентных экспортов по КИПиА."
+    },
+    "A6": {
+      "topic": "Генераторы, АВР, ДГУ",
+      "status": "discussion",
+      "candidate_top3": [
+        "TSS",
+        "SDMO",
+        "Cummins"
+      ],
+      "alternatives": [
+        "AKSA",
+        "Kohler",
+        "Perkins",
+        "Fubag",
+        "Амперос",
+        "Азимут"
+      ],
+      "notes": "Для ДГУ важно различать бренд двигателя, бренд генератора и бренд шкафа/АВР. Нужна конкретика: двигатели/генераторы/контроллеры."
+    },
+    "A3": {
+      "topic": "Пусконаладочные работы",
+      "status": "pending",
+      "specifics_kind": "equipment_or_objects",
+      "candidates": []
+    },
+    "A4": {
+      "topic": "Электролаборатория и испытания",
+      "status": "pending",
+      "specifics_kind": "equipment",
+      "candidates": [
+        "мегаомметр Е6-32",
+        "осциллограф ZOYI ZT-703S",
+        "мультиметр UNI-T TRUE RMS 171"
+      ],
+      "notes": "Здесь конкретика лучше приборы, а не бренды."
+    },
+    "A5": {
+      "topic": "РЗА, ретрофит, телемеханика",
+      "status": "pending_user_approval",
+      "specifics_kind": "brands_or_equipment",
+      "candidates_market_not_confirmed": [
+        "Siemens SIPROTEC",
+        "ABB Relion",
+        "Schneider Electric MiCOM/SEPAM",
+        "GE Multilin",
+        "ЭКРА",
+        "БМРЗ (Механотроника)",
+        "БЭМП РУ (ЧЭАЗ)",
+        "Орион"
+      ],
+      "note": "Кандидаты рынка РЗА; не утверждены. Требуется подтверждение пользователя или collector по запросам A5."
+    },
+    "A7": {
+      "topic": "Щиты и шкафы управления",
+      "status": "pending",
+      "specifics_kind": "brands_or_components",
+      "candidates": []
+    },
+    "A8": {
+      "topic": "Станки",
+      "status": "pending",
+      "specifics_kind": "brands_or_cnc",
+      "candidates": []
+    },
+    "A9": {
+      "topic": "Трансформаторы, КТП, подстанции",
+      "status": "pending",
+      "specifics_kind": "equipment_types",
+      "candidates": []
+    },
+    "A10": {
+      "topic": "Освещение",
+      "status": "pending",
+      "specifics_kind": "brands_or_fixture_types",
+      "candidates": []
+    },
+    "A11": {
+      "topic": "Промышленный электромонтаж и муфты",
+      "status": "pending",
+      "specifics_kind": "materials_or_equipment",
+      "candidates": []
+    },
+    "A12": {
+      "topic": "Электродвигатели и электроприводы",
+      "status": "pending",
+      "specifics_kind": "brands_or_motor_types",
+      "candidates": []
+    },
+    "A13": {
+      "topic": "Компрессоры и насосы",
+      "status": "pending",
+      "specifics_kind": "brands",
+      "candidates": []
+    },
+    "A14": {
+      "topic": "Вентиляция и электронагрев",
+      "status": "pending",
+      "specifics_kind": "brands_or_equipment",
+      "candidates": []
+    },
+    "A15": {
+      "topic": "Подъёмное оборудование",
+      "status": "pending",
+      "specifics_kind": "brands_or_equipment_types",
+      "candidates": []
+    }
+  }
+}

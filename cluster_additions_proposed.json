@@ -1,0 +1,283 @@
+{
+  "A1": {
+    "topic": "Частотные преобразователи",
+    "existing": 15,
+    "added": 0,
+    "pending_manual": 0,
+    "excluded_b2c": 0,
+    "new_total": 15,
+    "need_more_after_add": 0,
+    "additions": {},
+    "pending_manual_rows": [],
+    "excluded_b2c_rows": []
+  },
+  "A10": {
+    "topic": "Освещение",
+    "existing": 6,
+    "added": 10,
+    "pending_manual": 0,
+    "excluded_b2c": 0,
+    "new_total": 15,
+    "need_more_after_add": 0,
+    "additions": {
+      "ремонт системы освещения": 491,
+      "ремонт освещения": 6537,
+      "монтаж щита освещения": 217,
+      "монтаж светильников": 19110,
+      "монтаж светодиодных светильников": 2806,
+      "монтаж уличных светильников": 727,
+      "монтаж прожектора": 999,
+      "монтаж светодиодного прожектора": 261,
+      "монтаж уличного прожектора": 117,
+      "монтаж прожекторов освещения": 62
+    },
+    "pending_manual_rows": [],
+    "excluded_b2c_rows": []
+  },
+  "A11": {
+    "topic": "Промышленный электромонтаж и муфты",
+    "existing": 8,
+    "added": 0,
+    "pending_manual": 0,
+    "excluded_b2c": 0,
+    "new_total": 8,
+    "need_more_after_add": 0,
+    "additions": {},
+    "pending_manual_rows": [],
+    "excluded_b2c_rows": []
+  },
+  "A12": {
+    "topic": "Электродвигатели и электроприводы",
+    "existing": 4,
+    "added": 0,
+    "pending_manual": 0,
+    "excluded_b2c": 0,
+    "new_total": 4,
+    "need_more_after_add": 3,
+    "additions": {},
+    "pending_manual_rows": [],
+    "excluded_b2c_rows": []
+  },
+  "A13": {
+    "topic": "Компрессоры и насосы",
+    "existing": 3,
+    "added": 0,
+    "pending_manual": 0,
+    "excluded_b2c": 0,
+    "new_total": 3,
+    "need_more_after_add": 4,
+    "additions": {},
+    "pending_manual_rows": [],
+    "excluded_b2c_rows": []
+  },
+  "A14": {
+    "topic": "Вентиляция и электронагрев",
+    "existing": 5,
+    "added": 5,
+    "pending_manual": 3,
+    "excluded_b2c": 0,
+    "new_total": 9,
+    "need_more_after_add": 0,
+    "additions": {
+      "ремонт систем вентиляции": 5705,
+      "ремонт вентиляции": 10126,
+      "установка электрокалорифера": 148,
+      "установка калориферов": 1386,
+      "установка водяных калориферов": 300
+    },
+    "pending_manual_rows": [
+      {
+        "submitted_cluster": "A12",
+        "query": "ремонт вулканов",
+        "freq": 333,
+        "suggested_cluster": "A14",
+        "flags": [
+          "submitted_as_A12_but_content_is_ventilation_electroheat",
+          "manual_review_volcano_heater"
+        ]
+      },
+      {
+        "submitted_cluster": "A12",
+        "query": "ремонт вулканов отопления",
+        "freq": 32,
+        "suggested_cluster": "A14",
+        "flags": [
+          "submitted_as_A12_but_content_is_ventilation_electroheat",
+          "manual_review_volcano_heater"
+        ]
+      },
+      {
+        "submitted_cluster": "A12",
+        "query": "ремонт тепловентилятора вулкан",
+        "freq": 25,
+        "suggested_cluster": "A14",
+        "flags": [
+          "submitted_as_A12_but_content_is_ventilation_electroheat",
+          "manual_review_volcano_heater"
+        ]
+      }
+    ],
+    "excluded_b2c_rows": []
+  },
+  "A15": {
+    "topic": "Подъёмное оборудование",
+    "existing": 5,
+    "added": 10,
+    "pending_manual": 0,
+    "excluded_b2c": 0,
+    "new_total": 14,
+    "need_more_after_add": 0,
+    "additions": {
+      "ремонт кранбалок": 104,
+      "ремонт кран балки": 1141,
+      "ремонт тельфера кран балки": 71,
+      "ремонт электродвигателя кран балки": 14,
+      "ремонт талей": 683,
+      "ремонт талей электрических": 121,
+      "ремонт подъемника": 3760,
+      "настройка радио пульта кран балки": 5,
+      "подключение радио пульта на кран балку": 5,
+      "подключение пульта управления кран балкой": 82
+    },
+    "pending_manual_rows": [],
+    "excluded_b2c_rows": []
+  },
+  "A2": {
+    "topic": "КИПиА и промышленная автоматика",
+    "existing": 23,
+    "added": 0,
+    "pending_manual": 0,
+    "excluded_b2c": 0,
+    "new_total": 23,
+    "need_more_after_add": 0,
+    "additions": {},
+    "pending_manual_rows": [],
+    "excluded_b2c_rows": []
+  },
+  "A3": {
+    "topic": "Пусконаладочные работы",
+    "existing": 4,
+    "added": 11,
+    "pending_manual": 0,
+    "excluded_b2c": 0,
+    "new_total": 15,
+    "need_more_after_add": 0,
+    "additions": {
+      "пусконаладка": 12925,
+      "наладчик": 61981,
+      "пусконаладочные работы": 34925,
+      "проведение пусконаладочных работ": 3892,
+      "выполнение пусконаладочных работ": 2079,
+      "программа пусконаладочных работ": 2007,
+      "пусконаладочные работы стоимость": 1480,
+      "проведение пнр": 1560,
+      "пусконаладка оборудования": 1309,
+      "наладка и испытание электрооборудования": 460,
+      "ремонт наладка электрооборудования": 429
+    },
+    "pending_manual_rows": [],
+    "excluded_b2c_rows": []
+  },
+  "A4": {
+    "topic": "Электролаборатория и испытания",
+    "existing": 10,
+    "added": 0,
+    "pending_manual": 0,
+    "excluded_b2c": 0,
+    "new_total": 10,
+    "need_more_after_add": 0,
+    "additions": {},
+    "pending_manual_rows": [],
+    "excluded_b2c_rows": []
+  },
+  "A5": {
+    "topic": "РЗА, ретрофит, телемеханика",
+    "existing": 8,
+    "added": 0,
+    "pending_manual": 0,
+    "excluded_b2c": 0,
+    "new_total": 8,
+    "need_more_after_add": 0,
+    "additions": {},
+    "pending_manual_rows": [],
+    "excluded_b2c_rows": []
+  },
+  "A6": {
+    "topic": "Генераторы, АВР, ДГУ",
+    "existing": 5,
+    "added": 19,
+    "pending_manual": 0,
+    "excluded_b2c": 1,
+    "new_total": 24,
+    "need_more_after_add": 0,
+    "additions": {
+      "монтаж дизель генератора": 225,
+      "монтаж дизельных генераторов": 188,
+      "монтаж газового генератора": 186,
+      "монтаж генератора с авр": 123,
+      "услуги электрика по монтажу генератора": 58,
+      "настройка авр генератора": 64,
+      "контроллер авр настройка": 22,
+      "услуги электрика по настройке авр": 16,
+      "авр для генератора ремонт": 61,
+      "ремонт авр бензогенератора": 49,
+      "ремонт блока авр": 37,
+      "ремонт и ревизия авр": 10,
+      "ремонт платы авр": 15,
+      "ремонт авр для включения генератора": 21,
+      "подключение авр дизельного генератора": 236,
+      "дизель генераторная установка": 7562,
+      "подключение дэс": 264,
+      "установка дгу": 2008,
+      "подключение дгу": 1357
+    },
+    "pending_manual_rows": [],
+    "excluded_b2c_rows": [
+      {
+        "submitted_cluster": "A6",
+        "query": "генератор в доме монтаж",
+        "freq": 129,
+        "suggested_cluster": "A6",
+        "flags": [
+          "b2c_review"
+        ]
+      }
+    ]
+  },
+  "A7": {
+    "topic": "Щиты и шкафы управления",
+    "existing": 8,
+    "added": 0,
+    "pending_manual": 0,
+    "excluded_b2c": 0,
+    "new_total": 8,
+    "need_more_after_add": 0,
+    "additions": {},
+    "pending_manual_rows": [],
+    "excluded_b2c_rows": []
+  },
+  "A8": {
+    "topic": "Станки",
+    "existing": 13,
+    "added": 0,
+    "pending_manual": 0,
+    "excluded_b2c": 0,
+    "new_total": 13,
+    "need_more_after_add": 0,
+    "additions": {},
+    "pending_manual_rows": [],
+    "excluded_b2c_rows": []
+  },
+  "A9": {
+    "topic": "Трансформаторы, КТП, подстанции",
+    "existing": 8,
+    "added": 0,
+    "pending_manual": 0,
+    "excluded_b2c": 0,
+    "new_total": 8,
+    "need_more_after_add": 0,
+    "additions": {},
+    "pending_manual_rows": [],
+    "excluded_b2c_rows": []
+  }
+}
