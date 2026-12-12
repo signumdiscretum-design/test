@@ -1,0 +1,66 @@
+{
+  "cluster": "A5",
+  "topic": "РЗА, ретрофит, телемеханика",
+  "kind": "brands_or_equipment",
+  "status": "proposed_by_assistant_awaiting_user_confirm",
+  "note": "Кандидаты собраны ассистентом по рынку РЗА/ретрофита. Отметьте, какие реально обслуживаете/настраиваете. Топ рынка не доказывает обслуживание.",
+  "candidates": [
+    {
+      "name": "Siemens SIPROTEC",
+      "type": "terminal",
+      "source": "https://psgrus.ru/equipment-delivery-old/ustrojstva-relejnoj-zashhity-i-avtomatizacii/"
+    },
+    {
+      "name": "ABB Relion / REX (REF/RET, SPAC, REX5xx/6xx)",
+      "type": "terminal",
+      "source": "https://relematika.ru/importozameshchenie/"
+    },
+    {
+      "name": "Schneider Electric SEPAM / MiCOM",
+      "type": "terminal",
+      "source": "https://systeme.ru/service/retrofit-dlya-sepam"
+    },
+    {
+      "name": "GE Multilin",
+      "type": "terminal",
+      "source": "https://psgrus.ru/equipment-delivery-old/ustrojstva-relejnoj-zashhity-i-avtomatizacii/"
+    },
+    {
+      "name": "Alstom Micom",
+      "type": "terminal",
+      "source": "https://ekra.ru/product/rza-og/retro/r-rza-zp/"
+    },
+    {
+      "name": "НПП ЭКРА (ЭКРА 200/217)",
+      "type": "terminal_ru",
+      "source": "https://ekra.ru/product/rza-pp/term-rza/mikro-term/"
+    },
+    {
+      "name": "НТЦ Механотроника (БМРЗ, БМПА)",
+      "type": "terminal_ru",
+      "source": "https://www.mtrele.ru/about-company/history/"
+    },
+    {
+      "name": "Релематика",
+      "type": "terminal_ru",
+      "source": "https://abv-es.ru/retrofit2.html"
+    },
+    {
+      "name": "ЧЭАЗ (БЭМП РУ)",
+      "type": "terminal_ru",
+      "source": "https://energetik178.ru/products/relejnaya-zashhita-i-avtomatika-rza/"
+    },
+    {
+      "name": "Орион / Orion",
+      "type": "terminal_ru",
+      "source": "https://energetik178.ru/products/relejnaya-zashhita-i-avtomatika-rza/"
+    }
+  ],
+  "sources": [
+    "https://ekra.ru/product/rza-og/retro/r-rza-zp/",
+    "https://relematika.ru/importozameshchenie/",
+    "https://abv-es.ru/retrofit2.html",
+    "https://systeme.ru/service/retrofit-dlya-sepam",
+    "https://psgrus.ru/equipment-delivery-old/ustrojstva-relejnoj-zashhity-i-avtomatizacii/"
+  ]
+}

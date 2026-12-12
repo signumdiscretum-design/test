@@ -1,0 +1,40 @@
+{
+  "file": "description rules.json",
+  "status": "project_canonical_reconstruction",
+  "scope": {"platform": "avito", "section": "Услуги", "field": "description"},
+  "sources": [
+    "https://support.avito.ru/pro/articles/3856",
+    "https://support.avito.ru/pro/articles/3859",
+    "https://www.avito.ru/legal/services/services-listings",
+    "https://www.avito.ru/legal/rules/listings/listing-policy"
+  ],
+  "length": {"min": 1, "max": 7500},
+  "formatting": {
+    "html_tags_whitelist": ["p", "br", "strong", "em", "ul", "ol", "li"],
+    "availability": "только веб-версия при активном тарифе",
+    "caps_whole_text": "запрещено",
+    "emoji": "площадкой не запрещено; наш внутренний запрет P24/P45"
+  },
+  "content_rules": [
+    {"id": "D01", "rule": "описание конкретной услуги, а не общая реклама компании", "severity": "blocking"},
+    {"id": "D02", "rule": "соответствие названию, цене, фото и категории", "severity": "blocking"},
+    {"id": "D03", "rule": "запрещены несвязанные услуги", "severity": "blocking"},
+    {"id": "D04", "rule": "запрещены контакты, ссылки, мессенджеры, QR, как найти вне Авито", "severity": "blocking"},
+    {"id": "D05", "rule": "запрещены хештеги и наборы ключей вне связного текста", "severity": "blocking"},
+    {"id": "D06", "rule": "запрещены избыточные повторы слов/символов для продвижения", "severity": "blocking"},
+    {"id": "D07", "rule": "запрещены скрытые условия, меняющие смысл цены", "severity": "blocking"},
+    {"id": "D08", "rule": "запрещены необоснованные гарантии результата и недоказанные свойства", "severity": "blocking"},
+    {"id": "D09", "rule": "запрещены общие фразы о скидках без конкретики", "severity": "blocking"},
+    {"id": "D10", "rule": "запрещены упоминания/имитация одобрения Авито", "severity": "blocking"},
+    {"id": "D11", "rule": "Компания/Команда: нельзя ФИО и я частный мастер; исключение ИП Имя Фамилия", "severity": "blocking"},
+    {"id": "D12", "rule": "запрещена запрещённая законом информация, оскорбления, угрозы, нецензурная лексика", "severity": "blocking"}
+  ],
+  "project_overrides_internal": [
+    {"id": "PD01", "rule": "эмодзи 0", "basis": "P24/P45"},
+    {"id": "PD02", "rule": "цены работ только в прайс-листе; в тексте одна цена входной услуги", "basis": "P24/R-D03/R-D04"},
+    {"id": "PD03", "rule": "strong только на ключевой фразе в границах запроса и на числе отдельно от слова; доля ≤30%", "basis": "P73"},
+    {"id": "PD04", "rule": "front-loading: главное слово первым", "basis": "P68/P71"},
+    {"id": "PD05", "rule": "ориентир длины 1700, жёсткий лимит 7500", "basis": "P83"},
+    {"id": "PD06", "rule": "список фраз выводится отдельно, не в объявлении", "basis": "P75"}
+  ]
+}

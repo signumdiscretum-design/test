@@ -1,0 +1,117 @@
+{
+  "capacity_mode": "unlimited",
+  "clusters": [
+    {
+      "cluster": "A1",
+      "topic": "Частотные преобразователи",
+      "freq": 344627,
+      "phrases": 15,
+      "need_more": 0,
+      "status": "intent_check"
+    },
+    {
+      "cluster": "A3",
+      "topic": "Пусконаладка, электролаборатория и испытания",
+      "freq": 214313,
+      "phrases": 25,
+      "need_more": 0,
+      "status": "ready"
+    },
+    {
+      "cluster": "A6",
+      "topic": "Генераторы, АВР, ДГУ",
+      "freq": 115020,
+      "phrases": 24,
+      "need_more": 0,
+      "status": "ready"
+    },
+    {
+      "cluster": "A2",
+      "topic": "КИПиА и промышленная автоматика",
+      "freq": 109879,
+      "phrases": 23,
+      "need_more": 0,
+      "status": "ready"
+    },
+    {
+      "cluster": "A10",
+      "topic": "Освещение",
+      "freq": 46122,
+      "phrases": 15,
+      "need_more": 0,
+      "status": "ready"
+    },
+    {
+      "cluster": "A7",
+      "topic": "Щиты и шкафы управления",
+      "freq": 43236,
+      "phrases": 8,
+      "need_more": 0,
+      "status": "ready"
+    },
+    {
+      "cluster": "A13",
+      "topic": "Компрессоры и насосы",
+      "freq": 33571,
+      "phrases": 3,
+      "need_more": 4,
+      "status": "awaiting_phrases"
+    },
+    {
+      "cluster": "A5",
+      "topic": "РЗА, ретрофит, телемеханика",
+      "freq": 32436,
+      "phrases": 8,
+      "need_more": 0,
+      "status": "ready"
+    },
+    {
+      "cluster": "A8",
+      "topic": "Станки",
+      "freq": 31297,
+      "phrases": 13,
+      "need_more": 0,
+      "status": "ready"
+    },
+    {
+      "cluster": "A12",
+      "topic": "Электродвигатели и электроприводы",
+      "freq": 29244,
+      "phrases": 4,
+      "need_more": 3,
+      "status": "awaiting_phrases"
+    },
+    {
+      "cluster": "A11",
+      "topic": "Промышленный электромонтаж и муфты",
+      "freq": 24587,
+      "phrases": 8,
+      "need_more": 0,
+      "status": "ready"
+    },
+    {
+      "cluster": "A9",
+      "topic": "Трансформаторы, КТП, подстанции",
+      "freq": 20894,
+      "phrases": 8,
+      "need_more": 0,
+      "status": "ready"
+    },
+    {
+      "cluster": "A14",
+      "topic": "Вентиляция и электронагрев",
+      "freq": 19666,
+      "phrases": 12,
+      "need_more": 0,
+      "status": "ready"
+    },
+    {
+      "cluster": "A15",
+      "topic": "Подъёмное оборудование",
+      "freq": 11204,
+      "phrases": 14,
+      "need_more": 0,
+      "status": "ready"
+    }
+  ]
+}

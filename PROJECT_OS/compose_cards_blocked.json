@@ -1,0 +1,217 @@
+{
+  "status": "blocked_missing_info",
+  "gate": {
+    "ok_to_launch": false,
+    "ok_to_export": false,
+    "checked_at": "2026-12-01T12:38:37.207437+00:00",
+    "missing_count": 16,
+    "launch_blockers": 15,
+    "missing": [
+      {
+        "id": "titles_approval",
+        "scope": "global",
+        "kind": "approval",
+        "status": "missing",
+        "blocks": [
+          "generation",
+          "finalization",
+          "export"
+        ],
+        "question": "Утвердить заголовки и названия услуг для всех черновиков (или прислать правки)."
+      },
+      {
+        "id": "brands:A5",
+        "scope": "cluster",
+        "cluster": "A5",
+        "kind": "specifics",
+        "status": "missing",
+        "blocks": [
+          "generation",
+          "finalization",
+          "export"
+        ],
+        "question": "Подтвердить обслуживаемые бренды/устройства РЗА для A5 или собрать collector по запросам A5."
+      },
+      {
+        "id": "intent:A1",
+        "scope": "cluster",
+        "cluster": "A1",
+        "kind": "intent_check",
+        "status": "missing",
+        "blocks": [
+          "generation",
+          "finalization",
+          "export"
+        ],
+        "question": "Проверить выдачу Avito по A1 (товар/услуга) и решить: парковать, оставить сервисные хвосты или вернуть в работу."
+      },
+      {
+        "id": "photo_rules",
+        "scope": "global",
+        "kind": "rules",
+        "status": "deferred_by_user",
+        "blocks": [
+          "photo",
+          "export"
+        ],
+        "question": "Передать avito_photo_rules.json, когда текстовая часть будет закрыта."
+      },
+      {
+        "id": "prices:A3",
+        "scope": "cluster",
+        "cluster": "A3",
+        "kind": "prices",
+        "status": "missing",
+        "blocks": [
+          "generation",
+          "finalization",
+          "export"
+        ],
+        "question": "Цены работ для A3: Пусконаладочные работы, Программа ПНР, Наладка и испытания электрооборудования, Испытание силового трансформатора, Испытания изоляции электрооборудования, Электрические испытания электрооборудования"
+      },
+      {
+        "id": "prices:A5",
+        "scope": "cluster",
+        "cluster": "A5",
+        "kind": "prices",
+        "status": "missing",
+        "blocks": [
+          "generation",
+          "finalization",
+          "export"
+        ],
+        "question": "Цены работ для A5: Релейная защита и автоматика, Ретрофит ячеек, Автоматика и телемеханика"
+      },
+      {
+        "id": "prices:A6",
+        "scope": "cluster",
+        "cluster": "A6",
+        "kind": "prices",
+        "status": "missing",
+        "blocks": [
+          "generation",
+          "finalization",
+          "export"
+        ],
+        "question": "Цены работ для A6: Подключение генератора, АВР для генератора, Установка ДГУ, Ремонт ДГУ"
+      },
+      {
+        "id": "prices:A7",
+        "scope": "cluster",
+        "cluster": "A7",
+        "kind": "prices",
+        "status": "missing",
+        "blocks": [
+          "generation",
+          "finalization",
+          "export"
+        ],
+        "question": "Цены работ для A7: Сборка щита, Шкаф управления насосами, Монтаж ВРУ, Ремонт автоматики насоса"
+      },
+      {
+        "id": "prices:A8",
+        "scope": "cluster",
+        "cluster": "A8",
+        "kind": "prices",
+        "status": "missing",
+        "blocks": [
+          "generation",
+          "finalization",
+          "export"
+        ],
+        "question": "Цены работ для A8: Ремонт станков, Ремонт токарных станков, Ремонт станков с ЧПУ, Капитальный ремонт станков, ПНР станков"
+      },
+      {
+        "id": "prices:A9",
+        "scope": "cluster",
+        "cluster": "A9",
+        "kind": "prices",
+        "status": "missing",
+        "blocks": [
+          "generation",
+          "finalization",
+          "export"
+        ],
+        "question": "Цены работ для A9: Ремонт трансформаторов, Замена трансформатора, Монтаж трансформатора, Монтаж КТП"
+      },
+      {
+        "id": "prices:A10",
+        "scope": "cluster",
+        "cluster": "A10",
+        "kind": "prices",
+        "status": "missing",
+        "blocks": [
+          "generation",
+          "finalization",
+          "export"
+        ],
+        "question": "Цены работ для A10: Монтаж светильников, Монтаж освещения, Ремонт освещения, Монтаж щита освещения"
+      },
+      {
+        "id": "prices:A11",
+        "scope": "cluster",
+        "cluster": "A11",
+        "kind": "prices",
+        "status": "missing",
+        "blocks": [
+          "generation",
+          "finalization",
+          "export"
+        ],
+        "question": "Цены работ для A11: Монтаж электрооборудования, Монтаж концевой муфты, Монтаж соединительной муфты, Ремонт электрооборудования"
+      },
+      {
+        "id": "prices:A14",
+        "scope": "cluster",
+        "cluster": "A14",
+        "kind": "prices",
+        "status": "missing",
+        "blocks": [
+          "generation",
+          "finalization",
+          "export"
+        ],
+        "question": "Цены работ для A14: Ремонт вентиляции, Установка калориферов, Монтаж канального вентилятора, Ремонт вулканов"
+      },
+      {
+        "id": "prices:A15",
+        "scope": "cluster",
+        "cluster": "A15",
+        "kind": "prices",
+        "status": "missing",
+        "blocks": [
+          "generation",
+          "finalization",
+          "export"
+        ],
+        "question": "Цены работ для A15: Ремонт подъемников, Ремонт кран балки, Ремонт тали, Ремонт тельфера"
+      },
+      {
+        "id": "phrases:A12",
+        "scope": "cluster",
+        "cluster": "A12",
+        "kind": "phrases",
+        "status": "missing",
+        "blocks": [
+          "generation",
+          "finalization",
+          "export"
+        ],
+        "question": "Добрать фразы для A12 до ≥7 (сейчас 4)"
+      },
+      {
+        "id": "phrases:A13",
+        "scope": "cluster",
+        "cluster": "A13",
+        "kind": "phrases",
+        "status": "missing",
+        "blocks": [
+          "generation",
+          "finalization",
+          "export"
+        ],
+        "question": "Добрать фразы для A13 до ≥7 (сейчас 3)"
+      }
+    ]
+  }
+}

@@ -1,0 +1,89 @@
+[
+  {
+    "cluster": "A1",
+    "reverify_passed": true,
+    "b1_len": 130,
+    "chars": 1578,
+    "fails": []
+  },
+  {
+    "cluster": "A3",
+    "reverify_passed": true,
+    "b1_len": 120,
+    "chars": 1544,
+    "fails": []
+  },
+  {
+    "cluster": "A5",
+    "reverify_passed": true,
+    "b1_len": 113,
+    "chars": 1409,
+    "fails": []
+  },
+  {
+    "cluster": "A6",
+    "reverify_passed": true,
+    "b1_len": 114,
+    "chars": 1433,
+    "fails": []
+  },
+  {
+    "cluster": "A7",
+    "reverify_passed": true,
+    "b1_len": 117,
+    "chars": 1439,
+    "fails": []
+  },
+  {
+    "cluster": "A8",
+    "reverify_passed": true,
+    "b1_len": 99,
+    "chars": 1402,
+    "fails": []
+  },
+  {
+    "cluster": "A9",
+    "reverify_passed": true,
+    "b1_len": 113,
+    "chars": 1377,
+    "fails": []
+  },
+  {
+    "cluster": "A10",
+    "reverify_passed": true,
+    "b1_len": 116,
+    "chars": 1442,
+    "fails": []
+  },
+  {
+    "cluster": "A11",
+    "reverify_passed": true,
+    "b1_len": 111,
+    "chars": 1419,
+    "fails": []
+  },
+  {
+    "cluster": "A12",
+    "status": "skipped_deficit",
+    "phrases": 4
+  },
+  {
+    "cluster": "A13",
+    "status": "skipped_deficit",
+    "phrases": 3
+  },
+  {
+    "cluster": "A14",
+    "reverify_passed": true,
+    "b1_len": 116,
+    "chars": 1470,
+    "fails": []
+  },
+  {
+    "cluster": "A15",
+    "reverify_passed": true,
+    "b1_len": 116,
+    "chars": 1385,
+    "fails": []
+  }
+]
