@@ -1,0 +1,37 @@
+{
+  "structure_universal": {
+    "blocks": [
+      {"id":"B1","heading":null,"format":"p","max_chars":130,
+       "order":["главная услуга","гео","цена входной услуги","срок","гарантия если применима"],
+       "source":["profile.geo","profile.entry_service","profile.warranty"]},
+      {"id":"B2","heading":"Специализация:","format":"ul","items":"5-7",
+       "rule":"один запрос на пункт, запрос открывает пункт, пояснение после двоеточия",
+       "specifics_from":"profile.specifics"},
+      {"id":"B3","heading":"Факты:","format":"ul",
+       "source":["profile.proof.experience","profile.proof.objects","profile.proof.credentials","profile.proof.equipment","profile.warranty.scope+exclusions"],
+       "rule":"поверенное/сертифицированное оборудование первым; гарантия без срока"},
+      {"id":"B4","heading":"Этапы:","format":"ol","items":"3-4","rule":"короткие шаги, специалист один по частоте"},
+      {"id":"B5","heading":"{profile.terms.resources_label}:","format":"ul","optional":true,
+       "omit_if":"profile.terms.resources пусто"},
+      {"id":"B6","heading":"Условия:","format":"ul",
+       "source":["profile.terms.payment","profile.terms.client_preparation","profile.terms.site_access","profile.terms.timing","profile.legal"],
+       "omit_empty_lines":true},
+      {"id":"B7","heading":null,"format":"p","source":["profile.geo"]},
+      {"id":"B8","heading":null,"format":"p","content":"CTA: одно действие + что приложить","rule":"без обещания времени ответа, если не замерено"},
+      {"id":"B9","heading":"Важно:","format":"ul","optional":true,"source":["profile.filter"]}
+    ],
+    "formatting": {
+      "bold_on": ["внедрённая ключевая фраза в границах запроса","число отдельно от слова"],
+      "bold_off": ["заголовки блоков","пояснения","целые предложения","шаги","CTA"],
+      "front_loading": true,
+      "tags": ["p","br","strong","em","ul","ol","li"],
+      "output": "HTML в блоке кода; ведомость фраз отдельно"
+    },
+    "generalizations": {
+      "brands": "заменено на конкретику: бренды / модели / материалы / оборудование; если неприменимо — блок отключается",
+      "credentials": "вместо отраслевых допусков — общий список удостоверений и лицензий",
+      "resources": "вместо «Материалы» — название из профиля: Запчасти, Расходники, Оборудование",
+      "warranty": "если не применима — блок опускается, в Б1 не пишется"
+    }
+  }
+}
