@@ -1,0 +1,42 @@
+[
+  {
+    "name": "passport_control",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "gate_report_exists",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "prices_confirmed",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "qa_A1",
+    "ok": true,
+    "detail": "1578"
+  },
+  {
+    "name": "qa_A2",
+    "ok": true,
+    "detail": "1671"
+  },
+  {
+    "name": "anti_spam",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "titles_len",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "excluded_professions_set",
+    "ok": true,
+    "detail": ""
+  }
+]
