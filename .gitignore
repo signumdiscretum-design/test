@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+runs/
+*.zip
+__pycache__/
+.pytest_cache/
+AGENTS.md
+data/pipeline_state.json

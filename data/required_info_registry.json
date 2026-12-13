@@ -1,0 +1,341 @@
+{
+  "policy": {
+    "launch_requires_complete_info": true,
+    "on_missing_info": "block_launch",
+    "scope": "all_questions",
+    "note": "Не запускать генерацию/финализацию/выгрузку, пока не получена нужная информация. Относится ко всем открытым вопросам."
+  },
+  "required": [
+    {
+      "id": "titles_approval",
+      "scope": "global",
+      "kind": "approval",
+      "status": "resolved",
+      "blocks": [
+        "generation",
+        "finalization",
+        "export"
+      ],
+      "question": "Утвердить заголовки и названия услуг для всех черновиков (или прислать правки).",
+      "resolution": "утверждены 10 заголовков; A12 ожидает заголовок (titles:A12)"
+    },
+    {
+      "id": "brands:A5",
+      "scope": "cluster",
+      "cluster": "A5",
+      "kind": "specifics",
+      "status": "resolved",
+      "blocks": [
+        "generation",
+        "finalization",
+        "export"
+      ],
+      "question": "Подтвердить обслуживаемые бренды/устройства РЗА для A5 или собрать collector по запросам A5.",
+      "resolution": "НТЦ Механотроника (БМРЗ, БМПА), ЧЭАЗ (БЭМП РУ), Микропроцессорные технологии, Радиус автоматика"
+    },
+    {
+      "id": "intent:A1",
+      "scope": "cluster",
+      "cluster": "A1",
+      "kind": "intent_check",
+      "status": "resolved",
+      "blocks": [
+        "generation",
+        "finalization",
+        "export"
+      ],
+      "question": "Проверить выдачу Avito по A1 (товар/услуга) и решить: парковать, оставить сервисные хвосты или вернуть в работу.",
+      "resolution": "service_only; товарные головы паркованы"
+    },
+    {
+      "id": "photo_rules",
+      "scope": "global",
+      "kind": "rules",
+      "status": "deferred_by_user",
+      "blocks": [
+        "photo",
+        "export"
+      ],
+      "question": "Передать avito_photo_rules.json, когда текстовая часть будет закрыта."
+    },
+    {
+      "id": "prices:all_work",
+      "scope": "global",
+      "kind": "prices",
+      "status": "resolved",
+      "blocks": [
+        "generation",
+        "finalization",
+        "export"
+      ],
+      "question": "Цены работ",
+      "resolution": "все работы 12000, входная 6000"
+    },
+    {
+      "id": "titles:A1",
+      "scope": "cluster",
+      "cluster": "A1",
+      "kind": "approval",
+      "status": "resolved",
+      "blocks": [
+        "generation",
+        "finalization",
+        "export"
+      ],
+      "question": "Заголовок A1",
+      "resolution": "Настройка частотного преобразователя и ремонт"
+    },
+    {
+      "id": "merge:A4",
+      "scope": "cluster",
+      "cluster": "A4",
+      "kind": "approval",
+      "status": "resolved",
+      "blocks": [
+        "generation",
+        "finalization",
+        "export"
+      ],
+      "question": "merge:A4",
+      "resolution": "объединён в A3"
+    },
+    {
+      "id": "titles:A2",
+      "scope": "cluster",
+      "cluster": "A2",
+      "kind": "approval",
+      "status": "resolved",
+      "blocks": [
+        "generation",
+        "finalization",
+        "export"
+      ],
+      "question": "titles:A2",
+      "resolution": "Ремонт КИПиА и монтаж автоматики"
+    },
+    {
+      "id": "brands:A1",
+      "scope": "cluster",
+      "cluster": "A1",
+      "kind": "approval",
+      "status": "resolved",
+      "blocks": [
+        "generation",
+        "finalization",
+        "export"
+      ],
+      "question": "brands:A1",
+      "resolution": "ОВЕН, INVT, Delta"
+    },
+    {
+      "id": "brands:A2",
+      "scope": "cluster",
+      "cluster": "A2",
+      "kind": "approval",
+      "status": "resolved",
+      "blocks": [
+        "generation",
+        "finalization",
+        "export"
+      ],
+      "question": "brands:A2",
+      "resolution": "Siemens, Schneider Electric, ОВЕН"
+    },
+    {
+      "id": "brands:A6",
+      "scope": "cluster",
+      "cluster": "A6",
+      "kind": "approval",
+      "status": "resolved",
+      "blocks": [
+        "generation",
+        "finalization",
+        "export"
+      ],
+      "question": "brands:A6",
+      "resolution": "TSS, SDMO, Cummins, ДГУ, ДЭС, АВР"
+    },
+    {
+      "id": "titles:A3",
+      "scope": "cluster",
+      "cluster": "A3",
+      "kind": "approval",
+      "status": "resolved",
+      "blocks": [
+        "generation",
+        "finalization",
+        "export"
+      ],
+      "question": "titles:A3",
+      "resolution": "Пусконаладочные работы и электролаборатория"
+    },
+    {
+      "id": "titles:A5",
+      "scope": "cluster",
+      "cluster": "A5",
+      "kind": "approval",
+      "status": "resolved",
+      "blocks": [
+        "generation",
+        "finalization",
+        "export"
+      ],
+      "question": "titles:A5",
+      "resolution": "Релейная защита и автоматика РЗА"
+    },
+    {
+      "id": "titles:A6",
+      "scope": "cluster",
+      "cluster": "A6",
+      "kind": "approval",
+      "status": "resolved",
+      "blocks": [
+        "generation",
+        "finalization",
+        "export"
+      ],
+      "question": "titles:A6",
+      "resolution": "Подключение генератора и АВР"
+    },
+    {
+      "id": "titles:A7",
+      "scope": "cluster",
+      "cluster": "A7",
+      "kind": "approval",
+      "status": "resolved",
+      "blocks": [
+        "generation",
+        "finalization",
+        "export"
+      ],
+      "question": "titles:A7",
+      "resolution": "Сборка щита и шкафов управления"
+    },
+    {
+      "id": "titles:A8",
+      "scope": "cluster",
+      "cluster": "A8",
+      "kind": "approval",
+      "status": "resolved",
+      "blocks": [
+        "generation",
+        "finalization",
+        "export"
+      ],
+      "question": "titles:A8",
+      "resolution": "Ремонт станков с ЧПУ и токарных"
+    },
+    {
+      "id": "titles:A9",
+      "scope": "cluster",
+      "cluster": "A9",
+      "kind": "approval",
+      "status": "resolved",
+      "blocks": [
+        "generation",
+        "finalization",
+        "export"
+      ],
+      "question": "titles:A9",
+      "resolution": "Ремонт трансформаторов и КТП"
+    },
+    {
+      "id": "titles:A10",
+      "scope": "cluster",
+      "cluster": "A10",
+      "kind": "approval",
+      "status": "resolved",
+      "blocks": [
+        "generation",
+        "finalization",
+        "export"
+      ],
+      "question": "titles:A10",
+      "resolution": "Монтаж светильников и освещения"
+    },
+    {
+      "id": "titles:A11",
+      "scope": "cluster",
+      "cluster": "A11",
+      "kind": "approval",
+      "status": "resolved",
+      "blocks": [
+        "generation",
+        "finalization",
+        "export"
+      ],
+      "question": "titles:A11",
+      "resolution": "Монтаж электрооборудования и муфт"
+    },
+    {
+      "id": "titles:A14",
+      "scope": "cluster",
+      "cluster": "A14",
+      "kind": "approval",
+      "status": "resolved",
+      "blocks": [
+        "generation",
+        "finalization",
+        "export"
+      ],
+      "question": "titles:A14",
+      "resolution": "Ремонт вентиляции и калориферов"
+    },
+    {
+      "id": "titles:A15",
+      "scope": "cluster",
+      "cluster": "A15",
+      "kind": "approval",
+      "status": "resolved",
+      "blocks": [
+        "generation",
+        "finalization",
+        "export"
+      ],
+      "question": "titles:A15",
+      "resolution": "Ремонт кран балки и тельфера"
+    },
+    {
+      "id": "phrases:A12",
+      "scope": "cluster",
+      "cluster": "A12",
+      "kind": "phrases",
+      "status": "resolved",
+      "blocks": [
+        "generation",
+        "finalization",
+        "export"
+      ],
+      "question": "phrases:A12",
+      "resolution": "добавлено 6 фраз, всего 10"
+    },
+    {
+      "id": "titles:A12",
+      "scope": "cluster",
+      "cluster": "A12",
+      "kind": "approval",
+      "status": "missing",
+      "blocks": [
+        "generation",
+        "finalization",
+        "export"
+      ],
+      "question": "Утвердить заголовок A12",
+      "resolution": "ожидает утверждения"
+    },
+    {
+      "id": "phrases:A13",
+      "scope": "cluster",
+      "cluster": "A13",
+      "kind": "phrases",
+      "status": "awaiting_phrases",
+      "blocks": [
+        "generation",
+        "finalization",
+        "export"
+      ],
+      "question": "A13 в ожидании: добрать фразы до ≥7 или объединить",
+      "resolution": "пользователь выбрал ожидание; текст не пишется"
+    }
+  ]
+}

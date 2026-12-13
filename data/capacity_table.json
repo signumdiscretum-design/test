@@ -1,0 +1,152 @@
+[
+  {
+    "id": "A1",
+    "topic": "Частотные преобразователи",
+    "freq": 344627,
+    "n": 15,
+    "need": 0,
+    "status": "ready",
+    "rank_by_freq": 1,
+    "top10_by_freq": true
+  },
+  {
+    "id": "A2",
+    "topic": "КИПиА и промышленная автоматика",
+    "freq": 109879,
+    "n": 23,
+    "need": 0,
+    "status": "ready_awaiting_prices",
+    "rank_by_freq": 2,
+    "top10_by_freq": true
+  },
+  {
+    "id": "A6",
+    "topic": "Генераторы, АВР, ДГУ",
+    "freq": 102518,
+    "n": 5,
+    "need": 2,
+    "status": "awaiting_phrases",
+    "rank_by_freq": 3,
+    "top10_by_freq": true
+  },
+  {
+    "id": "A3",
+    "topic": "Пусконаладочные работы",
+    "freq": 55281,
+    "n": 4,
+    "need": 3,
+    "status": "awaiting_phrases",
+    "rank_by_freq": 4,
+    "top10_by_freq": true
+  },
+  {
+    "id": "A7",
+    "topic": "Щиты и шкафы управления",
+    "freq": 43236,
+    "n": 8,
+    "need": 0,
+    "status": "ready",
+    "rank_by_freq": 5,
+    "top10_by_freq": true
+  },
+  {
+    "id": "A4",
+    "topic": "Электролаборатория и испытания",
+    "freq": 35985,
+    "n": 10,
+    "need": 0,
+    "status": "ready",
+    "rank_by_freq": 6,
+    "top10_by_freq": true
+  },
+  {
+    "id": "A13",
+    "topic": "Компрессоры и насосы",
+    "freq": 33571,
+    "n": 3,
+    "need": 4,
+    "status": "awaiting_phrases",
+    "rank_by_freq": 7,
+    "top10_by_freq": true
+  },
+  {
+    "id": "A5",
+    "topic": "РЗА, ретрофит, телемеханика",
+    "freq": 32436,
+    "n": 8,
+    "need": 0,
+    "status": "ready",
+    "rank_by_freq": 8,
+    "top10_by_freq": true
+  },
+  {
+    "id": "A8",
+    "topic": "Станки",
+    "freq": 31297,
+    "n": 13,
+    "need": 0,
+    "status": "ready",
+    "rank_by_freq": 9,
+    "top10_by_freq": true
+  },
+  {
+    "id": "A12",
+    "topic": "Электродвигатели и электроприводы",
+    "freq": 29244,
+    "n": 4,
+    "need": 3,
+    "status": "awaiting_phrases",
+    "rank_by_freq": 10,
+    "top10_by_freq": true
+  },
+  {
+    "id": "A11",
+    "topic": "Промышленный электромонтаж и муфты",
+    "freq": 24587,
+    "n": 8,
+    "need": 0,
+    "status": "ready",
+    "rank_by_freq": 11,
+    "top10_by_freq": false
+  },
+  {
+    "id": "A10",
+    "topic": "Освещение",
+    "freq": 21256,
+    "n": 6,
+    "need": 1,
+    "status": "awaiting_phrases",
+    "rank_by_freq": 12,
+    "top10_by_freq": false
+  },
+  {
+    "id": "A9",
+    "topic": "Трансформаторы, КТП, подстанции",
+    "freq": 20894,
+    "n": 8,
+    "need": 0,
+    "status": "ready",
+    "rank_by_freq": 13,
+    "top10_by_freq": false
+  },
+  {
+    "id": "A14",
+    "topic": "Вентиляция и электронагрев",
+    "freq": 8580,
+    "n": 5,
+    "need": 2,
+    "status": "awaiting_phrases",
+    "rank_by_freq": 14,
+    "top10_by_freq": false
+  },
+  {
+    "id": "A15",
+    "topic": "Подъёмное оборудование",
+    "freq": 6205,
+    "n": 5,
+    "need": 2,
+    "status": "awaiting_phrases",
+    "rank_by_freq": 15,
+    "top10_by_freq": false
+  }
+]

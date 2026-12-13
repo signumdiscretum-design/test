@@ -1,0 +1,335 @@
+{
+  "result": {
+    "title": "Ремонт вентиляции и калориферов",
+    "title_alt_ab": "Ремонт систем вентиляции и калориферов",
+    "text_html": "<p>Ремонт вентиляции и калориферов для предприятий Казани. Выезд на осмотр — <strong>6 000</strong> руб., в течение дня, гарантия <strong>1</strong> год.</p><p>Специализация:</p><ul><li><strong>Ремонт вентиляции</strong> и ремонт систем вентиляции: диагностика, восстановление.</li><li>Монтаж канального и крышного вентилятора: установка, подключение.</li><li>Калориферы: установка электрокалорифера и водяных калориферов, ремонт калорифера.</li><li><strong>Ремонт вулканов</strong> и тепловентиляторов: диагностика, замена элементов.</li></ul><p>Факты:</p><ul><li>Опыт: <strong>более 10 лет</strong>; объектов: <strong>более 100 объектов</strong>; допуск: V группа по электробезопасности.</li><li>Приборы: мегаомметр Е6-32 с поверкой, осциллограф ZOYI ZT-703S 50 МГц, мультиметр UNI-T TRUE RMS 171.</li><li>Гарантия: на монтажные работы после испытаний и ПНР; не покрывает эксплуатацию без ввода по нормам РФ.</li></ul><p>Этапы:</p><ol><li>Заявка: марка, модель, симптомы.</li><li>Осмотр: причина, сумма, срок.</li><li>Работы после согласования.</li><li>Испытания, акт, гарантия.</li></ol><p>Материалы: подбираем и доставляем сами; оплата с НДС напрямую поставщику.</p><p>Условия:</p><ul><li>ЭДО; документы: договор, счёт, акт, закрывающие. ИП, без НДС.</li><li>Оплата: безналичный аванс <strong>50%</strong>; доступна рассрочка от банка.</li><li>До выезда: схема и паспорт оборудования, доступ.</li><li>Допуск: справка об отсутствии судимости, СИЗ.</li><li>Сроки: согласуем вместе с расчётом стоимости.</li></ul><p>Работаем: Казань и радиус 100 км; дальше по согласованию.</p><p>Напишите в чат Авито: модель, что происходит, фото.</p><p>Важно:</p><ul><li>Генподрядчикам: работаем только по нежилым объектам, от вас ТЗ и бюджет; жилые МКД и быт не берём.</li><li>Не покупаем и не продаём б/у, неликвиды и остатки КИПиА.</li></ul>",
+    "entry_service": {
+      "name": "Выезд на осмотр",
+      "unit": "за услугу"
+    },
+    "price_field": {
+      "name": "Выезд на осмотр",
+      "unit": "за услугу"
+    },
+    "price_list": [
+      {
+        "name": "Выезд на осмотр",
+        "price": 6000,
+        "unit": "за услугу",
+        "query": null
+      },
+      {
+        "name": "Ремонт вентиляции",
+        "price": 12000,
+        "unit": "за услугу",
+        "query": "ремонт вентиляции"
+      },
+      {
+        "name": "Установка калориферов",
+        "price": 12000,
+        "unit": "за услугу",
+        "query": "установка калориферов"
+      },
+      {
+        "name": "Монтаж канального вентилятора",
+        "price": 12000,
+        "unit": "за услугу",
+        "query": "монтаж канального вентилятора"
+      },
+      {
+        "name": "Ремонт вулканов",
+        "price": 12000,
+        "unit": "за услугу",
+        "query": "ремонт вулканов"
+      }
+    ],
+    "placement": {
+      "text": [
+        "ремонт вентиляции",
+        "ремонт систем вентиляции",
+        "ремонт вулканов"
+      ],
+      "variant_of": {
+        "монтаж канального вентилятора": "ремонт вентиляции",
+        "монтаж крышного вентилятора": "ремонт вентиляции",
+        "установка калориферов": "ремонт вентиляции",
+        "установка электрокалорифера": "ремонт вентиляции",
+        "установка водяных калориферов": "ремонт вентиляции",
+        "ремонт калорифера": "ремонт вентиляции",
+        "ремонт электронагревателя": "ремонт вентиляции",
+        "ремонт вулканов отопления": "ремонт вулканов",
+        "ремонт тепловентилятора вулкан": "ремонт вулканов"
+      },
+      "pricelist": [
+        "ремонт вентиляции",
+        "установка калориферов",
+        "монтаж канального вентилятора",
+        "ремонт вулканов"
+      ],
+      "excluded_role": []
+    },
+    "fields_to_fill": []
+  },
+  "qa": {
+    "passed": true,
+    "checks": [
+      {
+        "code": "TITLE_NO_PRICE",
+        "ok": true,
+        "severity": "blocking",
+        "msg": ""
+      },
+      {
+        "code": "TITLE_NO_EMOJI",
+        "ok": true,
+        "severity": "blocking",
+        "msg": ""
+      },
+      {
+        "code": "TITLE_NO_HASHTAG",
+        "ok": true,
+        "severity": "blocking",
+        "msg": ""
+      },
+      {
+        "code": "TITLE_NOT_KEYLIST",
+        "ok": true,
+        "severity": "blocking",
+        "msg": ""
+      },
+      {
+        "code": "DESC_NO_HASHTAG",
+        "ok": true,
+        "severity": "blocking",
+        "msg": ""
+      },
+      {
+        "code": "NO_CAPS",
+        "ok": true,
+        "severity": "blocking",
+        "msg": ""
+      },
+      {
+        "code": "NO_SPECIAL",
+        "ok": true,
+        "severity": "soft",
+        "msg": ""
+      },
+      {
+        "code": "NO_MULTI_EXCL",
+        "ok": true,
+        "severity": "soft",
+        "msg": ""
+      },
+      {
+        "code": "NO_SPACED_LETTERS",
+        "ok": true,
+        "severity": "soft",
+        "msg": ""
+      },
+      {
+        "code": "NO_REPEATED_CHARS",
+        "ok": true,
+        "severity": "soft",
+        "msg": ""
+      },
+      {
+        "code": "NO_REPEATED_WORDS",
+        "ok": true,
+        "severity": "soft",
+        "msg": ""
+      },
+      {
+        "code": "NO_EXTRA_SPACES",
+        "ok": true,
+        "severity": "soft",
+        "msg": ""
+      },
+      {
+        "code": "NO_SOCIALS",
+        "ok": true,
+        "severity": "blocking",
+        "msg": ""
+      },
+      {
+        "code": "NO_OFFSITE",
+        "ok": true,
+        "severity": "blocking",
+        "msg": ""
+      },
+      {
+        "code": "NO_AVITO_MENTION",
+        "ok": true,
+        "severity": "blocking",
+        "msg": ""
+      },
+      {
+        "code": "NO_UNPROVEN",
+        "ok": true,
+        "severity": "blocking",
+        "msg": ""
+      },
+      {
+        "code": "NO_VAGUE_PROMO",
+        "ok": true,
+        "severity": "blocking",
+        "msg": ""
+      },
+      {
+        "code": "EXECUTOR_TYPE",
+        "ok": true,
+        "severity": "blocking",
+        "msg": ""
+      },
+      {
+        "code": "MIN_LEN",
+        "ok": true,
+        "severity": "blocking",
+        "msg": ""
+      },
+      {
+        "code": "NO_HIDDEN_PRICE_TERMS",
+        "ok": true,
+        "severity": "blocking",
+        "msg": ""
+      },
+      {
+        "code": "LATIN_SHARE",
+        "ok": true,
+        "severity": "warn",
+        "msg": "19/1151"
+      },
+      {
+        "code": "MANUAL_REVIEW",
+        "ok": true,
+        "severity": "warn",
+        "msg": "вручную: нецензурная лексика, угрозы, несвязанные услуги, посторонняя реклама, противоречия с фото"
+      },
+      {
+        "code": "TAGS",
+        "ok": true,
+        "severity": "blocking",
+        "msg": ""
+      },
+      {
+        "code": "NO_CONTACTS",
+        "ok": true,
+        "severity": "blocking",
+        "msg": ""
+      },
+      {
+        "code": "EMOJI",
+        "ok": true,
+        "severity": "blocking",
+        "msg": ""
+      },
+      {
+        "code": "PLATFORM_LEN",
+        "ok": true,
+        "severity": "blocking",
+        "msg": "1470"
+      },
+      {
+        "code": "NO_KEYLIST",
+        "ok": true,
+        "severity": "blocking",
+        "msg": ""
+      },
+      {
+        "code": "NO_CLICHES",
+        "ok": true,
+        "severity": "blocking",
+        "msg": ""
+      },
+      {
+        "code": "TITLE_LEN",
+        "ok": true,
+        "severity": "blocking",
+        "msg": "31"
+      },
+      {
+        "code": "TITLE_TOP1_EXACT",
+        "ok": true,
+        "severity": "internal",
+        "msg": "ремонт вентиляции"
+      },
+      {
+        "code": "TITLE_NO_GEO",
+        "ok": true,
+        "severity": "internal",
+        "msg": ""
+      },
+      {
+        "code": "TITLE_TRIGGERS",
+        "ok": true,
+        "severity": "soft",
+        "msg": ""
+      },
+      {
+        "code": "VF_IN_TEXT",
+        "ok": true,
+        "severity": "internal",
+        "msg": "ремонт вентиляции,ремонт систем вентиляции"
+      },
+      {
+        "code": "BOLD_SHARE",
+        "ok": true,
+        "severity": "internal",
+        "msg": "4.8%"
+      },
+      {
+        "code": "BOLD_NOT_ON_HEADS",
+        "ok": true,
+        "severity": "internal",
+        "msg": ""
+      },
+      {
+        "code": "ONE_PRICE",
+        "ok": true,
+        "severity": "internal",
+        "msg": ""
+      },
+      {
+        "code": "B1_LEN",
+        "ok": true,
+        "severity": "internal",
+        "msg": ""
+      },
+      {
+        "code": "BRANDS",
+        "ok": true,
+        "severity": "internal",
+        "msg": ""
+      },
+      {
+        "code": "STRUCT_UL_OL",
+        "ok": true,
+        "severity": "internal",
+        "msg": ""
+      },
+      {
+        "code": "CTA_ONCE",
+        "ok": true,
+        "severity": "internal",
+        "msg": ""
+      },
+      {
+        "code": "TARGET_LEN",
+        "ok": true,
+        "severity": "warn",
+        "msg": "1470"
+      },
+      {
+        "code": "ANTI_DUP",
+        "ok": true,
+        "severity": "internal",
+        "msg": "0.74"
+      }
+    ],
+    "metrics": {
+      "chars": 1470,
+      "bold_share": 0.048,
+      "title_chars": 31
+    }
+  }
+}

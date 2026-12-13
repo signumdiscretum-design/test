@@ -1,0 +1,79 @@
+{
+  "cluster_id": "A2",
+  "queries": {
+    "кипиа": 50588,
+    "слесарь кипиа": 14014,
+    "инженер кипиа": 7343,
+    "настройка автоматики": 6257,
+    "ремонт автоматики": 4942,
+    "кипа слесарь": 4340,
+    "монтаж автоматики": 4140,
+    "промышленная автоматика": 3246,
+    "инженер кип": 2676,
+    "инженер кипа": 2674,
+    "наладчик кипиа": 2315,
+    "кип автоматика": 1644,
+    "мастер кипа": 1424,
+    "кип электромонтаж": 887,
+    "мастер кипиа": 611,
+    "ремонт кипиа": 586,
+    "кипиа автоматика": 503,
+    "электрик кипиа": 425,
+    "техник кипиа": 385,
+    "монтажник кипиа": 287,
+    "электромонтер кипиа": 209,
+    "установка автоматики": 196,
+    "подключение автоматики": 187
+  },
+  "entry_service": {
+    "name": "Выезд на осмотр",
+    "price": 6000,
+    "unit": "за услугу"
+  },
+  "brands": [
+    "Siemens",
+    "Schneider Electric",
+    "ОВЕН"
+  ],
+  "force_pricelist": [
+    "настройка автоматики"
+  ],
+  "executor_type": "Компания",
+  "facts": {
+    "geo": "Казань",
+    "executor_type": "Компания"
+  },
+  "policy": {
+    "min_phrases_per_ad": 7,
+    "on_deficit": "request_more",
+    "fallback_by_command": "flexible_min_3_7",
+    "manual_only": [
+      "merge_related",
+      "absorb_into_existing"
+    ],
+    "deficit_does_not_block_batch": true,
+    "deficit_status": "awaiting_phrases",
+    "capacity_total": 10,
+    "tier_split": [
+      0.2,
+      0.5
+    ],
+    "tiers_scope": "local",
+    "fill_slots_by_frequency": true,
+    "bold_share_max": 0.3,
+    "bold_share_warn": 0.25,
+    "bold_targets": [
+      "key_phrase_in_query_bounds",
+      "number_separate_from_word"
+    ],
+    "text_length_target": 1700,
+    "text_length_hard_max": 7500,
+    "length_over_target_action": "искать дубли, не резать факты",
+    "product_intent_threshold": 0.5,
+    "product_intent_measure": "общая выдача без фильтра категории",
+    "similarity_max": 0.8,
+    "prices_source": "user_only",
+    "emoji": 0,
+    "title_max": 50
+  }
+}

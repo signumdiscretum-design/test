@@ -1,0 +1,358 @@
+{
+  "date": "2026-12-01",
+  "control": {
+    "ads": 15,
+    "phrases": 180,
+    "freq_sum": 1076096
+  },
+  "changes": [
+    {
+      "cluster": "A10",
+      "query": "ремонт системы освещения",
+      "freq": 491,
+      "action": "add_or_update"
+    },
+    {
+      "cluster": "A10",
+      "query": "ремонт освещения",
+      "freq": 6537,
+      "action": "add_or_update"
+    },
+    {
+      "cluster": "A10",
+      "query": "монтаж щита освещения",
+      "freq": 217,
+      "action": "add_or_update"
+    },
+    {
+      "cluster": "A10",
+      "query": "монтаж светильников",
+      "freq": 19110,
+      "action": "add_or_update"
+    },
+    {
+      "cluster": "A10",
+      "query": "монтаж светодиодных светильников",
+      "freq": 2806,
+      "action": "add_or_update"
+    },
+    {
+      "cluster": "A10",
+      "query": "монтаж уличных светильников",
+      "freq": 727,
+      "action": "add_or_update"
+    },
+    {
+      "cluster": "A10",
+      "query": "монтаж прожектора",
+      "freq": 999,
+      "action": "add_or_update"
+    },
+    {
+      "cluster": "A10",
+      "query": "монтаж светодиодного прожектора",
+      "freq": 261,
+      "action": "add_or_update"
+    },
+    {
+      "cluster": "A10",
+      "query": "монтаж уличного прожектора",
+      "freq": 117,
+      "action": "add_or_update"
+    },
+    {
+      "cluster": "A10",
+      "query": "монтаж прожекторов освещения",
+      "freq": 62,
+      "action": "add_or_update"
+    },
+    {
+      "cluster": "A14",
+      "query": "ремонт систем вентиляции",
+      "freq": 5705,
+      "action": "add_or_update"
+    },
+    {
+      "cluster": "A14",
+      "query": "ремонт вентиляции",
+      "freq": 10126,
+      "action": "add_or_update"
+    },
+    {
+      "cluster": "A14",
+      "query": "установка электрокалорифера",
+      "freq": 148,
+      "action": "add_or_update"
+    },
+    {
+      "cluster": "A14",
+      "query": "установка калориферов",
+      "freq": 1386,
+      "action": "add_or_update"
+    },
+    {
+      "cluster": "A14",
+      "query": "установка водяных калориферов",
+      "freq": 300,
+      "action": "add_or_update"
+    },
+    {
+      "cluster": "A14",
+      "query": "ремонт вулканов",
+      "freq": 333,
+      "action": "add_approved_volcano"
+    },
+    {
+      "cluster": "A14",
+      "query": "ремонт вулканов отопления",
+      "freq": 32,
+      "action": "add_approved_volcano"
+    },
+    {
+      "cluster": "A14",
+      "query": "ремонт тепловентилятора вулкан",
+      "freq": 25,
+      "action": "add_approved_volcano"
+    },
+    {
+      "cluster": "A15",
+      "query": "ремонт кранбалок",
+      "freq": 104,
+      "action": "add_or_update"
+    },
+    {
+      "cluster": "A15",
+      "query": "ремонт кран балки",
+      "freq": 1141,
+      "action": "add_or_update"
+    },
+    {
+      "cluster": "A15",
+      "query": "ремонт тельфера кран балки",
+      "freq": 71,
+      "action": "add_or_update"
+    },
+    {
+      "cluster": "A15",
+      "query": "ремонт электродвигателя кран балки",
+      "freq": 14,
+      "action": "add_or_update"
+    },
+    {
+      "cluster": "A15",
+      "query": "ремонт талей",
+      "freq": 683,
+      "action": "add_or_update"
+    },
+    {
+      "cluster": "A15",
+      "query": "ремонт талей электрических",
+      "freq": 121,
+      "action": "add_or_update"
+    },
+    {
+      "cluster": "A15",
+      "query": "ремонт подъемника",
+      "freq": 3760,
+      "action": "add_or_update"
+    },
+    {
+      "cluster": "A15",
+      "query": "настройка радио пульта кран балки",
+      "freq": 5,
+      "action": "add_or_update"
+    },
+    {
+      "cluster": "A15",
+      "query": "подключение радио пульта на кран балку",
+      "freq": 5,
+      "action": "add_or_update"
+    },
+    {
+      "cluster": "A15",
+      "query": "подключение пульта управления кран балкой",
+      "freq": 82,
+      "action": "add_or_update"
+    },
+    {
+      "cluster": "A3",
+      "query": "пусконаладка",
+      "freq": 12925,
+      "action": "add_or_update"
+    },
+    {
+      "cluster": "A3",
+      "query": "наладчик",
+      "freq": 61981,
+      "action": "add_or_update"
+    },
+    {
+      "cluster": "A3",
+      "query": "пусконаладочные работы",
+      "freq": 34925,
+      "action": "add_or_update"
+    },
+    {
+      "cluster": "A3",
+      "query": "проведение пусконаладочных работ",
+      "freq": 3892,
+      "action": "add_or_update"
+    },
+    {
+      "cluster": "A3",
+      "query": "выполнение пусконаладочных работ",
+      "freq": 2079,
+      "action": "add_or_update"
+    },
+    {
+      "cluster": "A3",
+      "query": "программа пусконаладочных работ",
+      "freq": 2007,
+      "action": "add_or_update"
+    },
+    {
+      "cluster": "A3",
+      "query": "пусконаладочные работы стоимость",
+      "freq": 1480,
+      "action": "add_or_update"
+    },
+    {
+      "cluster": "A3",
+      "query": "проведение пнр",
+      "freq": 1560,
+      "action": "add_or_update"
+    },
+    {
+      "cluster": "A3",
+      "query": "пусконаладка оборудования",
+      "freq": 1309,
+      "action": "add_or_update"
+    },
+    {
+      "cluster": "A3",
+      "query": "наладка и испытание электрооборудования",
+      "freq": 460,
+      "action": "add_or_update"
+    },
+    {
+      "cluster": "A3",
+      "query": "ремонт наладка электрооборудования",
+      "freq": 429,
+      "action": "add_or_update"
+    },
+    {
+      "cluster": "A6",
+      "query": "монтаж дизель генератора",
+      "freq": 225,
+      "action": "add_or_update"
+    },
+    {
+      "cluster": "A6",
+      "query": "монтаж дизельных генераторов",
+      "freq": 188,
+      "action": "add_or_update"
+    },
+    {
+      "cluster": "A6",
+      "query": "монтаж газового генератора",
+      "freq": 186,
+      "action": "add_or_update"
+    },
+    {
+      "cluster": "A6",
+      "query": "монтаж генератора с авр",
+      "freq": 123,
+      "action": "add_or_update"
+    },
+    {
+      "cluster": "A6",
+      "query": "услуги электрика по монтажу генератора",
+      "freq": 58,
+      "action": "add_or_update"
+    },
+    {
+      "cluster": "A6",
+      "query": "настройка авр генератора",
+      "freq": 64,
+      "action": "add_or_update"
+    },
+    {
+      "cluster": "A6",
+      "query": "контроллер авр настройка",
+      "freq": 22,
+      "action": "add_or_update"
+    },
+    {
+      "cluster": "A6",
+      "query": "услуги электрика по настройке авр",
+      "freq": 16,
+      "action": "add_or_update"
+    },
+    {
+      "cluster": "A6",
+      "query": "авр для генератора ремонт",
+      "freq": 61,
+      "action": "add_or_update"
+    },
+    {
+      "cluster": "A6",
+      "query": "ремонт авр бензогенератора",
+      "freq": 49,
+      "action": "add_or_update"
+    },
+    {
+      "cluster": "A6",
+      "query": "ремонт блока авр",
+      "freq": 37,
+      "action": "add_or_update"
+    },
+    {
+      "cluster": "A6",
+      "query": "ремонт и ревизия авр",
+      "freq": 10,
+      "action": "add_or_update"
+    },
+    {
+      "cluster": "A6",
+      "query": "ремонт платы авр",
+      "freq": 15,
+      "action": "add_or_update"
+    },
+    {
+      "cluster": "A6",
+      "query": "ремонт авр для включения генератора",
+      "freq": 21,
+      "action": "add_or_update"
+    },
+    {
+      "cluster": "A6",
+      "query": "подключение авр дизельного генератора",
+      "freq": 236,
+      "action": "add_or_update"
+    },
+    {
+      "cluster": "A6",
+      "query": "дизель генераторная установка",
+      "freq": 7562,
+      "action": "add_or_update"
+    },
+    {
+      "cluster": "A6",
+      "query": "подключение дэс",
+      "freq": 264,
+      "action": "add_or_update"
+    },
+    {
+      "cluster": "A6",
+      "query": "установка дгу",
+      "freq": 2008,
+      "action": "add_or_update"
+    },
+    {
+      "cluster": "A6",
+      "query": "подключение дгу",
+      "freq": 1357,
+      "action": "add_or_update"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "пч": {
+    "freq": 88774,
+    "reason": "E5b intent_check",
+    "threshold": 0.5,
+    "measure": "общая выдача без фильтра категории"
+  },
+  "частотник": {
+    "freq": 87844,
+    "reason": "E5b intent_check",
+    "threshold": 0.5,
+    "measure": "общая выдача без фильтра категории"
+  },
+  "пнр": {
+    "freq": 50981,
+    "reason": "E5b intent_check protected",
+    "threshold": 0.5,
+    "measure": "общая выдача без фильтра категории"
+  },
+  "кипиа": {
+    "freq": 50588,
+    "reason": "E5b intent_check protected",
+    "threshold": 0.5,
+    "measure": "общая выдача без фильтра категории"
+  },
+  "электролаборатория": {
+    "freq": 11768,
+    "reason": "E5b intent_check protected",
+    "threshold": 0.5,
+    "measure": "общая выдача без фильтра категории"
+  },
+  "этл": {
+    "freq": 10209,
+    "reason": "E5b intent_check protected",
+    "threshold": 0.5,
+    "measure": "общая выдача без фильтра категории"
+  },
+  "ретрофит": {
+    "freq": 4731,
+    "reason": "E5b intent_check protected",
+    "threshold": 0.5,
+    "measure": "общая выдача без фильтра категории"
+  },
+  "рза": {
+    "freq": 744,
+    "reason": "E5b intent_check protected",
+    "threshold": 0.5,
+    "measure": "общая выдача без фильтра категории"
+  }
+}

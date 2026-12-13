@@ -1,0 +1,7 @@
+# additional_queries.tsv template
+# Format: cluster_id<TAB>query<TAB>frequency
+# cluster_id may be empty for auto routing. Lines starting with # are ignored by the submitted parser.
+# Example:
+# A6	ремонт генератора	1234
+# A3	пусконаладочные работы	5678
+# 	монтаж светодиодных светильников	9012

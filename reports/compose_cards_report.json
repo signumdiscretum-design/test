@@ -1,0 +1,106 @@
+[
+  {
+    "cluster": "A1",
+    "status": "passed",
+    "title": "Настройка частотного преобразователя и ремонт",
+    "chars": 1578,
+    "b1_len": 130,
+    "fails": []
+  },
+  {
+    "cluster": "A3",
+    "status": "failed",
+    "title": "Пусконаладочные работы и электролаборатория",
+    "chars": 1544,
+    "b1_len": 120,
+    "fails": [
+      "TITLE_TOP1_EXACT"
+    ]
+  },
+  {
+    "cluster": "A5",
+    "status": "failed",
+    "title": "Релейная защита и автоматика РЗА",
+    "chars": 1520,
+    "b1_len": 113,
+    "fails": [
+      "TITLE_TOP1_EXACT"
+    ]
+  },
+  {
+    "cluster": "A6",
+    "status": "passed",
+    "title": "Подключение генератора и АВР",
+    "chars": 1433,
+    "b1_len": 114,
+    "fails": []
+  },
+  {
+    "cluster": "A7",
+    "status": "passed",
+    "title": "Сборка щита и шкафов управления",
+    "chars": 1439,
+    "b1_len": 117,
+    "fails": []
+  },
+  {
+    "cluster": "A8",
+    "status": "passed",
+    "title": "Ремонт станков с ЧПУ и токарных",
+    "chars": 1402,
+    "b1_len": 99,
+    "fails": []
+  },
+  {
+    "cluster": "A9",
+    "status": "passed",
+    "title": "Ремонт трансформаторов и КТП",
+    "chars": 1377,
+    "b1_len": 113,
+    "fails": []
+  },
+  {
+    "cluster": "A10",
+    "status": "passed",
+    "title": "Монтаж светильников и освещения",
+    "chars": 1442,
+    "b1_len": 116,
+    "fails": []
+  },
+  {
+    "cluster": "A11",
+    "status": "passed",
+    "title": "Монтаж электрооборудования и муфт",
+    "chars": 1419,
+    "b1_len": 111,
+    "fails": []
+  },
+  {
+    "cluster": "A12",
+    "status": "skipped_deficit",
+    "phrases": 4
+  },
+  {
+    "cluster": "A13",
+    "status": "skipped_deficit",
+    "phrases": 3
+  },
+  {
+    "cluster": "A14",
+    "status": "passed",
+    "title": "Ремонт вентиляции и калориферов",
+    "chars": 1470,
+    "b1_len": 116,
+    "fails": []
+  },
+  {
+    "cluster": "A15",
+    "status": "failed",
+    "title": "Ремонт кран балки и тельфера",
+    "chars": 1385,
+    "b1_len": 116,
+    "fails": [
+      "TITLE_TOP1_EXACT"
+    ]
+  }
+]
